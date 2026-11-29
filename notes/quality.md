@@ -44,9 +44,12 @@ Ne jamais modifier ni supprimer une publication Metricool existante.
 - [ ] Synchronisation mot à mot plus précise (alignement réel de la voix si un outil local est disponible)
 
 - [ ] Sous-titres : espacement irrégulier sur les pages à mot trait d'union ("THE   PROMISED-REWARD") et visuel 'number' en count-up vu mi-animation (13 days pour 66) : accélérer le count-up
-- [ ] Années ("1935", "1960", "2006") illustrées par l'emoji calendrier "July 17" : générer une carte année plein écran (vu 27_3, 28_2)
+- [x] Années ("1935", "1960", "2006") illustrées par l'emoji calendrier "July 17" : carte année plein écran (fait 2026-11-29)
 - [ ] Glissement de transition : liseré/emoji de l'autre bord visible (28_3, dernière image) : remplissage du fond
 - [ ] Playbook/scripts : liste de paires d'emojis précises par concept (winners, save, Africa...) à intégrer dans la consigne d'écriture des scripts
+
+- [ ] Libellés de sous-titres à police réduite sur les pages longues ("CREATES EMOTIONAL DISTANCE.", "PSYCHOLOGIST OSKAR PFUNGST", vu 29_3/29_4/29_5) : équilibrer les tailles entre pages
+- [ ] Haut d'écran (entre le titre et la scène, ~25 %) peu exploité : rapprocher/agrandir la scène ou y ajouter un mot-clé
 
 ## Journal des améliorations
 ### 2026-11-18 - Normalisation du volume + ducking de la musique
@@ -141,3 +144,11 @@ Ne jamais modifier ni supprimer une publication Metricool existante.
 - Changé : make_short.py -> alimiter (limit 0,82, sur-échantillonné) après loudnorm.
 - Test (scripts/2026-11-28_1, ancien vs nouveau, 6 images + ffprobe) : 1080x1920, audio, 28,83 s identique ; crête vraie -0,0 -> -1,6 dBTP, max -0,0 -> -1,7 dB, moyen -14,5 dB identique ; visuels/sous-titres identiques. Promu (make_short_stable.py = version précédente).
 - Note son sur ce cas avant/après : 3 -> 4,5.
+
+### 2026-11-29 - Carte année plein écran
+- Constaté (10 vidéos des 28 et 29/11, planches de 6 images, ffprobe, volumedetect) : toutes 1080x1920 + audio, 16,6 à 28,8 s, volume moyen -13,7 à -14,7 dB, crête -1,4 à -1,7 dB sauf 28_1 (0,0 dB, rendue avant le limiteur du 28/11). performance.json : toujours aucune statistique par vidéo, croisement impossible.
+- Défauts : années (1957, 1962) illustrées par clap/journal génériques ou calendrier "July 17" (28_2), paires d'emojis génériques (🧠📚 Moses, 🐴 sans lien, 📖👀), tailles de sous-titres très inégales d'une page à l'autre, haut d'écran un peu vide. Sous-titres entiers, égaliseur, transitions OK.
+- Notes moyennes (estimées) : lisibilité 4 ; illustration 3 ; rythme 4 ; son 4 ; cohérence fond 3 ; différence 3,5 ; faits non revérifiés.
+- Changé : make_short.py -> nouveau visuel "year" : si la phrase contient une année (1000-2049) et que le visuel prévu est une paire d'emojis, grande année animée (300 px, pop) + filet + 2 petits emojis dessous.
+- Test (scripts/2026-11-28_3, ancien vs nouveau, 8 images + ffprobe) : 1080x1920, aac, 22,58 s identique, -14,4 -> -14,3 dB, crête -1,6 -> -0,9 dB (pas d'écrêtage) ; années 1957 et 1962 plein écran lisibles, sous-titres et autres scènes inchangés. Promu (make_short_stable.py = version précédente).
+- Note cohérence avec le fond sur les phrases à année avant/après : 2,5 -> 4 (estimé).

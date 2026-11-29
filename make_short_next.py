@@ -10,7 +10,7 @@ Usage: python3 make_short.py script.json out.mp4
 JSON: {"title","hook","facts":[...],"outro" (optionnel),"palette":0-4,"voice":"am_michael"}
 Dans le texte, entourer un mot de *astérisques* pour le mettre en couleur (ex: *25%*).
 """
-import json, os, re, subprocess, sys, tempfile
+import json, re, os, re, subprocess, sys, tempfile
 import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -338,6 +338,24 @@ def draw_visual(im, spec, lp, t, accent, fonts):
             f_lab = fonts.setdefault("gl", ImageFont.truetype(FONT, 54))
             d.text((W / 2, gy + (rows - 1) * step + 120), spec["label"].upper(), font=f_lab, fill=(255, 255, 255),
                    anchor="mm", stroke_width=5, stroke_fill=(10, 10, 20))
+    elif typ == "year":
+        # carte année plein écran : grande année animée + petits emojis de la scène dessous
+        yr = str(spec["year"])
+        f_y = fonts.setdefault("yr", ImageFont.truetype(FONT, 300))
+        pop = 0.7 + 0.3 * ease_out_back(clamp01(lp / 0.3))
+        ycy = CY - 90 + 10 * np.sin(t * 2.2)
+        tw = int(ImageDraw.Draw(im).textlength(yr, font=f_y)) + 80
+        lay = Image.new("RGBA", (tw, 420), (0, 0, 0, 0))
+        ImageDraw.Draw(lay).text((tw // 2, 210), yr, font=f_y, fill=tuple(accent) + (255,), anchor="mm",
+                                 stroke_width=10, stroke_fill=(10, 10, 20))
+        paste_c(im, lay, W / 2, ycy, pop, alpha=clamp01(lp / 0.2))
+        d.rounded_rectangle((W / 2 - 220, ycy + 175, W / 2 + 220, ycy + 183), 4, fill=tuple(accent) + (255,))
+        ems = spec.get("emojis") or []
+        for i, e in enumerate(ems[:2]):
+            spr = emoji_img(e)
+            xs = [W / 2] if len(ems[:2]) == 1 else [W / 2 - 150, W / 2 + 150]
+            sc = 210 / max(spr.size) * (0.6 + 0.4 * ease_out_back(clamp01((lp - 0.15 - 0.06 * i) / 0.25)))
+            paste_c(im, spr, xs[i], CY + 250 + 14 * np.sin(t * 2.4 + i * 1.9), sc, angle=8 * np.sin(t * 1.9 + i))
     elif typ == "number":
         v = spec["value"]
         e = 1 - (1 - clamp01(lp / 0.9)) ** 3
@@ -535,6 +553,9 @@ def main(script_path, out):
         d.rounded_rectangle((80, 135, 80 + int((W - 160) * t / total), 143), 4, fill=accent + (255,))
         d.text((W // 2, 100), "MINDGLITCH", font=f_title, fill=(255, 255, 255, 190), anchor="mm")
         spec = visuals[si] if si < len(visuals) and visuals[si] else {"type": "emoji", "emojis": [DEFAULT_EMOJIS[si % len(DEFAULT_EMOJIS)]]}
+        _m = re.search(r"\b(1[0-9]{3}|20[0-4][0-9])\b", sentences[si].replace("*", ""))
+        if _m and spec.get("type", "emoji") == "emoji":
+            spec = dict(spec, type="year", year=_m.group(1))
         spec = dict(spec, _style=si % 4 if si > 0 else 0)
         draw_visual(im, spec, local, t, accent, vis_fonts)
         im = transition(im, si, local)
