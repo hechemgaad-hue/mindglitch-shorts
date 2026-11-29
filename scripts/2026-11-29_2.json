@@ -1,0 +1,49 @@
+{
+ "palette": 0,
+ "voice": "am_michael",
+ "hook": "Three tiny tricks that make people say yes.",
+ "facts": [
+  "One: *foot in the door*. Ask small first, then big.",
+  "Two: *door in the face*. Ask huge first, then smaller.",
+  "Three: *low-ball*. Get a yes, then reveal the extra cost."
+ ],
+ "outro": "Spot them, and you can say no.",
+ "visuals": [
+  {
+   "type": "emoji",
+   "emojis": [
+    "🤝",
+    "✨"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🦶",
+    "🚪"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🚪",
+    "😮"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🏷️",
+    "💸"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🛡️",
+    "🙅"
+   ]
+  }
+ ],
+ "title": "Psychology Facts"
+}

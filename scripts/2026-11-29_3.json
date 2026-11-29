@@ -1,0 +1,56 @@
+{
+ "palette": 1,
+ "voice": "bm_george",
+ "hook": "Do this one thing to remember more.",
+ "facts": [
+  "Read it *out loud* instead of silently.",
+  "In *2010*, researchers found spoken words were remembered *better*.",
+  "It's called the *production effect*.",
+  "Saying it makes it *distinctive* in your memory."
+ ],
+ "outro": "Try it today, out loud.",
+ "visuals": [
+  {
+   "type": "emoji",
+   "emojis": [
+    "🧠",
+    "💡"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🗣️",
+    "📖"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🔬",
+    "📈"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🏷️",
+    "🧠"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "⭐",
+    "💭"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🎤"
+   ]
+  }
+ ],
+ "title": "Psychology Facts"
+}

@@ -1,0 +1,57 @@
+{
+ "palette": 4,
+ "voice": "af_heart",
+ "hook": "A horse that could do math fooled Germany.",
+ "facts": [
+  "Around *1904*, Clever Hans tapped out answers to math questions.",
+  "In *1907*, psychologist Oskar Pfungst tested him carefully.",
+  "If the questioner didn't know the answer, Hans *failed*.",
+  "He was reading tiny *body cues*, not numbers."
+ ],
+ "outro": "Smart horse. Just not at math.",
+ "visuals": [
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐴",
+    "🧮"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🎩",
+    "📰"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🧪",
+    "📋"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🙈",
+    "❓"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "👀",
+    "🧍"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐴",
+    "😏"
+   ]
+  }
+ ],
+ "title": "Psychology Facts"
+}

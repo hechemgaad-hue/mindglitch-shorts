@@ -1,0 +1,57 @@
+{
+ "palette": 2,
+ "voice": "bf_emma",
+ "hook": "What if your decisions got smarter in another language?",
+ "facts": [
+  "In *2012*, researchers tested people on risky choices.",
+  "Some used their *native* language. Others used a *foreign* one.",
+  "In a foreign language, people showed *less* bias.",
+  "Researchers think it creates *emotional distance*."
+ ],
+ "outro": "Sometimes a second language helps you choose.",
+ "visuals": [
+  {
+   "type": "emoji",
+   "emojis": [
+    "🌍",
+    "🗣️"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🔬",
+    "🎲"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🗨️",
+    "🌐"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "⚖️",
+    "🧠"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🧊",
+    "💭"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "✅",
+    "🗣️"
+   ]
+  }
+ ],
+ "title": "Psychology Facts"
+}

@@ -1,0 +1,57 @@
+{
+ "palette": 3,
+ "voice": "af_bella",
+ "hook": "How many animals did Moses take on the ark?",
+ "facts": [
+  "Most people answer *two*, without noticing anything wrong.",
+  "But it was *Noah*, not Moses, who built the ark.",
+  "Psychologists call this the *Moses illusion*, studied since *1981*.",
+  "Your brain *skims* sentences that sound right."
+ ],
+ "outro": "The real answer? Zero.",
+ "visuals": [
+  {
+   "type": "emoji",
+   "emojis": [
+    "🦁",
+    "🐘"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "2️⃣",
+    "🐾"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🚢",
+    "👴"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "📚",
+    "🧠"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🔍",
+    "⏩"
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🙅",
+    "🚢"
+   ]
+  }
+ ],
+ "title": "Psychology Facts"
+}
