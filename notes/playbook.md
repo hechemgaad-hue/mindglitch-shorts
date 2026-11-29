@@ -174,3 +174,7 @@ But : que chaque vidéo soit clairement différente des autres et utile au spect
 ### 2026-11-29 (nuit) - Controle performance : 32e controle sans stat par video, aucun verdict
 - Metricool (videos published in range 25->29/11) renvoie 0 ligne. Evolution chaine inchangee : 22/11 13 vues, 23/11 2, 24/11 4, 25-28/11 null. Aucun chiffre par video : ni verdict 4 h/48 h ni changement de strategie. Configuration active inchangee.
 - Action proprietaire (urgent, >12 jours sans donnees par video) : verifier YouTube Studio (avertissements, visibilite des Shorts depuis le 22/11, liaison Metricool) et fournir les vues par video.
+
+### 2026-11-29 (apres-midi) - Controle performance : 33e controle sans stat par video, aucun verdict
+- Metricool (videos published in range 25->29/11, metriques YTVP02/04/17/06/07/08/09/11/12) renvoie 0 ligne. Evolution chaine inchangee : 22/11 13 vues, 23/11 2, 24/11 4, 25-28/11 null. Aucun chiffre par video : ni verdict 4 h/48 h ni changement de strategie. Configuration active inchangee.
+- Action proprietaire (urgent, >12 jours sans donnees par video, chute chaine depuis le 22/11) : verifier YouTube Studio (avertissements, visibilite des Shorts, liaison Metricool) et fournir les vues par video.
