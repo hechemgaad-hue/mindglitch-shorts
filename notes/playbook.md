@@ -182,3 +182,7 @@ But : que chaque vidéo soit clairement différente des autres et utile au spect
 ### 2026-11-29 (soir) - Controle performance : 34e controle sans stat par video, aucun verdict
 - Metricool (videos published in range 25->29/11, metriques YTVP02/04/17/06/07/08/09/11/12) renvoie 0 ligne. Evolution chaine inchangee : 22/11 13 vues, 23/11 2, 24/11 4, 25-27/11 null, abonnes 14 stables. Aucun chiffre par video : ni verdict 4 h/48 h ni changement de strategie. Configuration active inchangee.
 - Action proprietaire (urgent) : verifier YouTube Studio (avertissements, visibilite des Shorts depuis le 22/11, liaison Metricool) et fournir les vues par video.
+
+### 2026-11-30 (nuit) - Controle performance : ACCES METRICOOL REFUSE (403), aucun verdict
+- getAnalyticsDataByMetrics (brandId 7124296) renvoie 403 "Access denied to blog 7124296" (videos published in range 26->30/11 et evolution YTEV02/13). getBrandSettings ne liste plus que 5 marques (Crystal Slice, Forge Cuts, Wobble Cuts, Frost Cuts, Sudsy Slice, creees le 29/11 au soir) : le blogId MindGlitch n'est plus accessible depuis ce compte. Aucun chiffre, donc aucun verdict ni changement de strategie. Configuration active inchangee.
+- Action proprietaire (urgent) : verifier que la marque MindGlitch existe toujours dans Metricool et que le connecteur pointe vers le bon compte (ou donner le nouveau blogId) ; les tâches de publication utilisant le blogId 7124296 sont probablement aussi bloquees.
