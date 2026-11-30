@@ -215,6 +215,78 @@ _gcache = {}
 DEFAULT_EMOJIS = ["🧠", "💡", "🤯", "👀", "⚡", "🔥"]
 
 
+# ---------- scènes précises : mots-clés -> emojis (remplace les emojis génériques) ----------
+GENERIC_EMOJIS = set("🧠 🔍 🔁 🔄 ❓ 💭 🏷️ 🤔 ✨ ⏩ ⏪ 🔬 📚 📝 💡 🤯 👀 🧍 🧪 📊 📈 📉 🤷".split())
+CONCEPTS = [
+    (r"\b(ark|noah|moses|bible|biblical)\b", ["🚢", "🌊"]),
+    (r"\b(sleep|sleeping|asleep|nap|dream\w*)\b", ["😴", "🌙"]),
+    (r"\b(memory|memories|remember\w*|forget\w*|forgot\w*)\b", ["🗂️", "💾"]),
+    (r"\b(money|pay|paid|price|cash|dollars?|salary|rich)\b", ["💰", "💸"]),
+    (r"\b(music|song|songs|melody)\b", ["🎵", "🎧"]),
+    (r"\b(friends?|friendship|social)\b", ["👫", "💬"]),
+    (r"\b(love|romantic|relationship|partner)\b", ["❤️", "💑"]),
+    (r"\b(fear|afraid|scared|anxiety|anxious)\b", ["😨", "💓"]),
+    (r"\b(angry|anger|rage)\b", ["😡", "🔥"]),
+    (r"\b(happy|happiness|joy|smile\w*)\b", ["😄", "☀️"]),
+    (r"\b(sad|sadness|cry|crying|lonely|loneliness)\b", ["😢", "🌧️"]),
+    (r"\b(food|eat|eating|hungry|meal|snack\w*)\b", ["🍽️", "🍕"]),
+    (r"\b(exercise|workout|run|running|walk\w*|gym)\b", ["🏃", "💪"]),
+    (r"\b(phone|smartphone|screen|scroll\w*)\b", ["📱", "👇"]),
+    (r"\b(time|clock|hours?|minutes?|deadline)\b", ["⏰", "⌛"]),
+    (r"\b(language|languages|words?|speak\w*|native)\b", ["🗣️", "🔤"]),
+    (r"\b(read|reading|book|books)\b", ["📖", "👓"]),
+    (r"\b(write|writing|wrote|journal\w*|diary)\b", ["✍️", "📓"]),
+    (r"\b(school|students?|exam|test|class)\b", ["🎒", "🏫"]),
+    (r"\b(work|job|boss|office|career)\b", ["💼", "🏢"]),
+    (r"\b(team|group|crowd|together)\b", ["👥", "🤝"]),
+    (r"\b(choice|choices|choose|decision|decide\w*)\b", ["🔀", "⚖️"]),
+    (r"\b(future|predict\w*|forecast)\b", ["🔮", "🚀"]),
+    (r"\b(past|history|hindsight|ago)\b", ["🕰️", "📜"]),
+    (r"\b(eye|eyes|look|looking|see|saw|vision|visual)\b", ["👁️", "🔭"]),
+    (r"\b(ear|ears|hear|hearing|sound|noise|voice)\b", ["👂", "🔊"]),
+    (r"\b(face|faces|smile|expression)\b", ["🙂", "🎭"]),
+    (r"\b(color|colors|colour|red|blue)\b", ["🎨", "🌈"]),
+    (r"\b(heart|pulse|blood)\b", ["❤️", "🩺"]),
+    (r"\b(stress\w*|pressure|burnout)\b", ["😰", "🌋"]),
+    (r"\b(confidence|confident|ego|pride)\b", ["🦚", "👑"]),
+    (r"\b(lie|lies|lying|liar|fake|false)\b", ["🤥", "🎭"]),
+    (r"\b(habit|habits|routine)\b", ["🔂", "📆"]),
+    (r"\b(goal|goals|plan|plans|target)\b", ["🎯", "🗺️"]),
+    (r"\b(fail\w*|mistake|mistakes|wrong)\b", ["💥", "❌"]),
+    (r"\b(win|winner|winners|success\w*|best)\b", ["🏆", "🥇"]),
+    (r"\b(animals?|dog|dogs|cat|cats)\b", ["🐶", "🐱"]),
+    (r"\b(brain|neurons?|cortex)\b", ["🧠", "⚡"]),
+    (r"\b(cold|ice|winter|freez\w*)\b", ["🥶", "❄️"]),
+    (r"\b(hot|heat|summer|sun)\b", ["🥵", "☀️"]),
+]
+
+
+def concept_emojis(sentence, original):
+    """Remplace les emojis génériques d'une scène par des emojis liés aux mots de la phrase."""
+    txt = sentence.replace("*", "").lower()
+    found = []
+    for pat, ems in CONCEPTS:
+        if re.search(pat, txt):
+            found.append(ems)
+    if not found:
+        return original
+    keep = [e for e in original if e not in GENERIC_EMOJIS]
+    if len(keep) == len(original):
+        return original  # déjà précis
+    n = max(len(original), 2)
+    out = list(keep)
+    for ems in found:  # 1er tour : un emoji par concept trouvé
+        for e in ems:
+            if e not in out and len(out) < n:
+                out.append(e)
+                break
+    for ems in found:  # 2e tour : compléter avec le 2e emoji des concepts
+        for e in ems:
+            if e not in out and len(out) < n:
+                out.append(e)
+    return out[:n]
+
+
 def emoji_img(ch):
     if ch in _ecache:
         return _ecache[ch]
@@ -556,6 +628,8 @@ def main(script_path, out):
         _m = re.search(r"\b(1[0-9]{3}|20[0-4][0-9])\b", sentences[si].replace("*", ""))
         if _m and spec.get("type", "emoji") == "emoji":
             spec = dict(spec, type="year", year=_m.group(1))
+        if spec.get("type", "emoji") in ("emoji", "year") and spec.get("emojis"):
+            spec = dict(spec, emojis=concept_emojis(sentences[si], spec["emojis"]))
         spec = dict(spec, _style=si % 4 if si > 0 else 0)
         draw_visual(im, spec, local, t, accent, vis_fonts)
         im = transition(im, si, local)

@@ -32,7 +32,7 @@ Ne jamais modifier ni supprimer une publication Metricool existante.
 - [ ] Scènes composées (plusieurs emojis dessinant une situation) au lieu de paires génériques
 - [ ] Particules d'emojis (pluie, explosion) au moment de la révélation
 - [x] Sous-titres : éviter les coupes de phrase en fragments orphelins en regroupant par unités de sens (fait 2026-11-22)
-- [ ] Scènes à pair d'emojis générique (ex. 🔁❓ pour "switch", 🏫🌍 pour "schools") : dictionnaire de scènes plus précises
+- [ ] Scènes à pair d'emojis générique (ex. 🔁❓ pour "switch", 🏫🌍 pour "schools") : dictionnaire de scènes plus précises (prototype dans make_short_next.py depuis 2026-11-30, NON promu : affiner les concepts abstraits)
 - [x] Pauses dramatiques avant la révélation (fait 2026-11-26) ; reste : vitesse de voix légèrement variable
 - [ ] Musique différente selon la palette (tonalité, tempo, instrumentation)
 - [ ] Mise en avant visuelle de la révélation (zoom plus fort, mot en grand plein écran)
@@ -152,3 +152,13 @@ Ne jamais modifier ni supprimer une publication Metricool existante.
 - Changé : make_short.py -> nouveau visuel "year" : si la phrase contient une année (1000-2049) et que le visuel prévu est une paire d'emojis, grande année animée (300 px, pop) + filet + 2 petits emojis dessous.
 - Test (scripts/2026-11-28_3, ancien vs nouveau, 8 images + ffprobe) : 1080x1920, aac, 22,58 s identique, -14,4 -> -14,3 dB, crête -1,6 -> -0,9 dB (pas d'écrêtage) ; années 1957 et 1962 plein écran lisibles, sous-titres et autres scènes inchangés. Promu (make_short_stable.py = version précédente).
 - Note cohérence avec le fond sur les phrases à année avant/après : 2,5 -> 4 (estimé).
+
+### 2026-11-30 - Dictionnaire de concepts pour emojis génériques (NON promu)
+- Constaté (10 vidéos des 28 et 29/11, planches de 6 images pour 4 d'entre elles, ffprobe, volumedetect sur les 10) : toutes 1080x1920 + audio, 16,6 à 28,8 s, volume moyen -13,7 à -14,7 dB, crête -1,4 à -1,7 dB (28_1 : 0,0 dB, rendue avant le limiteur). performance.json : toujours aucune statistique par vidéo, croisement impossible.
+- Défauts : paires génériques dominantes (🧠 42 occurrences dans scripts/, 🦁🐘 pour "animals", 🔬📈 pour "researchers found", 🏷️🧠, 🥶 vs ❄️), calendrier "July 17" pour "hindsight" (28_2), tailles de sous-titres inégales, haut d'écran vide. Sous-titres entiers, égaliseur, transitions, cartes année OK.
+- Notes moyennes (estimées) : lisibilité 4,5 ; illustration 3 ; rythme 4 ; son 4 ; cohérence fond 3 ; différence 3,5 ; faits non revérifiés.
+- Essayé : make_short_next.py -> CONCEPTS (~40 motifs mots-clés -> emojis) + concept_emojis() : remplace seulement les emojis génériques d'une scène selon les mots de la phrase.
+- Test (scripts/2026-11-29_3, ancien vs nouveau, 8 images + ffprobe) : 1080x1920, aac, 18,25 s, -13,7 dB/-1,6 dB identiques, sous-titres et rythme inchangés. Un 1er essai donnait des scènes à un seul emoji (corrigé). Résultat visuel MITIGÉ : "spoken words" -> 🗣️ plus précis, mais "memory" -> 🗂️💾 pas meilleur que 🧠💡 (concepts abstraits mal servis). Non promu (pas de gain net démontré).
+- Suite : retirer/affiner les concepts abstraits (memory, time, look, see, best, test), ne garder que les concrets (objets, animaux, lieux, actions), puis re-tester sur 2-3 scripts.
+- Nouvelles idées : mot-clé géant en filigrane pour les concepts abstraits (au lieu d'un emoji faible) ; remplacer le calendrier "July 17" par 🔮/⏪ quand la phrase n'a pas de date.
+
