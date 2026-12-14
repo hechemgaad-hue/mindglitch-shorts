@@ -1,7 +1,126 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
- "channels": {},
- "tiktok": {},
- "remakes": []
+ "channels": {
+  "crystal": {
+   "title_patterns": [
+    "What Happens When You Cut {ax} {n} Times?",
+    "1 Cut vs {n} Cuts on {ax}",
+    "{n} Cuts Through {ax}",
+    "{x}: 1 Cut vs {n} Cuts"
+   ],
+   "prefer_objects": [
+    "box:Emerald",
+    "gem:Sapphire",
+    "sphere:Clear",
+    "box:Aqua",
+    "box:Ruby"
+   ]
+  },
+  "frost": {
+   "s4": [
+    10000,
+    20000,
+    50000
+   ]
+  }
+ },
+ "tiktok": {
+  "football": {
+   "prefer_topics": [
+    "messi",
+    "ronaldo"
+   ],
+   "avoid_topics": [
+    "doue"
+   ]
+  }
+ },
+ "remakes": [
+  {
+   "key": "debate-7717618782000188694-v2",
+   "network": "tiktok",
+   "kind": "debate",
+   "topic": "nuclear",
+   "blog_id": 8447348,
+   "publish_at_paris": "2026-12-15T15:47:00",
+   "title": "Is nuclear power too dangerous? Pick a side in the comments. #debate #fyp #opinion #thoughts Sources: Our World in Data",
+   "changes": {},
+   "reason": "0 vue et 0 like après 4 jours : vidéo non distribuée (aucune impression), à republier avec l'accroche « Pick a side before you watch » déjà utilisée pour les posts du 15/12."
+  },
+  {
+   "key": "crystal-HjfcAVjzBFM-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "Satisfying Rose Glass Orb Cuts: 1, 20, 50, 5,000",
+   "object": "sphere:Rose",
+   "changes": {
+    "s4": [
+     50000
+    ],
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ]
+   },
+   "reason": "2 vues en 7 jours : quasiment aucune diffusion ; titre en liste « Cuts: 1, 20, 50, 5,000 » peu lisible et 5 000 coupes peu spectaculaire pour un orbe."
+  },
+  {
+   "key": "crystal-q3wnXaPy_U0-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "Satisfying Sapphire Glass Orb Cuts: 1, 5, 200, 5,000",
+   "object": "sphere:Sapphire",
+   "changes": {
+    "s4": [
+     50000
+    ],
+    "title_patterns": [
+     "What Happens When You Cut {ax} {n} Times?"
+    ]
+   },
+   "reason": "616 vues, rétention 3 s : titre en liste de nombres peu clair et final à 5 000 coupes pas assez spectaculaire."
+  },
+  {
+   "key": "crystal-VFzypmfSBJU-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "I Cut an Aqua Glass Orb 10,000 Times",
+   "object": "sphere:Aqua",
+   "changes": {
+    "s4": [
+     50000
+    ],
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ]
+   },
+   "reason": "889 vues : les orbes de verre sont l'objet le plus faible de la chaîne (3 des 4 orbes sous 1 000) ; passer à 50 000 coupes et au format « 1 Cut vs » qui a porté l'orbe clair (1 183)."
+  },
+  {
+   "key": "crystal-c-XwHuKsaPw-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "Crushing an Aqua Crystal With 10,000 Cuts",
+   "object": "gem:Aqua",
+   "changes": {
+    "title_patterns": [
+     "{n} Cuts Through {ax}"
+    ]
+   },
+   "reason": "901 vues : titre « Crushing … With » moins accrocheur ; le même nombre de coupes sur un cristal saphir titré « 10,000 Cuts Through » a fait 1 214."
+  },
+  {
+   "key": "crystal-kcwFkEypeX8-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "Satisfying Rose Crystal Cuts: 1, 10, 100, 50,000",
+   "object": "gem:Rose",
+   "changes": {
+    "title_patterns": [
+     "What Happens When You Cut {ax} {n} Times?"
+    ]
+   },
+   "reason": "908 vues : titre en liste « Cuts: 1, 10, 100, 50,000 » peu clair (3e vidéo bloquée avec ce format)."
+  }
+ ]
 }

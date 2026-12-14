@@ -1,1 +1,1744 @@
-{"videos": {}}
+{
+ "videos": {
+  "8chEBV9Pz-c": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Kiwi: 1 Cut vs 50,000 Cuts",
+   "published": "2026-12-11T02:46:35",
+   "duration_s": null,
+   "object": "kiwi",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 85.6,
+     "views": 1132,
+     "avg_view_duration_s": 9.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1132,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 85.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "rZVTGVlkc6k": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "5,000 Cuts Later: What's Left of a Golden Kiwi",
+   "published": "2026-12-10T15:25:50",
+   "duration_s": null,
+   "object": "golden_kiwi",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 97.0,
+     "views": 1292,
+     "avg_view_duration_s": 8.0,
+     "likes": 6,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1292,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 97.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "seZliw2sl3A": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "1 Cut vs 10,000 Cuts on a Grapefruit",
+   "published": "2026-12-09T21:26:44",
+   "duration_s": null,
+   "object": "grapefruit",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 114.9,
+     "views": 1074,
+     "avg_view_duration_s": 9.0,
+     "likes": 8,
+     "shares": 1
+    }
+   ],
+   "views_24h": 1074,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 114.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "FxxACSucYTg": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Pear: 1 Cut vs 10,000 Cuts",
+   "published": "2026-12-09T14:29:43",
+   "duration_s": null,
+   "object": "pear",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 121.9,
+     "views": 1049,
+     "avg_view_duration_s": 8.0,
+     "likes": 9,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1049,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 121.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "ltwDu2c4ct8": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Green Apple: 1 Cut vs 20,000 Cuts",
+   "published": "2026-12-09T03:17:32",
+   "duration_s": null,
+   "object": "green_apple",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 133.1,
+     "views": 1110,
+     "avg_view_duration_s": 6.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1110,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 133.1 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "qlZq3tD-80o": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "What Happens When You Cut a Lemon 10,000 Times?",
+   "published": "2026-12-08T23:43:38",
+   "duration_s": null,
+   "object": "lemon",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 136.7,
+     "views": 9166,
+     "avg_view_duration_s": 5.0,
+     "likes": 28,
+     "shares": 0
+    }
+   ],
+   "views_24h": 9166,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 136.7 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "ZjctiHMDf9g": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Grapefruit Under 50,000 Cuts",
+   "published": "2026-12-08T22:58:53",
+   "duration_s": null,
+   "object": "grapefruit",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 137.4,
+     "views": 1237,
+     "avg_view_duration_s": 7.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1237,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 137.4 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "UV9BX0oDBfo": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "1 Cut vs 20,000 Cuts on a Golden Kiwi",
+   "published": "2026-12-07T07:21:43",
+   "duration_s": null,
+   "object": "golden_kiwi",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 177.0,
+     "views": 1138,
+     "avg_view_duration_s": 9.0,
+     "likes": 10,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1138,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 177.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "UQXYOgYqPCI": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "1 Cut vs 100,000 Cuts on a Yellow Watermelon",
+   "published": "2026-12-07T00:47:38",
+   "duration_s": null,
+   "object": "yellow_watermelon",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 183.6,
+     "views": 2602,
+     "avg_view_duration_s": 10.0,
+     "likes": 6,
+     "shares": 2
+    }
+   ],
+   "views_24h": 2602,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 183.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "UFtuidwQZ6s": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "1 Cut vs 10,000 Cuts on a Cucumber",
+   "published": "2026-12-06T21:07:43",
+   "duration_s": null,
+   "object": "cucumber",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 187.3,
+     "views": 2232,
+     "avg_view_duration_s": 9.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 2232,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 187.3 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "5e5So3kudAE": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "What Happens When You Cut a Kiwi 20,000 Times?",
+   "published": "2026-12-06T08:04:18",
+   "duration_s": null,
+   "object": "kiwi",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 200.3,
+     "views": 2395,
+     "avg_view_duration_s": 10.0,
+     "likes": 10,
+     "shares": 0
+    }
+   ],
+   "views_24h": 2395,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 200.3 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "gJkpRgqDF0k": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Slicing a Red Apple Until Nothing's Left",
+   "published": "2026-12-05T14:39:42",
+   "duration_s": null,
+   "object": "red_apple",
+   "cuts": null,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 217.7,
+     "views": 6196,
+     "avg_view_duration_s": 8.0,
+     "likes": 22,
+     "shares": 1
+    }
+   ],
+   "views_24h": 6196,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 217.7 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "aerg8Yj6E8A": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Dragon Fruit: 1 Cut vs 10,000 Cuts",
+   "published": "2026-12-04T22:20:51",
+   "duration_s": null,
+   "object": "dragon_fruit",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 234.0,
+     "views": 1163,
+     "avg_view_duration_s": 9.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1163,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 234.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "K7SLgUxFGfY": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Golden Apple: 1 Cut vs 50,000 Cuts",
+   "published": "2026-12-04T16:26:37",
+   "duration_s": null,
+   "object": "golden_apple",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 239.9,
+     "views": 1618,
+     "avg_view_duration_s": 10.0,
+     "likes": 11,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1618,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 239.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "zRCAwI00el0": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Blood Orange Under 10,000 Cuts",
+   "published": "2026-12-04T08:48:44",
+   "duration_s": null,
+   "object": "blood_orange",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 247.6,
+     "views": 1106,
+     "avg_view_duration_s": 9.0,
+     "likes": 9,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1106,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 247.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "xblWfPQ9tqM": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Slicing a Strawberry Roll Again and Again (20,000 Cuts)",
+   "published": "2026-12-11T04:24:38",
+   "duration_s": null,
+   "object": "strawberry_roll",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 84.0,
+     "views": 1019,
+     "avg_view_duration_s": 11.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1019,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 84.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "kgkbaLbbxuQ": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "I Sliced a Red Velvet Cake 20,000 Times",
+   "published": "2026-12-11T00:47:42",
+   "duration_s": null,
+   "object": "red_velvet",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 87.6,
+     "views": 1738,
+     "avg_view_duration_s": 22.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1738,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 87.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "y9RuCGPM9cA": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "I Sliced a Chocolate Cake 100,000 Times",
+   "published": "2026-12-10T22:58:51",
+   "duration_s": null,
+   "object": "chocolate_cake",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 89.4,
+     "views": 1183,
+     "avg_view_duration_s": 10.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1183,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 89.4 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "dtdNusK9TOs": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Strawberry Roll: 1 Cut vs 20,000 Cuts",
+   "published": "2026-12-10T14:23:34",
+   "duration_s": null,
+   "object": "strawberry_roll",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 98.0,
+     "views": 1333,
+     "avg_view_duration_s": 12.0,
+     "likes": 3,
+     "shares": 1
+    }
+   ],
+   "views_24h": 1333,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 98.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "uyVF3dBNgL0": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "How Many Pieces From a Matcha Roll? 50,000 Cuts",
+   "published": "2026-12-10T11:26:42",
+   "duration_s": null,
+   "object": "matcha_roll",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 100.9,
+     "views": 1368,
+     "avg_view_duration_s": 8.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1368,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 100.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "wOnusq0JM4s": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Bread Loaf: 1 Cut vs 50,000 Cuts",
+   "published": "2026-12-09T23:47:43",
+   "duration_s": null,
+   "object": "bread",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 112.6,
+     "views": 1498,
+     "avg_view_duration_s": 9.0,
+     "likes": 6,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1498,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 112.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "vkBIFx71C3E": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "How Many Pieces From a Yule Log? 100,000 Cuts",
+   "published": "2026-12-09T22:26:37",
+   "duration_s": null,
+   "object": "yule_log",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 113.9,
+     "views": 1365,
+     "avg_view_duration_s": 14.0,
+     "likes": 2,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1365,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 113.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "4UDGp4F8tSY": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "How Many Pieces From a Pistachio Cake? 5,000 Cuts",
+   "published": "2026-12-09T17:24:51",
+   "duration_s": null,
+   "object": "pistachio_cake",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 119.0,
+     "views": 1238,
+     "avg_view_duration_s": 8.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1238,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 119.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "BgxtNs4sOks": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "5,000 Cuts On a Red Velvet Cake",
+   "published": "2026-12-09T07:45:49",
+   "duration_s": null,
+   "object": "red_velvet",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 128.6,
+     "views": 3084,
+     "avg_view_duration_s": 10.0,
+     "likes": 19,
+     "shares": 0
+    }
+   ],
+   "views_24h": 3084,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 128.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "eRvO7w2c6fE": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "100,000 Cuts On a Blueberry Cake",
+   "published": "2026-12-08T18:37:36",
+   "duration_s": null,
+   "object": "blueberry_cake",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 141.8,
+     "views": 1216,
+     "avg_view_duration_s": 7.0,
+     "likes": 5,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1216,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 141.8 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "yEl1oGLxWAM": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Slicing a Yule Log Again and Again (10,000 Cuts)",
+   "published": "2026-12-08T13:04:52",
+   "duration_s": null,
+   "object": "yule_log",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 147.3,
+     "views": 1453,
+     "avg_view_duration_s": 7.0,
+     "likes": 6,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1453,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 147.3 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "kSF5F-gihw8": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "1 Cut vs 100,000 Cuts on a Lemon Cake",
+   "published": "2026-12-07T22:48:47",
+   "duration_s": null,
+   "object": "lemon_cake",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 161.6,
+     "views": 1869,
+     "avg_view_duration_s": 8.0,
+     "likes": 12,
+     "shares": 1
+    }
+   ],
+   "views_24h": 1869,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 161.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "PLoHJ69gTRA": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "1 Cut vs 100,000 Cuts on a Chocolate Cake",
+   "published": "2026-12-07T14:54:12",
+   "duration_s": null,
+   "object": "chocolate_cake",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 169.5,
+     "views": 2087,
+     "avg_view_duration_s": 9.0,
+     "likes": 11,
+     "shares": 0
+    }
+   ],
+   "views_24h": 2087,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 169.5 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "924AXKgrP00": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Satisfying Strawberry Cake Slicing (20,000 Cuts)",
+   "published": "2026-12-07T03:07:36",
+   "duration_s": null,
+   "object": "strawberry_cake",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 181.3,
+     "views": 1412,
+     "avg_view_duration_s": 8.0,
+     "likes": 6,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1412,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 181.3 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "9Gd2ukwryU0": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Slicing a Caramel Cake Again and Again (20,000 Cuts)",
+   "published": "2026-12-04T17:55:42",
+   "duration_s": null,
+   "object": "caramel_cake",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 238.5,
+     "views": 2276,
+     "avg_view_duration_s": 8.0,
+     "likes": 11,
+     "shares": 0
+    }
+   ],
+   "views_24h": 2276,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 238.5 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "VFzypmfSBJU": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "I Cut an Aqua Glass Orb 10,000 Times",
+   "published": "2026-12-10T21:48:41",
+   "duration_s": null,
+   "object": "sphere:Aqua",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 90.6,
+     "views": 889,
+     "avg_view_duration_s": 5.0,
+     "likes": 5,
+     "shares": 0
+    }
+   ],
+   "views_24h": 889,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 90.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "zZIBS90eCVo": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Crushing a Topaz Glass Block With 100,000 Cuts",
+   "published": "2026-12-10T20:47:52",
+   "duration_s": null,
+   "object": "box:Topaz",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 91.6,
+     "views": 1056,
+     "avg_view_duration_s": 7.0,
+     "likes": 1,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1056,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 91.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "kcwFkEypeX8": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Satisfying Rose Crystal Cuts: 1, 10, 100, 50,000",
+   "published": "2026-12-10T19:14:48",
+   "duration_s": null,
+   "object": "gem:Rose",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 93.1,
+     "views": 908,
+     "avg_view_duration_s": 5.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 908,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 93.1 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "c-XwHuKsaPw": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Crushing an Aqua Crystal With 10,000 Cuts",
+   "published": "2026-12-10T08:57:42",
+   "duration_s": null,
+   "object": "gem:Aqua",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 103.4,
+     "views": 901,
+     "avg_view_duration_s": 6.0,
+     "likes": 3,
+     "shares": 0
+    }
+   ],
+   "views_24h": 901,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 103.4 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "gE4D9j3IIzw": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Amethyst Crystal Cut 50,000 Times 💎",
+   "published": "2026-12-10T07:26:45",
+   "duration_s": null,
+   "object": "gem:Amethyst",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 104.9,
+     "views": 1063,
+     "avg_view_duration_s": 7.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1063,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 104.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "gaapZi0D29A": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "5,000 Cuts Through a Clear Crystal",
+   "published": "2026-12-10T04:09:45",
+   "duration_s": null,
+   "object": "gem:Clear",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 108.2,
+     "views": 1033,
+     "avg_view_duration_s": 8.0,
+     "likes": 5,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1033,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 108.2 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "OD5i_TwLvIc": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "I Cut a Rose Glass Block 20,000 Times",
+   "published": "2026-12-09T16:13:41",
+   "duration_s": null,
+   "object": "box:Rose",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 120.2,
+     "views": 1022,
+     "avg_view_duration_s": 5.0,
+     "likes": 5,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1022,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 120.2 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "fccRwh1sWlI": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "1 Cut vs 50,000 Cuts on a Clear Glass Orb",
+   "published": "2026-12-09T10:31:38",
+   "duration_s": null,
+   "object": "sphere:Clear",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 125.9,
+     "views": 1183,
+     "avg_view_duration_s": 7.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1183,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 125.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "DqWzSIWhG1s": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "1 Cut vs 100,000 Cuts on a Clear Glass Block",
+   "published": "2026-12-08T20:10:52",
+   "duration_s": null,
+   "object": "box:Clear",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 140.2,
+     "views": 1032,
+     "avg_view_duration_s": 5.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1032,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 140.2 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "-Mpxu5bjOWo": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Ruby Glass Block: 1 Cut vs 20,000 Cuts",
+   "published": "2026-12-08T15:52:43",
+   "duration_s": null,
+   "object": "box:Ruby",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 144.5,
+     "views": 1117,
+     "avg_view_duration_s": 3.0,
+     "likes": 5,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1117,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 144.5 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "HjfcAVjzBFM": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Satisfying Rose Glass Orb Cuts: 1, 20, 50, 5,000",
+   "published": "2026-12-07T21:01:37",
+   "duration_s": null,
+   "object": "sphere:Rose",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 163.4,
+     "views": 2,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
+   "views_24h": 2,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 163.4 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "q3wnXaPy_U0": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Satisfying Sapphire Glass Orb Cuts: 1, 5, 200, 5,000",
+   "published": "2026-12-07T17:46:48",
+   "duration_s": null,
+   "object": "sphere:Sapphire",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 166.6,
+     "views": 616,
+     "avg_view_duration_s": 3.0,
+     "likes": 5,
+     "shares": 0
+    }
+   ],
+   "views_24h": 616,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 166.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "cjls1PZYELg": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "1 Cut vs 50,000 Cuts on an Aqua Glass Block",
+   "published": "2026-12-07T15:54:12",
+   "duration_s": null,
+   "object": "box:Aqua",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 168.5,
+     "views": 3,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
+   "views_24h": 3,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 168.5 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "f075qIBXph4": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "1 Cut vs 50,000 Cuts on an Aqua Glass Block",
+   "published": "2026-12-07T15:47:47",
+   "duration_s": null,
+   "object": "box:Aqua",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 168.6,
+     "views": 1162,
+     "avg_view_duration_s": 5.0,
+     "likes": 6,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1162,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 168.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "lee_Tnx8IQ4": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "10,000 Cuts Through a Sapphire Crystal",
+   "published": "2026-12-06T09:31:20",
+   "duration_s": null,
+   "object": "gem:Sapphire",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 198.9,
+     "views": 1214,
+     "avg_view_duration_s": 6.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1214,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 198.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "mzCgTCAGmss": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Crushing a Sapphire Glass Block With 5,000 Cuts",
+   "published": "2026-12-05T23:22:49",
+   "duration_s": null,
+   "object": "box:Sapphire",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 209.0,
+     "views": 1013,
+     "avg_view_duration_s": 4.0,
+     "likes": 2,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1013,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 209.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "T3LCin0u6t4": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "5,000 Cuts Through an Amethyst Glass Orb",
+   "published": "2026-12-05T03:49:45",
+   "duration_s": null,
+   "object": "sphere:Amethyst",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 228.6,
+     "views": 1006,
+     "avg_view_duration_s": 4.0,
+     "likes": 2,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1006,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 228.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "5ZVChOAkg08": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "5,000 Cuts Through an Emerald Glass Block",
+   "published": "2026-12-04T15:27:06",
+   "duration_s": null,
+   "object": "box:Emerald",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 240.9,
+     "views": 1300,
+     "avg_view_duration_s": 5.0,
+     "likes": 3,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1300,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 240.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "fv0kTQHOpX4": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "I Cut a Golden Lava Log 20,000 Times",
+   "published": "2026-12-10T18:14:42",
+   "duration_s": null,
+   "object": "cylinder:Golden",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 94.1,
+     "views": 1109,
+     "avg_view_duration_s": 7.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1109,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 94.1 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "p411G8m7xE8": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Magma Magma Rock Cut 50,000 Times 🔥",
+   "published": "2026-12-10T16:12:42",
+   "duration_s": null,
+   "object": "box:Magma",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 96.2,
+     "views": 1166,
+     "avg_view_duration_s": 7.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1166,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 96.2 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "GH8vJJqjic4": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "1 Cut vs 10,000 Cuts on an Ember Lava Log",
+   "published": "2026-12-10T12:23:38",
+   "duration_s": null,
+   "object": "cylinder:Ember",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 100.0,
+     "views": 1341,
+     "avg_view_duration_s": 8.0,
+     "likes": 6,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1341,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 100.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "bRWn--SShb0": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Molten Magma Rock: 1 Cut vs 5,000 Cuts",
+   "published": "2026-12-10T00:42:44",
+   "duration_s": null,
+   "object": "box:Molten",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 111.7,
+     "views": 1006,
+     "avg_view_duration_s": 8.0,
+     "likes": 1,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1006,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 111.7 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "SpVZM_FR_Hc": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "20,000 Cuts Through a Molten Lava Ball",
+   "published": "2026-12-09T19:47:40",
+   "duration_s": null,
+   "object": "sphere:Molten",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 116.6,
+     "views": 1153,
+     "avg_view_duration_s": 7.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1153,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 116.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "qapb4fCgaiE": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Cutting a Magma Lava Log Until It's Dust (50,000 Cuts)",
+   "published": "2026-12-08T17:27:34",
+   "duration_s": null,
+   "object": "cylinder:Magma",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 142.9,
+     "views": 1083,
+     "avg_view_duration_s": 7.0,
+     "likes": 9,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1083,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 142.9 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "feI5ozhx-G4": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "I Cut a Golden Magma Rock 20,000 Times",
+   "published": "2026-12-08T12:14:42",
+   "duration_s": null,
+   "object": "box:Golden",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 148.1,
+     "views": 1162,
+     "avg_view_duration_s": 7.0,
+     "likes": 8,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1162,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 148.1 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "Z4WCUAYNfuE": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "10,000 Cuts Through a Magenta-Hot Steel Bar",
+   "published": "2026-12-07T16:59:17",
+   "duration_s": null,
+   "object": null,
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 167.4,
+     "views": 1327,
+     "avg_view_duration_s": 8.0,
+     "likes": 9,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1327,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 167.4 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "wfHTe82G5iE": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Red-Hot Steel Bar Under 10,000 Cuts",
+   "published": "2026-12-07T04:48:39",
+   "duration_s": null,
+   "object": null,
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 179.6,
+     "views": 1790,
+     "avg_view_duration_s": 8.0,
+     "likes": 8,
+     "shares": 2
+    }
+   ],
+   "views_24h": 1790,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 179.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "q9CuJa2cP3w": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Cutting an Orange-Hot Steel Ball Until It's Dust (100,000 Cuts)",
+   "published": "2026-12-06T22:49:46",
+   "duration_s": null,
+   "object": null,
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 185.6,
+     "views": 1507,
+     "avg_view_duration_s": 7.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1507,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 185.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "kLh1Z9-KIGk": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Red-Hot Steel Block Cut 50,000 Times 🔥",
+   "published": "2026-12-06T15:20:45",
+   "duration_s": null,
+   "object": null,
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 193.0,
+     "views": 1359,
+     "avg_view_duration_s": 7.0,
+     "likes": 8,
+     "shares": 2
+    }
+   ],
+   "views_24h": 1359,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 193.0 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "UIvVghp2ozQ": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "20,000 Cuts Through a White-Hot Steel Bar",
+   "published": "2026-12-06T11:06:58",
+   "duration_s": null,
+   "object": null,
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 197.3,
+     "views": 1256,
+     "avg_view_duration_s": 8.0,
+     "likes": 10,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1256,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 197.3 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "ZSDNKTXzYdk": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Magenta-Hot Steel Block: 1 Cut vs 5,000 Cuts",
+   "published": "2026-12-05T23:10:38",
+   "duration_s": null,
+   "object": null,
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 209.2,
+     "views": 1372,
+     "avg_view_duration_s": 7.0,
+     "likes": 9,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1372,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 209.2 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "vOnYFtL-4TI": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Yellow-Hot Steel Ball: 1 Cut vs 50,000 Cuts",
+   "published": "2026-12-05T00:12:34",
+   "duration_s": null,
+   "object": null,
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 232.2,
+     "views": 1082,
+     "avg_view_duration_s": 8.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1082,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 232.2 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "ju9xw4Roc0I": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "1 Cut vs 10,000 Cuts on a Red-Hot Steel Ball",
+   "published": "2026-12-04T19:06:03",
+   "duration_s": null,
+   "object": null,
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 237.3,
+     "views": 1379,
+     "avg_view_duration_s": 8.0,
+     "likes": 13,
+     "shares": 2
+    }
+   ],
+   "views_24h": 1379,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 237.3 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "UzNJ6pLrs_0": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "Mint Ice Crystal Under 50,000 Cuts",
+   "published": "2026-12-07T18:48:22",
+   "duration_s": null,
+   "object": "gem:Mint",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 165.6,
+     "views": 1380,
+     "avg_view_duration_s": 10.0,
+     "likes": 9,
+     "shares": 1
+    }
+   ],
+   "views_24h": 1380,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 165.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "cuzI9DuZ1kk": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "Clear Ice Block Under 20,000 Cuts",
+   "published": "2026-12-06T18:08:18",
+   "duration_s": null,
+   "object": "box:Clear",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 190.2,
+     "views": 1248,
+     "avg_view_duration_s": 7.0,
+     "likes": 5,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1248,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 190.2 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "GBJIVbcxSek": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "Icy Satisfying Cuts: Mint Ice Block (20,000)",
+   "published": "2026-12-06T14:16:46",
+   "duration_s": null,
+   "object": "box:Mint",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 194.1,
+     "views": 1251,
+     "avg_view_duration_s": 4.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1251,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 194.1 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "wkqkHFKrhA4": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "20,000 Cuts Through a Glacier Blue Ice Ball",
+   "published": "2026-12-06T06:56:38",
+   "duration_s": null,
+   "object": "sphere:Glacier Blue",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 201.4,
+     "views": 1346,
+     "avg_view_duration_s": 6.0,
+     "likes": 9,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1346,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 201.4 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "26q5d8Tbjp0": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "5,000 Cuts Through a Golden Ice Ball",
+   "published": "2026-12-05T01:05:05",
+   "duration_s": null,
+   "object": "sphere:Golden",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 231.3,
+     "views": 1090,
+     "avg_view_duration_s": 6.0,
+     "likes": 3,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1090,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 231.3 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "aH8OeUfTgIA": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "Violet Ice Ball Cut 5,000 Times ❄️",
+   "published": "2026-12-04T07:11:42",
+   "duration_s": null,
+   "object": "sphere:Violet",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 249.2,
+     "views": 991,
+     "avg_view_duration_s": 6.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 991,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 249.2 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "uqpkmPxOTCQ": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "I Cut a Glacier Blue Ice Crystal 10,000 Times",
+   "published": "2026-12-03T23:56:43",
+   "duration_s": null,
+   "object": "gem:Glacier Blue",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 256.4,
+     "views": 1140,
+     "avg_view_duration_s": 5.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1140,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 256.4 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-14"
+  },
+  "https://www.tiktok.com/@ragefc.duels/video/7717661129345994006": {
+   "channel": "football",
+   "network": "tiktok",
+   "blog_id": 8447333,
+   "title": "Olise or Doue? Drop your pick in the comments. #football #soccer #olise #doue #goat #fyp",
+   "topic": "olise-doue",
+   "published": "2026-12-10T13:06:36",
+   "duration_s": 22,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 99.3,
+     "views": 159,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 4,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 159,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 99.3 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "https://www.tiktok.com/@ragefc.duels/video/7717592997289790742": {
+   "channel": "football",
+   "network": "tiktok",
+   "blog_id": 8447333,
+   "title": "Yamal or Doue? Drop your pick in the comments. #football #soccer #yamal #doue #goat #fyp",
+   "topic": "yamal-doue",
+   "published": "2026-12-10T08:42:16",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 103.7,
+     "views": 172,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 3,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 172,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 103.7 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "https://www.tiktok.com/@ragefc.duels/video/7716152321016728854": {
+   "channel": "football",
+   "network": "tiktok",
+   "blog_id": 8447333,
+   "title": "Messi or Ronaldo? Drop your pick in the comments. #football #soccer #messi #ronaldo #goat #fyp",
+   "topic": "messi-ronaldo",
+   "published": "2026-12-06T11:31:38",
+   "duration_s": 31,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 196.9,
+     "views": 647,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 8,
+     "shares": 1,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 647,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 196.9 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "https://www.tiktok.com/@user9084083669611/video/7717618782000188694": {
+   "channel": "debate",
+   "network": "tiktok",
+   "blog_id": 8447348,
+   "title": "Is nuclear power too dangerous? Pick a side in the comments. #debate #fyp #opinion #thoughts",
+   "topic": "nuclear",
+   "published": "2026-12-10T10:22:17",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 102.0,
+     "views": 0,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 0,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 102.0 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  },
+  "https://www.tiktok.com/@user9084083669611/video/7716260492032871702": {
+   "channel": "debate",
+   "network": "tiktok",
+   "blog_id": 8447348,
+   "title": "Should everyone work a 4-day week? Pick a side in the comments. #debate #fyp #opinion #thoughts",
+   "topic": "four_day_week",
+   "published": "2026-12-06T18:31:23",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2026-12-14T17:23",
+     "age_h": 189.9,
+     "views": 0,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 0,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 189.9 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-14"
+  }
+ }
+}
