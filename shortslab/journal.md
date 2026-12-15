@@ -32,3 +32,30 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 - tiktok.debate : inchangé (la cause est la distribution du compte, pas un réglage).
 
 **Effet des changements précédents** : aucun changement antérieur (premier passage) — base de référence views_24h (approchée) : fruit moy. 2 301, cake 1 609, crystal 918 (1 032 hors les 2 vidéos à 2–3 vues), forge 1 273, frost 1 207 ; football 326 ; debate 0. À comparer aux vidéos publiées après le 15/12.
+
+## 2026-12-15 (passage de 17 h 23)
+
+**Mesure.** 91 relevés via Metricool (fenêtre 05/12 17 h 23 → 15/12 17 h 23) : 84 YouTube (fruit 20, cake 19, crystal 22, forge 18, frost 5) et 7 TikTok (football 3, debate 4, tier 0). 24 vidéos nouvelles dans perf.json.
+- **Retard Metricool persistant** : dernière vidéo YouTube renvoyée = cake 14/12 03 h 57 (fruit 13/12 17 h 13, crystal 13/12 02 h 46, forge 12/12 00 h 48, frost 07/12 18 h 48), alors que le planificateur montre des Shorts forge publiés le 15/12. Seules 2 vidéos étaient dans la fenêtre 22–48 h : cake XR7o94W1qGc (37,4 h, 1 199) et TikTok nuclear 7719175777325010198 (26,3 h, 65). MK3rRWhDQ3c relevé à 48,2 h ; les autres nouvelles vidéos (51–104 h) ont `views_24h` = **valeur la plus proche disponible (majorant)**.
+- TikTok 4-day week 7719244088205217046 : 21,9 h, 77 vues → jugée au prochain passage. TikTok tier (8447374) : toujours aucune ligne. Football : aucune vidéo depuis le 10/12. Complétion, temps moyen et part « Pour toi » TikTok = null. Durée des vidéos YouTube non fournie.
+
+**Verdicts (22 nouveaux).** 20 ok / 2 bloquées / 2 décollages tardifs.
+- Meilleure : cake « I Sliced a Rainbow Cake 5,000 Times » **24 997** (74 h, 15 s de durée moyenne, 76 likes). Puis cake « Slicing a Pistachio Cake Again and Again (100,000 Cuts) » 7 408, fruit « I Cut a Lime 20,000 Times ✂️ » 4 837, cake « Baguette: 1 Cut vs 20,000 Cuts » 3 782, fruit « Pear Under 10,000 Cuts » 2 738, fruit « 1 Cut vs 20,000 Cuts on a Blood Orange » 2 697.
+- Ok à la limite : forge (1 037–1 175 ; jJqLuAzEYHU White-Hot Lava Ball 1 037), crystal (1 029–1 133), fruit MK3rRWhDQ3c « 20,000 Cuts On a Red Apple » 1 064 (48 h, 1 like seulement).
+- **Bloquées** :
+  - crystal 2FzwaSspaKo « 5,000 Cuts Through an Emerald Crystal » (gem:Emerald, sam. 12/12 06 h 53) — 952 vues à 82,5 h, durée moy. 8 s (dans la moyenne haute de crystal), 8 likes (0,84 %, bon). Cause : **final à 5 000 coupes pas assez spectaculaire**. Sur crystal, les 6 vidéos à 5 000 coupes font 769 vues en moyenne (dont 3 bloquées : 2FzwaSspaKo, q3wnXaPy_U0, HjfcAVjzBFM) contre ~1 080 pour 10 000–100 000.
+  - TikTok debate 7719175777325010198 « Is nuclear power too dangerous? Pick a side before you watch 👀 » (14/12 15 h 04) — 65 vues à 26,3 h, 0 like, 0 partage. Cause : **distribution faible du compte** Sourced Takes (compte sans nom, 0 like sur 142 vues cumulées pour les 2 vidéos du 14/12) — mieux que 0 vue avant, mais toujours très loin du seuil ; le sujet n'est pas en cause (4-day week au même niveau : 77).
+- **Décollages tardifs** : crystal VFzypmfSBJU « I Cut an Aqua Glass Orb 10,000 Times » 889 → 1 018 (114,6 h) ; crystal kcwFkEypeX8 « Satisfying Rose Crystal Cuts: 1, 10, 100, 50,000 » 908 → 1 107 (118,1 h). Crystal plafonne autour de 1 000 et franchit le seuil lentement : les vidéos à ~900 au jour 4 finissent souvent juste au-dessus. Leurs remakes du 14/12 restent valables (le seuil est franchi tard et de peu).
+- Toujours bloquées (pas de rejugement) : c-XwHuKsaPw 918, q3wnXaPy_U0 616, HjfcAVjzBFM 2, cjls1PZYELg 3 ; football 159 / 172 / 647 (sans évolution) ; debate du 06/12 et du 10/12 à 0.
+
+**Remakes demandés.**
+- crystal-2FzwaSspaKo-v2 (gem:Emerald) : `s4` [50000], même format « {n} Cuts Through {ax} » (seul le nombre de coupes change, pour mesurer l'effet).
+- debate nuclear 7719175777325010198 : **pas de nouveau remake**. C'est une republication de la même vidéo (même accroche), déjà couverte par le remake en attente debate-7717618782000188694-v2. Ce remake prévu le 15/12 à 15 h 47 n'apparaît pas dans le planificateur Metricool (créneau passé) → `publish_at_paris` reporté au **16/12 19 h 10** (créneau libre ; 11 h 27 déjà pris par « schools ban phones »). Une 3e copie du même sujet nucléaire sur un compte peu distribué serait du doublon.
+- Total remakes dans strategy.json : 7 (aucun de plus de 7 jours).
+
+**Réglages changés.**
+- crystal : `s4` = [10000, 20000, 50000, 100000] (retire 5 000 : 3 vidéos bloquées avec la même cause). 1 seul réglage changé aujourd'hui sur crystal.
+- Pas d'autre changement : fruit, cake et forge n'ont aucune vidéo bloquée ; frost sans nouvelle donnée ; debate : la cause (distribution du compte) ne se corrige pas par un réglage. **Action propriétaire toujours recommandée : vérifier le statut du compte TikTok Sourced Takes** (nom d'utilisateur par défaut, restriction éventuelle).
+
+**Effet des changements précédents (14/12).** Pas encore mesurable : les changements ont été appliqués au cycle du 14/12 18 h, et Metricool ne renvoie encore aucune vidéo YouTube publiée après le 14/12 03 h 57. Base de référence (views_24h, toutes valeurs connues) : fruit 2 262 (23 vidéos), cake 3 135 (20, dont Rainbow Cake 24 997 ; 2 020 sans elle), crystal 944 (23), forge 1 237 (19), frost 1 207 (7) ; football 326 ; debate 22. Crystal avant changement de titres : à comparer dès que les vidéos du 15/12 seront remontées.
+- Note : cake n'a aucune vidéo bloquée et porte la meilleure vidéo du lab — Rainbow Cake, Pistachio Cake, Red Velvet (6 683 et 3 136), Baguette sont les objets les plus forts ; à envisager en `prefer_objects` cake si une vidéo cake se bloque.

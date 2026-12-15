@@ -16,6 +16,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 110.6,
+     "views": 1337,
+     "avg_view_duration_s": 9.0,
+     "likes": 6,
+     "shares": 0
     }
    ],
    "views_24h": 1132,
@@ -36,6 +44,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 97.0,
      "views": 1292,
+     "avg_view_duration_s": 8.0,
+     "likes": 6,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 122.0,
+     "views": 1361,
      "avg_view_duration_s": 8.0,
      "likes": 6,
      "shares": 0
@@ -62,6 +78,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 8,
      "shares": 1
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 139.9,
+     "views": 1119,
+     "avg_view_duration_s": 9.0,
+     "likes": 9,
+     "shares": 1
     }
    ],
    "views_24h": 1074,
@@ -82,6 +106,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 121.9,
      "views": 1049,
+     "avg_view_duration_s": 8.0,
+     "likes": 9,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 146.9,
+     "views": 1071,
      "avg_view_duration_s": 8.0,
      "likes": 9,
      "shares": 0
@@ -108,6 +140,14 @@
      "avg_view_duration_s": 6.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 158.1,
+     "views": 1125,
+     "avg_view_duration_s": 6.0,
+     "likes": 4,
+     "shares": 0
     }
    ],
    "views_24h": 1110,
@@ -128,6 +168,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 136.7,
      "views": 9166,
+     "avg_view_duration_s": 5.0,
+     "likes": 28,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 161.7,
+     "views": 9202,
      "avg_view_duration_s": 5.0,
      "likes": 28,
      "shares": 0
@@ -154,6 +202,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 7,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 162.4,
+     "views": 1250,
+     "avg_view_duration_s": 7.0,
+     "likes": 7,
+     "shares": 0
     }
    ],
    "views_24h": 1237,
@@ -174,6 +230,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 177.0,
      "views": 1138,
+     "avg_view_duration_s": 9.0,
+     "likes": 10,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 202.0,
+     "views": 1142,
      "avg_view_duration_s": 9.0,
      "likes": 10,
      "shares": 0
@@ -200,6 +264,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 6,
      "shares": 2
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 208.6,
+     "views": 2613,
+     "avg_view_duration_s": 10.0,
+     "likes": 6,
+     "shares": 2
     }
    ],
    "views_24h": 2602,
@@ -220,6 +292,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 187.3,
      "views": 2232,
+     "avg_view_duration_s": 9.0,
+     "likes": 7,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 212.3,
+     "views": 2244,
      "avg_view_duration_s": 9.0,
      "likes": 7,
      "shares": 0
@@ -246,6 +326,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 10,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 225.3,
+     "views": 2399,
+     "avg_view_duration_s": 10.0,
+     "likes": 10,
+     "shares": 0
     }
    ],
    "views_24h": 2395,
@@ -266,6 +354,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 217.7,
      "views": 6196,
+     "avg_view_duration_s": 8.0,
+     "likes": 22,
+     "shares": 1
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 242.7,
+     "views": 6209,
      "avg_view_duration_s": 8.0,
      "likes": 22,
      "shares": 1
@@ -361,6 +457,14 @@
      "avg_view_duration_s": 11.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 109.0,
+     "views": 1320,
+     "avg_view_duration_s": 11.0,
+     "likes": 6,
+     "shares": 0
     }
    ],
    "views_24h": 1019,
@@ -383,6 +487,14 @@
      "views": 1738,
      "avg_view_duration_s": 22.0,
      "likes": 7,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 112.6,
+     "views": 6683,
+     "avg_view_duration_s": 16.0,
+     "likes": 15,
      "shares": 0
     }
    ],
@@ -407,6 +519,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 7,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 114.4,
+     "views": 1474,
+     "avg_view_duration_s": 10.0,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "views_24h": 1183,
@@ -430,6 +550,14 @@
      "avg_view_duration_s": 12.0,
      "likes": 3,
      "shares": 1
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 123.0,
+     "views": 1741,
+     "avg_view_duration_s": 12.0,
+     "likes": 4,
+     "shares": 1
     }
    ],
    "views_24h": 1333,
@@ -450,6 +578,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 100.9,
      "views": 1368,
+     "avg_view_duration_s": 8.0,
+     "likes": 7,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 125.9,
+     "views": 1460,
      "avg_view_duration_s": 8.0,
      "likes": 7,
      "shares": 0
@@ -476,6 +612,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 6,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 137.6,
+     "views": 1573,
+     "avg_view_duration_s": 9.0,
+     "likes": 7,
+     "shares": 0
     }
    ],
    "views_24h": 1498,
@@ -497,6 +641,14 @@
      "age_h": 113.9,
      "views": 1365,
      "avg_view_duration_s": 14.0,
+     "likes": 2,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 138.9,
+     "views": 1537,
+     "avg_view_duration_s": 13.0,
      "likes": 2,
      "shares": 0
     }
@@ -522,6 +674,14 @@
      "avg_view_duration_s": 8.0,
      "likes": 7,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 144.0,
+     "views": 1283,
+     "avg_view_duration_s": 8.0,
+     "likes": 9,
+     "shares": 0
     }
    ],
    "views_24h": 1238,
@@ -542,6 +702,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 128.6,
      "views": 3084,
+     "avg_view_duration_s": 10.0,
+     "likes": 19,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 153.6,
+     "views": 3136,
      "avg_view_duration_s": 10.0,
      "likes": 19,
      "shares": 0
@@ -568,6 +736,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 5,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 166.8,
+     "views": 1222,
+     "avg_view_duration_s": 7.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 1216,
@@ -588,6 +764,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 147.3,
      "views": 1453,
+     "avg_view_duration_s": 7.0,
+     "likes": 6,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 172.3,
+     "views": 1518,
      "avg_view_duration_s": 7.0,
      "likes": 6,
      "shares": 0
@@ -614,6 +798,14 @@
      "avg_view_duration_s": 8.0,
      "likes": 12,
      "shares": 1
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 186.6,
+     "views": 1870,
+     "avg_view_duration_s": 8.0,
+     "likes": 12,
+     "shares": 1
     }
    ],
    "views_24h": 1869,
@@ -637,6 +829,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 11,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 194.5,
+     "views": 2088,
+     "avg_view_duration_s": 9.0,
+     "likes": 11,
+     "shares": 0
     }
    ],
    "views_24h": 2087,
@@ -657,6 +857,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 181.3,
      "views": 1412,
+     "avg_view_duration_s": 8.0,
+     "likes": 6,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 206.3,
+     "views": 1413,
      "avg_view_duration_s": 8.0,
      "likes": 6,
      "shares": 0
@@ -706,12 +914,25 @@
      "avg_view_duration_s": 5.0,
      "likes": 5,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 115.6,
+     "views": 1018,
+     "avg_view_duration_s": 5.0,
+     "likes": 7,
+     "shares": 0
     }
    ],
    "views_24h": 889,
    "views_24h_note": "valeur la plus proche disponible : relevé à 90.6 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
-   "verdict": "bloquée",
-   "verdict_date": "2026-12-14"
+   "verdict": "décollage tardif",
+   "verdict_date": "2026-12-14",
+   "late_takeoff": {
+    "date": "2026-12-15",
+    "views": 1018,
+    "age_h": 115.6
+   }
   },
   "zZIBS90eCVo": {
    "channel": "crystal",
@@ -726,6 +947,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 91.6,
      "views": 1056,
+     "avg_view_duration_s": 7.0,
+     "likes": 1,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 116.6,
+     "views": 1090,
      "avg_view_duration_s": 7.0,
      "likes": 1,
      "shares": 0
@@ -752,12 +981,25 @@
      "avg_view_duration_s": 5.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 118.1,
+     "views": 1107,
+     "avg_view_duration_s": 5.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 908,
    "views_24h_note": "valeur la plus proche disponible : relevé à 93.1 h (pas de relevé à 24 h, premier passage de la tâche) ; majorant des vues à 24 h",
-   "verdict": "bloquée",
-   "verdict_date": "2026-12-14"
+   "verdict": "décollage tardif",
+   "verdict_date": "2026-12-14",
+   "late_takeoff": {
+    "date": "2026-12-15",
+    "views": 1107,
+    "age_h": 118.1
+   }
   },
   "c-XwHuKsaPw": {
    "channel": "crystal",
@@ -772,6 +1014,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 103.4,
      "views": 901,
+     "avg_view_duration_s": 6.0,
+     "likes": 3,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 128.4,
+     "views": 918,
      "avg_view_duration_s": 6.0,
      "likes": 3,
      "shares": 0
@@ -798,6 +1048,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 129.9,
+     "views": 1072,
+     "avg_view_duration_s": 7.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 1063,
@@ -818,6 +1076,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 108.2,
      "views": 1033,
+     "avg_view_duration_s": 8.0,
+     "likes": 5,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 133.2,
+     "views": 1022,
      "avg_view_duration_s": 8.0,
      "likes": 5,
      "shares": 0
@@ -844,6 +1110,14 @@
      "avg_view_duration_s": 5.0,
      "likes": 5,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 145.2,
+     "views": 1002,
+     "avg_view_duration_s": 5.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 1022,
@@ -864,6 +1138,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 125.9,
      "views": 1183,
+     "avg_view_duration_s": 7.0,
+     "likes": 7,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 150.9,
+     "views": 1194,
      "avg_view_duration_s": 7.0,
      "likes": 7,
      "shares": 0
@@ -890,6 +1172,14 @@
      "avg_view_duration_s": 5.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 165.2,
+     "views": 1048,
+     "avg_view_duration_s": 5.0,
+     "likes": 4,
+     "shares": 0
     }
    ],
    "views_24h": 1032,
@@ -913,6 +1203,14 @@
      "avg_view_duration_s": 3.0,
      "likes": 5,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 169.5,
+     "views": 1100,
+     "avg_view_duration_s": 3.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 1117,
@@ -932,6 +1230,14 @@
     {
      "at": "2026-12-14T17:23",
      "age_h": 163.4,
+     "views": 2,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 188.4,
      "views": 2,
      "avg_view_duration_s": 0.0,
      "likes": 0,
@@ -959,6 +1265,14 @@
      "avg_view_duration_s": 3.0,
      "likes": 5,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 191.6,
+     "views": 616,
+     "avg_view_duration_s": 3.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 616,
@@ -978,6 +1292,14 @@
     {
      "at": "2026-12-14T17:23",
      "age_h": 168.5,
+     "views": 3,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 193.5,
      "views": 3,
      "avg_view_duration_s": 0.0,
      "likes": 0,
@@ -1005,6 +1327,14 @@
      "avg_view_duration_s": 5.0,
      "likes": 6,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 193.6,
+     "views": 1162,
+     "avg_view_duration_s": 5.0,
+     "likes": 6,
+     "shares": 0
     }
    ],
    "views_24h": 1162,
@@ -1025,6 +1355,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 198.9,
      "views": 1214,
+     "avg_view_duration_s": 6.0,
+     "likes": 7,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 223.9,
+     "views": 1216,
      "avg_view_duration_s": 6.0,
      "likes": 7,
      "shares": 0
@@ -1051,6 +1389,14 @@
      "avg_view_duration_s": 4.0,
      "likes": 2,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 234.0,
+     "views": 1015,
+     "avg_view_duration_s": 4.0,
+     "likes": 2,
+     "shares": 0
     }
    ],
    "views_24h": 1013,
@@ -1071,6 +1417,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 228.6,
      "views": 1006,
+     "avg_view_duration_s": 4.0,
+     "likes": 2,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 253.6,
+     "views": 1005,
      "avg_view_duration_s": 4.0,
      "likes": 2,
      "shares": 0
@@ -1120,6 +1474,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 119.1,
+     "views": 1394,
+     "avg_view_duration_s": 7.0,
+     "likes": 6,
+     "shares": 0
     }
    ],
    "views_24h": 1109,
@@ -1140,6 +1502,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 96.2,
      "views": 1166,
+     "avg_view_duration_s": 7.0,
+     "likes": 4,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 121.2,
+     "views": 1305,
      "avg_view_duration_s": 7.0,
      "likes": 4,
      "shares": 0
@@ -1166,6 +1536,14 @@
      "avg_view_duration_s": 8.0,
      "likes": 6,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 125.0,
+     "views": 1430,
+     "avg_view_duration_s": 9.0,
+     "likes": 6,
+     "shares": 0
     }
    ],
    "views_24h": 1341,
@@ -1186,6 +1564,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 111.7,
      "views": 1006,
+     "avg_view_duration_s": 8.0,
+     "likes": 1,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 136.7,
+     "views": 1023,
      "avg_view_duration_s": 8.0,
      "likes": 1,
      "shares": 0
@@ -1212,6 +1598,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 141.6,
+     "views": 1186,
+     "avg_view_duration_s": 7.0,
+     "likes": 2,
+     "shares": 0
     }
    ],
    "views_24h": 1153,
@@ -1232,6 +1626,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 142.9,
      "views": 1083,
+     "avg_view_duration_s": 7.0,
+     "likes": 9,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 167.9,
+     "views": 1091,
      "avg_view_duration_s": 7.0,
      "likes": 9,
      "shares": 0
@@ -1258,6 +1660,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 173.1,
+     "views": 1168,
+     "avg_view_duration_s": 7.0,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "views_24h": 1162,
@@ -1278,6 +1688,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 167.4,
      "views": 1327,
+     "avg_view_duration_s": 8.0,
+     "likes": 9,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 192.4,
+     "views": 1330,
      "avg_view_duration_s": 8.0,
      "likes": 9,
      "shares": 0
@@ -1304,6 +1722,14 @@
      "avg_view_duration_s": 8.0,
      "likes": 8,
      "shares": 2
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 204.6,
+     "views": 1795,
+     "avg_view_duration_s": 8.0,
+     "likes": 8,
+     "shares": 2
     }
    ],
    "views_24h": 1790,
@@ -1327,6 +1753,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 210.6,
+     "views": 1508,
+     "avg_view_duration_s": 7.0,
+     "likes": 4,
+     "shares": 0
     }
    ],
    "views_24h": 1507,
@@ -1346,6 +1780,14 @@
     {
      "at": "2026-12-14T17:23",
      "age_h": 193.0,
+     "views": 1359,
+     "avg_view_duration_s": 7.0,
+     "likes": 8,
+     "shares": 2
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 218.0,
      "views": 1359,
      "avg_view_duration_s": 7.0,
      "likes": 8,
@@ -1373,6 +1815,14 @@
      "avg_view_duration_s": 8.0,
      "likes": 10,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 222.3,
+     "views": 1257,
+     "avg_view_duration_s": 8.0,
+     "likes": 10,
+     "shares": 0
     }
    ],
    "views_24h": 1256,
@@ -1392,6 +1842,14 @@
     {
      "at": "2026-12-14T17:23",
      "age_h": 209.2,
+     "views": 1372,
+     "avg_view_duration_s": 7.0,
+     "likes": 9,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 234.2,
      "views": 1372,
      "avg_view_duration_s": 7.0,
      "likes": 9,
@@ -1416,6 +1874,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 232.2,
      "views": 1082,
+     "avg_view_duration_s": 8.0,
+     "likes": 4,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 257.2,
+     "views": 1083,
      "avg_view_duration_s": 8.0,
      "likes": 4,
      "shares": 0
@@ -1465,6 +1931,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 9,
      "shares": 1
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 190.6,
+     "views": 1382,
+     "avg_view_duration_s": 10.0,
+     "likes": 9,
+     "shares": 1
     }
    ],
    "views_24h": 1380,
@@ -1488,6 +1962,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 5,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 215.2,
+     "views": 1249,
+     "avg_view_duration_s": 7.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 1248,
@@ -1507,6 +1989,14 @@
     {
      "at": "2026-12-14T17:23",
      "age_h": 194.1,
+     "views": 1251,
+     "avg_view_duration_s": 4.0,
+     "likes": 4,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 219.1,
      "views": 1251,
      "avg_view_duration_s": 4.0,
      "likes": 4,
@@ -1534,6 +2024,14 @@
      "avg_view_duration_s": 6.0,
      "likes": 9,
      "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 226.4,
+     "views": 1346,
+     "avg_view_duration_s": 6.0,
+     "likes": 9,
+     "shares": 0
     }
    ],
    "views_24h": 1346,
@@ -1554,6 +2052,14 @@
      "at": "2026-12-14T17:23",
      "age_h": 231.3,
      "views": 1090,
+     "avg_view_duration_s": 6.0,
+     "likes": 3,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 256.3,
+     "views": 1085,
      "avg_view_duration_s": 6.0,
      "likes": 3,
      "shares": 0
@@ -1629,6 +2135,17 @@
      "likes": 4,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 124.3,
+     "views": 159,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 4,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 159,
@@ -1648,6 +2165,17 @@
     {
      "at": "2026-12-14T17:23",
      "age_h": 103.7,
+     "views": 172,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 3,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 128.7,
      "views": 172,
      "completion_rate": null,
      "avg_watch_time_s": null,
@@ -1681,6 +2209,17 @@
      "likes": 8,
      "shares": 1,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 221.9,
+     "views": 647,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 8,
+     "shares": 1,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 647,
@@ -1700,6 +2239,17 @@
     {
      "at": "2026-12-14T17:23",
      "age_h": 102.0,
+     "views": 0,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 127.0,
      "views": 0,
      "completion_rate": null,
      "avg_watch_time_s": null,
@@ -1733,12 +2283,578 @@
      "likes": 0,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 214.9,
+     "views": 0,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 0,
    "views_24h_note": "valeur la plus proche disponible : relevé à 189.9 h",
    "verdict": "bloquée",
    "verdict_date": "2026-12-14"
+  },
+  "MK3rRWhDQ3c": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "20,000 Cuts On a Red Apple",
+   "published": "2026-12-13T17:13:45",
+   "duration_s": null,
+   "object": "red_apple",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 48.2,
+     "views": 1064,
+     "avg_view_duration_s": 8.0,
+     "likes": 1,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1064,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 48.2 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "I2ZAg17KNQM": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Pear Under 10,000 Cuts",
+   "published": "2026-12-13T08:43:47",
+   "duration_s": null,
+   "object": "pear",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 56.7,
+     "views": 2738,
+     "avg_view_duration_s": 12.0,
+     "likes": 22,
+     "shares": 0
+    }
+   ],
+   "views_24h": 2738,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 56.7 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "clujRZ_0aY4": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "Cucumber: 1 Cut vs 5,000 Cuts",
+   "published": "2026-12-12T20:05:12",
+   "duration_s": null,
+   "object": "cucumber",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 69.3,
+     "views": 1858,
+     "avg_view_duration_s": 13.0,
+     "likes": 5,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1858,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 69.3 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "qJ0A-7Hngsw": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "I Cut a Lime 20,000 Times ✂️",
+   "published": "2026-12-12T17:48:47",
+   "duration_s": null,
+   "object": "lime",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 71.6,
+     "views": 4837,
+     "avg_view_duration_s": 10.0,
+     "likes": 13,
+     "shares": 0
+    }
+   ],
+   "views_24h": 4837,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 71.6 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "rEuG3LGWeDk": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "5,000 Cuts On a Green Apple",
+   "published": "2026-12-11T19:07:41",
+   "duration_s": null,
+   "object": "green_apple",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 94.3,
+     "views": 1130,
+     "avg_view_duration_s": 10.0,
+     "likes": 6,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1130,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 94.3 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "wCXKAXC22ZQ": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "What Happens When You Cut an Orange 50,000 Times?",
+   "published": "2026-12-11T17:21:44",
+   "duration_s": null,
+   "object": "orange",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 96.0,
+     "views": 1233,
+     "avg_view_duration_s": 9.0,
+     "likes": 8,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1233,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 96.0 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "kDlEASXWPPs": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "I Cut a Yellow Watermelon 50,000 Times ✂️",
+   "published": "2026-12-11T16:28:36",
+   "duration_s": null,
+   "object": "yellow_watermelon",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 96.9,
+     "views": 1968,
+     "avg_view_duration_s": 8.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1968,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 96.9 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "MRUoc74zoOo": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "1 Cut vs 20,000 Cuts on a Blood Orange",
+   "published": "2026-12-11T08:59:41",
+   "duration_s": null,
+   "object": "blood_orange",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 104.4,
+     "views": 2697,
+     "avg_view_duration_s": 10.0,
+     "likes": 18,
+     "shares": 0
+    }
+   ],
+   "views_24h": 2697,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 104.4 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "XR7o94W1qGc": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "1 Cut vs 50,000 Cuts on a Caramel Cake",
+   "published": "2026-12-14T03:57:43",
+   "duration_s": null,
+   "object": "caramel_cake",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 37.4,
+     "views": 1199,
+     "avg_view_duration_s": 11.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1199,
+   "views_24h_note": "relevé à 37.4 h (fenêtre 22–48 h)",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "jSziYGD9Zg8": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Baguette: 1 Cut vs 20,000 Cuts",
+   "published": "2026-12-13T14:15:52",
+   "duration_s": null,
+   "object": "baguette",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 51.1,
+     "views": 3782,
+     "avg_view_duration_s": 10.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 3782,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 51.1 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "AgVUJntOz6k": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "1 Cut vs 50,000 Cuts on a Lemon Cake",
+   "published": "2026-12-12T21:11:34",
+   "duration_s": null,
+   "object": "lemon_cake",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 68.2,
+     "views": 1166,
+     "avg_view_duration_s": 12.0,
+     "likes": 5,
+     "shares": 8
+    }
+   ],
+   "views_24h": 1166,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 68.2 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "RDyBEXGhZXw": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "I Sliced a Rainbow Cake 5,000 Times",
+   "published": "2026-12-12T14:55:51",
+   "duration_s": null,
+   "object": "rainbow_cake",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 74.5,
+     "views": 24997,
+     "avg_view_duration_s": 15.0,
+     "likes": 76,
+     "shares": 0
+    }
+   ],
+   "views_24h": 24997,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 74.5 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "zg-q-uUxIU8": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Slicing a Pistachio Cake Again and Again (100,000 Cuts)",
+   "published": "2026-12-12T11:34:42",
+   "duration_s": null,
+   "object": "pistachio_cake",
+   "cuts": 100000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 77.8,
+     "views": 7408,
+     "avg_view_duration_s": 14.0,
+     "likes": 12,
+     "shares": 0
+    }
+   ],
+   "views_24h": 7408,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 77.8 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "QDGXUlySDIQ": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "50,000 Cuts Through an Emerald Glass Orb",
+   "published": "2026-12-13T02:46:38",
+   "duration_s": null,
+   "object": "sphere:Emerald",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 62.6,
+     "views": 1053,
+     "avg_view_duration_s": 6.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1053,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 62.6 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "i_I9hcC-61s": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Aqua Glass Orb Under 10,000 Cuts",
+   "published": "2026-12-12T23:14:43",
+   "duration_s": null,
+   "object": "sphere:Aqua",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 66.1,
+     "views": 1133,
+     "avg_view_duration_s": 7.0,
+     "likes": 2,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1133,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 66.1 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "gBgeMAt9pbk": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "I Cut a Topaz Glass Orb 10,000 Times",
+   "published": "2026-12-12T15:50:53",
+   "duration_s": null,
+   "object": "sphere:Topaz",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 73.5,
+     "views": 1029,
+     "avg_view_duration_s": 13.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1029,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 73.5 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "2FzwaSspaKo": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "5,000 Cuts Through an Emerald Crystal",
+   "published": "2026-12-12T06:53:41",
+   "duration_s": null,
+   "object": "gem:Emerald",
+   "cuts": 5000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 82.5,
+     "views": 952,
+     "avg_view_duration_s": 8.0,
+     "likes": 8,
+     "shares": 0
+    }
+   ],
+   "views_24h": 952,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 82.5 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-15"
+  },
+  "0BKA-cLqG8c": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "Crushing an Amethyst Glass Block With 50,000 Cuts",
+   "published": "2026-12-11T20:06:45",
+   "duration_s": null,
+   "object": "box:Amethyst",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 93.3,
+     "views": 1030,
+     "avg_view_duration_s": 5.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1030,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 93.3 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "8o9weA-FCbg": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Red Glow, 50,000 Cuts: Ember Lava Ball",
+   "published": "2026-12-12T00:48:40",
+   "duration_s": null,
+   "object": "sphere:Ember",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 88.6,
+     "views": 1175,
+     "avg_view_duration_s": 9.0,
+     "likes": 7,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1175,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 88.6 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "B75r9QL6-Xg": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "10,000 Cuts Through a Magma Lava Ball",
+   "published": "2026-12-11T14:32:42",
+   "duration_s": null,
+   "object": "sphere:Magma",
+   "cuts": 10000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 98.8,
+     "views": 1142,
+     "avg_view_duration_s": 7.0,
+     "likes": 8,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1142,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 98.8 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "jJqLuAzEYHU": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "White-Hot Lava Ball Under 20,000 Cuts",
+   "published": "2026-12-11T11:54:44",
+   "duration_s": null,
+   "object": "sphere:White-Hot",
+   "cuts": 20000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 101.5,
+     "views": 1037,
+     "avg_view_duration_s": 5.0,
+     "likes": 3,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1037,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 101.5 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "YaCH5Og8LbA": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "Golden Lava Ball Cut 50,000 Times 🔥",
+   "published": "2026-12-11T11:06:45",
+   "duration_s": null,
+   "object": "sphere:Golden",
+   "cuts": 50000,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 102.3,
+     "views": 1062,
+     "avg_view_duration_s": 8.0,
+     "likes": 3,
+     "shares": 0
+    }
+   ],
+   "views_24h": 1062,
+   "views_24h_note": "valeur la plus proche disponible : relevé à 102.3 h (aucun relevé entre 22 et 48 h, Metricool ne renvoyait pas encore la vidéo) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-15"
+  },
+  "https://www.tiktok.com/@user9084083669611/video/7719244088205217046": {
+   "channel": "debate",
+   "network": "tiktok",
+   "blog_id": 8447348,
+   "title": "Should everyone work a 4-day week? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts",
+   "topic": "four_day_week",
+   "published": "2026-12-14T19:29:18",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 21.9,
+     "views": 77,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "note_pending": "âge 21.9 h au relevé du 15/12 17 h 23 (< 22 h) : views_24h au prochain passage"
+  },
+  "https://www.tiktok.com/@user9084083669611/video/7719175777325010198": {
+   "channel": "debate",
+   "network": "tiktok",
+   "blog_id": 8447348,
+   "title": "Is nuclear power too dangerous? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts",
+   "topic": "nuclear",
+   "published": "2026-12-14T15:04:16",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2026-12-15T17:23",
+     "age_h": 26.3,
+     "views": 65,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 65,
+   "views_24h_note": "relevé à 26.3 h (fenêtre 22–48 h)",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-15"
   }
  }
 }

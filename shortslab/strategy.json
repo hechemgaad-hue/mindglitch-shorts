@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -15,6 +15,12 @@
     "sphere:Clear",
     "box:Aqua",
     "box:Ruby"
+   ],
+   "s4": [
+    10000,
+    20000,
+    50000,
+    100000
    ]
   },
   "frost": {
@@ -43,10 +49,10 @@
    "kind": "debate",
    "topic": "nuclear",
    "blog_id": 8447348,
-   "publish_at_paris": "2026-12-15T15:47:00",
+   "publish_at_paris": "2026-12-16T19:10:00",
    "title": "Is nuclear power too dangerous? Pick a side in the comments. #debate #fyp #opinion #thoughts Sources: Our World in Data",
    "changes": {},
-   "reason": "0 vue et 0 like après 4 jours : vidéo non distribuée (aucune impression), à republier avec l'accroche « Pick a side before you watch » déjà utilisée pour les posts du 15/12."
+   "reason": "0 vue et 0 like après 4 jours : vidéo non distribuée (aucune impression), à republier avec l'accroche « Pick a side before you watch » déjà utilisée pour les posts du 15/12. — 15/12 : créneau 15 h 47 passé sans post dans le planificateur Metricool, reporté au 16/12 19 h 10. Couvre aussi la republication du 14/12 15 h 04 (7719175777325010198, 65 vues à 26 h, 0 like) : même vidéo, même accroche, donc pas de 3e copie."
   },
   {
    "key": "crystal-HjfcAVjzBFM-v2",
@@ -121,6 +127,22 @@
     ]
    },
    "reason": "908 vues : titre en liste « Cuts: 1, 10, 100, 50,000 » peu clair (3e vidéo bloquée avec ce format)."
+  },
+  {
+   "key": "crystal-2FzwaSspaKo-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "5,000 Cuts Through an Emerald Crystal",
+   "object": "gem:Emerald",
+   "changes": {
+    "s4": [
+     50000
+    ],
+    "title_patterns": [
+     "{n} Cuts Through {ax}"
+    ]
+   },
+   "reason": "952 vues : final à 5 000 coupes pas assez spectaculaire (5 000 = moyenne 769 vues sur 6 vidéos crystal contre ~1 080 pour 10 000–100 000) ; on garde le même objet et le même format de titre, seul le nombre de coupes change."
   }
  ]
 }
