@@ -59,3 +59,36 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 
 **Effet des changements précédents (14/12).** Pas encore mesurable : les changements ont été appliqués au cycle du 14/12 18 h, et Metricool ne renvoie encore aucune vidéo YouTube publiée après le 14/12 03 h 57. Base de référence (views_24h, toutes valeurs connues) : fruit 2 262 (23 vidéos), cake 3 135 (20, dont Rainbow Cake 24 997 ; 2 020 sans elle), crystal 944 (23), forge 1 237 (19), frost 1 207 (7) ; football 326 ; debate 22. Crystal avant changement de titres : à comparer dès que les vidéos du 15/12 seront remontées.
 - Note : cake n'a aucune vidéo bloquée et porte la meilleure vidéo du lab — Rainbow Cake, Pistachio Cake, Red Velvet (6 683 et 3 136), Baguette sont les objets les plus forts ; à envisager en `prefer_objects` cake si une vidéo cake se bloque.
+
+## 2026-12-16 (passage de 17 h 23)
+
+**Mesure.** 92 relevés via Metricool (fenêtre 06/12 17 h 23 → 16/12 17 h 23) : 80 YouTube (fruit 19, cake 19, crystal 21, forge 17, frost 4) et 12 TikTok (football 6, debate 6, tier 0). 5 vidéos nouvelles dans perf.json (toutes TikTok).
+- **YouTube figé côté Metricool (3e jour)** : aucune vidéo publiée après le 14/12 03 h 57 (cake), et les compteurs des vidéos déjà suivies sont identiques au relevé du 15/12 (ex. c-XwHuKsaPw 918, Rainbow Cake 24 997). Le planificateur montre pourtant des Shorts forge publiés le 16/12 (CQc_VqJWawU 12 h 32, TJXzKgd1110 16 h 17). Le connecteur « all videos » (YTVV) ne remonte rien de plus récent. → **aucun verdict YouTube possible aujourd'hui. Action propriétaire : vérifier/reconnecter YouTube dans Metricool (synchronisation des statistiques bloquée).**
+- TikTok tier (8447374) : toujours aucune ligne. Complétion, temps moyen et part « Pour toi » = null pour toutes les vidéos TikTok. Durée des vidéos YouTube non fournie.
+- En attente (< 22 h) : debate 7719616775121358102 « 4-day week » (15/12 19 h 35) — 67 vues à 21,8 h.
+
+**Verdicts (5 nouveaux).** 0 ok / 5 bloquées / 0 décollage tardif.
+- football 7719446093234179350 « Messi or Ronaldo? » (mar. 15/12 08 h 33) — 231 vues à 32,8 h, 3 likes (1,3 %), 0 partage.
+- football 7719517994249981206 « Mbappe or Haaland? » (15/12 13 h 12) — 226 à 28,2 h, 6 likes (2,7 %), 1 partage.
+- football 7719597449467235606 « Yamal or Doue? » (15/12 18 h 20) — 217 à 23,0 h, 5 likes (2,3 %), 1 partage.
+  - Cause principale (commune) : **duels recyclés**. Messi/Ronaldo et Yamal/Doue sont des republications à l'identique (même description, mêmes sources) des vidéos du 06/12 et du 10/12 ; Messi/Ronaldo tombe de 652 à 231 (-65 %) en republication. Le seul duel neuf (Mbappe/Haaland) fait 226 : le compte plafonne autour de 220 vues par vidéo, sans sujet qui se détache. Yamal/Doue a été publié malgré `avoid_topics: doue` (réglage du 14/12, vidéo probablement rendue avant).
+- debate 7719244088205217046 « Should everyone work a 4-day week? » (lun. 14/12 19 h 29) — 77 vues à 45,9 h, 0 like. Cause : **sujet usé + distribution faible du compte** — 3e publication du même sujet (06/12 : 0 vue ; 14/12 : 77 ; 15/12 : 67 à 21,8 h), 0 like sur les trois.
+- debate 7719471868431977750 « Should schools ban phones? » (15/12 10 h 13) — 71 vues à 31,2 h, 4 likes (5,6 %, meilleur ratio du compte). Cause : **distribution faible du compte** Sourced Takes (toutes les vidéos debate entre 65 et 77 vues, quel que soit le sujet) ; le sujet engage mieux que les autres.
+- Toujours bloquées (pas de rejugement, compteurs YouTube figés) : crystal c-XwHuKsaPw 918, q3wnXaPy_U0 616, HjfcAVjzBFM 2, cjls1PZYELg 3, 2FzwaSspaKo 952 ; frost aH8OeUfTgIA 991 ; football 159 / 172 / 652 ; debate 0 / 0 / 65.
+
+**Remakes demandés.**
+- frost-aH8OeUfTgIA-v2 (sphere:Violet) : `s4` [50000], « {n} Cuts Through {ax} ». Correction en attente depuis le 14/12 (plafond de 6 atteint ce jour-là).
+- Pas de remake pour les 5 vidéos TikTok du jour : football = pas de remake par règle ; « 4-day week » serait une 4e copie (déjà republiée le 15/12 19 h 35) ; « schools ban phones » est déjà republiée à l'identique le 16/12 11 h 27 (7719846574070942979). Leur correction passe par les réglages ci-dessous.
+- debate-7717618782000188694-v2 (nuclear) : absent du planificateur à 17 h 23 → `publish_at_paris` reporté du 16/12 19 h 10 au **17/12 19 h 10** (créneau libre ; seul post Forge du 17/12 = YouTube 07 h 30).
+- Total remakes dans strategy.json : 8 (aucun de plus de 7 jours).
+
+**Réglages changés.**
+- tiktok.football : `prefer_topics` = [] (était messi, ronaldo : a provoqué la republication du même duel, -65 %) ; `avoid_topics` = [doue, messi, ronaldo] (duels déjà publiés 2 fois). 2 réglages.
+- tiktok.debate : `avoid_topics` = [four_day_week] (3 publications, 0 like). 1 réglage.
+- YouTube : aucun changement (pas de donnée nouvelle).
+- **Actions propriétaire** : (1) reconnecter / vérifier les statistiques YouTube dans Metricool ; (2) compte TikTok Sourced Takes toujours à vérifier (nom par défaut user9084083669611, ~70 vues par vidéo) ; (3) le PC republie des vidéos TikTok identiques (Messi/Ronaldo, Yamal/Doue, 4-day week, schools ban phones) : vérifier qu'il génère un nouveau rendu par publication.
+
+**Effet des changements précédents.**
+- tiktok.football (14/12 : prefer messi/ronaldo, avoid doue) : views_24h moyenne avant = 326 (3 vidéos, 06–10/12) ; après = 225 (3 vidéos, 15/12) → **-31 %**. Changement inefficace : remplacé aujourd'hui.
+- crystal (14/12 titres + prefer_objects ; 15/12 s4 sans 5 000) et frost (14/12 s4 sans 5 000) : **non mesurable**, aucune vidéo YouTube postérieure au 14/12 03 h 57 dans Metricool. Base de référence inchangée : crystal 944 (23 vidéos), frost 1 207 (7).
+- debate : aucun réglage changé auparavant ; moyenne views_24h 22 (3) → 74 sur les 2 jugées aujourd'hui (accroche « Pick a side before you watch » depuis le 14/12), toujours très loin du seuil.
