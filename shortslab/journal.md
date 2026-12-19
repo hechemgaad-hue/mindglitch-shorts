@@ -92,3 +92,55 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 - tiktok.football (14/12 : prefer messi/ronaldo, avoid doue) : views_24h moyenne avant = 326 (3 vidéos, 06–10/12) ; après = 225 (3 vidéos, 15/12) → **-31 %**. Changement inefficace : remplacé aujourd'hui.
 - crystal (14/12 titres + prefer_objects ; 15/12 s4 sans 5 000) et frost (14/12 s4 sans 5 000) : **non mesurable**, aucune vidéo YouTube postérieure au 14/12 03 h 57 dans Metricool. Base de référence inchangée : crystal 944 (23 vidéos), frost 1 207 (7).
 - debate : aucun réglage changé auparavant ; moyenne views_24h 22 (3) → 74 sur les 2 jugées aujourd'hui (accroche « Pick a side before you watch » depuis le 14/12), toujours très loin du seuil.
+
+## 2026-12-19 (passage de 17 h 23)
+
+*Pas d'entrée les 17 et 18/12 : la tâche n'a rien poussé ces jours-là.*
+
+**Mesure.** 93 relevés via Metricool (fenêtre 09/12 17 h 23 → 19/12 17 h 23) : 80 YouTube enregistrés (fruit 22, cake 20, crystal 21, forge 12, frost 5 ; 2 lignes fruit publiées avant le début de la fenêtre ignorées, vues partielles) et 13 TikTok (football 7, debate 6, tier 0). 35 vidéos nouvelles dans perf.json.
+- **Les statistiques YouTube sont débloquées** (figées du 14 au 16/12), mais la dernière vidéo renvoyée date du 17/12 04 h 12 (Pear 100,000). Aucune vidéo n'était dans la fenêtre 22–48 h : toutes les nouvelles vidéos (61–124 h) ont `views_24h` = **valeur la plus proche disponible (majorant)**.
+- L'heure de publication renvoyée par Metricool (YTVP02/TKPO02) est en **UTC** : le planificateur montre Pear 100,000 à 04 h 12 (Paris) pour 03 h 12 dans les statistiques. Les âges du jour sont calculés en UTC. Les entrées précédentes avaient traité cette heure comme l'heure de Paris (écart d'1 h).
+- **Planificateur Metricool (lecture seule)** : aucun post programmé ou publié après le 17/12 sur les 5 marques (YouTube comme TikTok). Les posts du 17/12 avaient été créés le 14/12 vers 15 h. **3 Shorts du 17/12 ont échoué** avec l'erreur YouTube « Quota exceeded … Video Uploads per day » : forge « 1 Cut vs 10,000 Cuts on an Ember Lava Ball » (07 h 30), fruit « Green Apple: 1 Cut vs 50,000 Cuts », cake « I Sliced a Strawberry Cake 5,000 Times » (08 h 35). Aucun TikTok depuis le 16/12 13 h 07. Tier (8447374) : toujours aucune ligne.
+- Complétion, temps moyen et part « Pour toi » TikTok = null. Durée des vidéos YouTube non fournie : la rétention est lue en durée moyenne absolue (s).
+
+**Verdicts (36 nouveaux).** 24 ok / 12 bloquées / 0 décollage tardif.
+- Meilleures : cake « Slicing a Rainbow Cake Again and Again (20,000 Cuts) » **7 395** (120 h, 12 s, 25 likes) ; fruit « 1 Cut vs 50,000 Cuts on a Watermelon » 2 998 ; frost « Glacier Blue Ice Ball Cut 5,000 Times ❄️ » 2 276 ; fruit « Lemon Under 10,000 Cuts » 1 801. Fruit : 10/10 ok (1 099–2 998). Frost : 5/5 ok (1 219–2 276).
+- Crystal ok de justesse (1 001–1 227 à 94–116 h) : JsI9f9WNr8c, I7qm4wsxD7g, JOqjOXq4z2Q, jKV99gbe9Mo, ovBC1qUDgMM, BuuxCTM-JdU.
+- **Bloquées** :
+  - forge CQc_VqJWawU « Magma Rock Cut 20,000 Times 🔥 » (box:Magma, mer. 16/12 12 h 32 Paris) — **1 vue** à 77 h, 0 like. Cause : **vidéo non distribuée**.
+  - forge q3eTgqWyfu0 « Magma Lava Log: 1 Cut vs 50,000 Cuts » (cylinder:Magma, 15/12 22 h 43) — **1 vue** à 91 h, 1 s de visionnage. Cause : **vidéo non distribuée**.
+  - forge g02l0q0V97s « Cutting a Molten Magma Rock Until It's Dust (5,000 Cuts) » (box:Molten, 15/12 02 h 19) — **4 vues** à 111 h. Cause : **vidéo non distribuée**. Ce sont les 3 derniers Shorts forge, et les 12 précédents faisaient tous plus de 1 000 vues avec les mêmes objets : le problème n'est pas le contenu, la chaîne a cessé d'être diffusée à partir du 15/12.
+  - cake EqCRoXl1O9Y « Strawberry Cake: 1 Cut vs 10,000 Cuts » (strawberry_cake, 16/12 15 h 04) — **6 vues** à 74 h, 0 like. Cause : **vidéo non distribuée**.
+  - cake I8lggg_NcaY « Caramel Cake Cut 5,000 Times 🍰 » (caramel_cake, 15/12 18 h 14) — **6 vues** à 95 h, 2 s de visionnage. Cause : **vidéo non distribuée** (les 2 derniers Shorts cake, alors que les autres cake sont tous au-dessus de 1 000).
+  - cake ofhUUTio7eE « 1 Cut vs 50,000 Cuts on a Red Velvet Cake » (red_velvet, mar. 15/12 12 h 07) — 974 à 101 h, 11 s, 1 like (0,1 %). Cause : **titre « 1 Cut vs … on a » moins accrocheur** : le même gâteau a fait 6 664 en « I Sliced a Red Velvet Cake 20,000 Times » et 3 142 en « 5,000 Cuts On a Red Velvet Cake ».
+  - crystal iQHlUd3ul1U « Satisfying Sapphire Crystal Cuts: 1, 10, 50, 100,000 » (gem:Sapphire, 15/12 07 h 26) — 948 à 106 h, 7 s. Cause : **titre en liste de nombres peu clair**.
+  - crystal PFkN7Fv8SkA « Satisfying Sapphire Glass Orb Cuts: 1, 5, 100, 50,000 » (sphere:Sapphire, 15/12 04 h 31) — 996 à 109 h, 6 s, 3 likes. Cause : **objet peu attirant**, l'orbe saphir étant bloqué pour la 2e fois (q3wnXaPy_U0 : 616). Le titre est aussi en liste.
+  - TikTok football 7719887864070212887 « Messi or Ronaldo? » (16/12 14 h 07) — 231 à 75 h, 3 likes ; football 7719820808138296598 « Pedri or Bellingham? » (16/12 09 h 47) — 220 à 80 h, 9 likes (4,1 %, meilleur ratio du compte), 1 partage. Cause : **compte plafonné autour de 225 vues**. Ni le duel (neuf ou republié) ni l'heure n'y changent rien. Messi/Ronaldo a été publié une 3e fois malgré `avoid_topics: messi` (vidéo programmée avant le 16/12).
+  - TikTok debate 7719846574070942979 « Should schools ban phones? » (16/12 11 h 27) — 72 à 78 h, 1 like ; debate 7719616775121358102 « Should everyone work a 4-day week? » (15/12 20 h 35) — 67 au relevé de 21,8 h (le plus proche de 24 h). Cause : **sujet republié à l'identique sur un compte peu distribué** (2e copie de schools, 3e copie de 4-day week ; toutes les vidéos debate restent entre 65 et 77 vues).
+- Toujours bloquées (pas de rejugement) : crystal 2FzwaSspaKo 953, c-XwHuKsaPw 921.
+
+**Remakes demandés (6, plafond atteint, priorité aux vues les plus basses).**
+- forge-CQc_VqJWawU-v2 (box:Magma) : titre « 1 Cut vs {n} Cuts on {ax} ».
+- forge-q3eTgqWyfu0-v2 (cylinder:Magma) : `s4` [20000], « I Cut {ax} {n} Times ».
+- forge-g02l0q0V97s-v2 (box:Molten) : `s4` [50000], « {n} Cuts Through {ax} ».
+- cake-EqCRoXl1O9Y-v2 (strawberry_cake) : `s4` [20000], « I Sliced {ax} {n} Times ».
+- cake-I8lggg_NcaY-v2 (caramel_cake) : `s4` [50000], « 1 Cut vs {n} Cuts on {ax} » (même gâteau : 1 246).
+- crystal-iQHlUd3ul1U-v2 (gem:Sapphire) : « {n} Cuts Through {ax} ».
+- Sans remake (plafond ou doublon), corrigées par les réglages : cake ofhUUTio7eE (titres cake), crystal PFkN7Fv8SkA (orbe saphir déjà en remake via crystal-q3wnXaPy_U0-v2 → `avoid_objects`), football ×2 (pas de remake par règle), debate ×2 (une nouvelle copie serait la 3e ou la 4e du même sujet → `avoid_topics`).
+- debate-7717618782000188694-v2 (nuclear) : ni publié ni programmé (planificateur vide) → `publish_at_paris` reporté au **20/12 19 h 10**.
+- Total remakes dans strategy.json : 14 (aucun de plus de 7 jours, les plus anciens datent du 14/12).
+
+**Réglages changés.**
+- cake : `prefer_objects` = [rainbow_cake, red_velvet, pistachio_cake, baguette] ; `title_patterns` = [« I Sliced {ax} {n} Times », « Slicing {ax} Again and Again ({n} Cuts) », « {x}: 1 Cut vs {n} Cuts »] (titres des vidéos à 3 958–25 118).
+- forge : `prefer_objects` = [cylinder:Ember, cylinder:Golden, sphere:Ember, sphere:Molten] ; `title_patterns` = [« 1 Cut vs {n} Cuts on {ax} », « I Cut {ax} {n} Times », « {n} Cuts Through {ax} »] (titres des forge à 1 185–1 428).
+- crystal : `avoid_objects` = [sphere:Sapphire] (bloqué 2 fois) ; `prefer_objects` sans gem:Sapphire (948 aujourd'hui), avec box:Rose (1 180).
+- tiktok.football : `avoid_topics` + mbappe, haaland, pedri, bellingham, olise (tous les duels déjà publiés plafonnent à 160–232) pour forcer des duels inédits.
+- tiktok.debate : `avoid_topics` = [four_day_week, schools_phones].
+- **Actions propriétaire** : (1) **la chaîne de production semble à l'arrêt** : rien n'est programmé ni publié après le 17/12 sur les 5 marques. Vérifier le PC (cycle de 18 h) et la tâche « Shorts Lab - programmation Metricool ». (2) Quota d'envoi YouTube dépassé le 17/12 (3 Shorts en erreur) : réduire `shorts_per_day` ou étaler les envois si l'erreur revient. (3) Forge et cake : 3 et 2 Shorts consécutifs à ≈0 vue. Vérifier dans YouTube Studio leur statut (restriction, « contenu réutilisé », visibilité). (4) Comptes TikTok Sourced Takes (~70 vues) et Rage FC (~225) : distribution plafonnée.
+
+**Effet des changements précédents.** Moyenne des `views_24h` (avant = publiées avant le 14/12 18 h ; après = publiées ensuite, valeurs majorantes à 61–124 h) :
+- crystal (14/12 titres et prefer_objects ; 15/12 s4 sans 5 000) : 944 (23) → 1 055 (8), **+12 %**. Mais aucun titre « après » ne suit les nouveaux modèles, et jKV99gbe9Mo est encore à 5 000 coupes : ces vidéos étaient très probablement rendues et programmées avant les changements (les posts du 17/12 ont été créés dans Metricool le 14/12 vers 15 h). **Effet non attribuable.**
+- frost (14/12 s4 sans 5 000) : 1 207 (7) → 1 461 (5), +21 %. Même réserve : la meilleure frost après le changement est justement à 5 000 coupes (TrR6iSfHx5E, 2 276). Le retrait de 5 000 n'est pas confirmé par les données.
+- football (14/12 puis 16/12) : 326 (3) → 225 (5), -31 %. Changements du 16/12 non mesurables (aucun TikTok depuis).
+- debate : 22 (3) → 72 (4). Pas de réglage changé avant le 16/12.
+- Pour comparaison (aucun réglage changé) : fruit 2 172 → 1 515 ; cake 3 337 → 621 et forge 1 237 → 2, tirés vers le bas par les vidéos non distribuées.

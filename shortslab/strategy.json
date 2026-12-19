@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-19",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -11,16 +11,19 @@
    ],
    "prefer_objects": [
     "box:Emerald",
-    "gem:Sapphire",
     "sphere:Clear",
     "box:Aqua",
-    "box:Ruby"
+    "box:Ruby",
+    "box:Rose"
    ],
    "s4": [
     10000,
     20000,
     50000,
     100000
+   ],
+   "avoid_objects": [
+    "sphere:Sapphire"
    ]
   },
   "frost": {
@@ -29,20 +32,52 @@
     20000,
     50000
    ]
+  },
+  "cake": {
+   "prefer_objects": [
+    "rainbow_cake",
+    "red_velvet",
+    "pistachio_cake",
+    "baguette"
+   ],
+   "title_patterns": [
+    "I Sliced {ax} {n} Times",
+    "Slicing {ax} Again and Again ({n} Cuts)",
+    "{x}: 1 Cut vs {n} Cuts"
+   ]
+  },
+  "forge": {
+   "prefer_objects": [
+    "cylinder:Ember",
+    "cylinder:Golden",
+    "sphere:Ember",
+    "sphere:Molten"
+   ],
+   "title_patterns": [
+    "1 Cut vs {n} Cuts on {ax}",
+    "I Cut {ax} {n} Times",
+    "{n} Cuts Through {ax}"
+   ]
   }
  },
  "tiktok": {
   "football": {
    "prefer_topics": [],
    "avoid_topics": [
+    "bellingham",
     "doue",
+    "haaland",
+    "mbappe",
     "messi",
+    "olise",
+    "pedri",
     "ronaldo"
    ]
   },
   "debate": {
    "avoid_topics": [
-    "four_day_week"
+    "four_day_week",
+    "schools_phones"
    ]
   }
  },
@@ -53,10 +88,10 @@
    "kind": "debate",
    "topic": "nuclear",
    "blog_id": 8447348,
-   "publish_at_paris": "2026-12-17T19:10:00",
+   "publish_at_paris": "2026-12-20T19:10:00",
    "title": "Is nuclear power too dangerous? Pick a side in the comments. #debate #fyp #opinion #thoughts Sources: Our World in Data",
    "changes": {},
-   "reason": "0 vue et 0 like après 4 jours : vidéo non distribuée (aucune impression), à republier avec l'accroche « Pick a side before you watch » déjà utilisée pour les posts du 15/12. — 15/12 : créneau 15 h 47 passé sans post dans le planificateur Metricool, reporté au 16/12 19 h 10. Couvre aussi la republication du 14/12 15 h 04 (7719175777325010198, 65 vues à 26 h, 0 like) : même vidéo, même accroche, donc pas de 3e copie. — 16/12 : toujours absent du planificateur Metricool à 17 h 23 (créneau 19 h 10 trop serré après le rendu de 18 h), reporté au 17/12 19 h 10 (créneau libre)."
+   "reason": "0 vue et 0 like après 4 jours : vidéo non distribuée (aucune impression), à republier avec l'accroche « Pick a side before you watch » déjà utilisée pour les posts du 15/12. — 15/12 : créneau 15 h 47 passé sans post dans le planificateur Metricool, reporté au 16/12 19 h 10. Couvre aussi la republication du 14/12 15 h 04 (7719175777325010198, 65 vues à 26 h, 0 like) : même vidéo, même accroche, donc pas de 3e copie. — 16/12 : toujours absent du planificateur Metricool à 17 h 23 (créneau 19 h 10 trop serré après le rendu de 18 h), reporté au 17/12 19 h 10 (créneau libre). — 19/12 : toujours ni publié ni programmé (planificateur Metricool vide après le 17/12), reporté au 20/12 19 h 10."
   },
   {
    "key": "crystal-HjfcAVjzBFM-v2",
@@ -163,6 +198,96 @@
     ]
    },
    "reason": "991 vues : final à 5 000 coupes pas assez spectaculaire (les 2 vidéos frost les plus faibles sont à 5 000 ; 20 000–50 000 = 1 196–1 382) ; remake reporté du 14/12 (plafond de 6 atteint ce jour-là)."
+  },
+  {
+   "key": "forge-CQc_VqJWawU-v2",
+   "network": "youtube",
+   "channel": "forge",
+   "title": "Magma Rock Cut 20,000 Times 🔥",
+   "object": "box:Magma",
+   "changes": {
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ]
+   },
+   "reason": "1 vue à 77 h : vidéo non distribuée (3e Short forge d'affilée à ≈0 vue), titre sans article et objet tronqué « Magma Rock » ; refaite au format « 1 Cut vs » de la meilleure vidéo forge (1 428)."
+  },
+  {
+   "key": "forge-q3eTgqWyfu0-v2",
+   "network": "youtube",
+   "channel": "forge",
+   "title": "Magma Lava Log: 1 Cut vs 50,000 Cuts",
+   "object": "cylinder:Magma",
+   "changes": {
+    "title_patterns": [
+     "I Cut {ax} {n} Times"
+    ],
+    "s4": [
+     20000
+    ]
+   },
+   "reason": "1 vue à 91 h : vidéo non distribuée ; refaite sur la recette de « I Cut a Golden Lava Log 20,000 Times » (1 388)."
+  },
+  {
+   "key": "forge-g02l0q0V97s-v2",
+   "network": "youtube",
+   "channel": "forge",
+   "title": "Cutting a Molten Magma Rock Until It's Dust (5,000 Cuts)",
+   "object": "box:Molten",
+   "changes": {
+    "s4": [
+     50000
+    ],
+    "title_patterns": [
+     "{n} Cuts Through {ax}"
+    ]
+   },
+   "reason": "4 vues à 111 h : vidéo non distribuée ; titre long et final à 5 000 coupes (le seul autre 5 000 forge plafonne à 1 023)."
+  },
+  {
+   "key": "cake-EqCRoXl1O9Y-v2",
+   "network": "youtube",
+   "channel": "cake",
+   "title": "Strawberry Cake: 1 Cut vs 10,000 Cuts",
+   "object": "strawberry_cake",
+   "changes": {
+    "title_patterns": [
+     "I Sliced {ax} {n} Times"
+    ],
+    "s4": [
+     20000
+    ]
+   },
+   "reason": "6 vues à 74 h : vidéo non distribuée ; refaite au format « I Sliced … Times » (Rainbow 25 118, Red Velvet 6 664)."
+  },
+  {
+   "key": "cake-I8lggg_NcaY-v2",
+   "network": "youtube",
+   "channel": "cake",
+   "title": "Caramel Cake Cut 5,000 Times 🍰",
+   "object": "caramel_cake",
+   "changes": {
+    "s4": [
+     50000
+    ],
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ]
+   },
+   "reason": "6 vues à 95 h, 2 s de visionnage : vidéo non distribuée ; le même gâteau en « 1 Cut vs 50,000 Cuts » a fait 1 246."
+  },
+  {
+   "key": "crystal-iQHlUd3ul1U-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "Satisfying Sapphire Crystal Cuts: 1, 10, 50, 100,000",
+   "object": "gem:Sapphire",
+   "changes": {
+    "title_patterns": [
+     "{n} Cuts Through {ax}"
+    ]
+   },
+   "reason": "948 vues : titre en liste de nombres peu clair (6e vidéo crystal bloquée avec ce format) ; « 10,000 Cuts Through a Sapphire Crystal » avait fait 1 214."
   }
  ]
 }
