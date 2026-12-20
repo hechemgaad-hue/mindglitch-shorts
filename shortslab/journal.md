@@ -144,3 +144,35 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 - football (14/12 puis 16/12) : 326 (3) → 225 (5), -31 %. Changements du 16/12 non mesurables (aucun TikTok depuis).
 - debate : 22 (3) → 72 (4). Pas de réglage changé avant le 16/12.
 - Pour comparaison (aucun réglage changé) : fruit 2 172 → 1 515 ; cake 3 337 → 621 et forge 1 237 → 2, tirés vers le bas par les vidéos non distribuées.
+
+## 2026-12-20 (passage de 17 h 23)
+
+**Mesure.** 90 relevés via Metricool (fenêtre 10/12 17 h 23 → 20/12 17 h 23) : 77 YouTube (fruit 21, cake 19, crystal 20, forge 12, frost 5) et 13 TikTok (football 7, debate 6, tier 0). **5 vidéos nouvelles** dans perf.json, absentes des statistiques lors des passages précédents : fruit t_y3WvX0DMY (17/12 11 h 16 UTC), cake VTWRXsetzPE (17/12 14 h 23), cake p0qXURWpjyQ (15/12 16 h 18), crystal fx_rt_dHF00 (17/12 08 h 31), forge TJXzKgd1110 (16/12 15 h 17). Toutes ont 74–120 h : `views_24h` = **valeur la plus proche disponible (majorant)**.
+- **Toujours aucune vidéo publiée après le 17/12** (dernière : cake Blueberry, 17/12 15 h 23 Paris). Planificateur Metricool (lecture seule) : aucun post programmé du 18 au 23/12 sur les 5 marques. Les posts du 17/12 (créés le 14/12) sont soit publiés soit en erreur « Quota exceeded … Video Uploads per day » (forge Ember Lava Ball, fruit Green Apple, cake Strawberry 5,000). TikTok : rien depuis le 16/12 ; tier (8447374) toujours sans ligne.
+- **Baisse de vues sur 3 vidéos anciennes** (YouTube a retiré des vues) : cake wOnusq0JM4s « Bread Loaf: 1 Cut vs 50,000 Cuts » 1 584 → 244 ; crystal gaapZi0D29A « 5,000 Cuts Through a Clear Crystal » 1 022 → 39 ; forge bRWn--SShb0 « Molten Magma Rock: 1 Cut vs 5,000 Cuts » 1 023 → 39. Verdicts « ok » conservés (pas de rejugement), mais ces vues étaient probablement jugées non valides par YouTube.
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie (rétention lue en durée moyenne absolue).
+
+**Verdicts (5 nouveaux).** 1 ok / 4 bloquées / 0 décollage tardif.
+- ok : fruit t_y3WvX0DMY « What Happens When You Cut a Lime 20,000 Times? » **2 544** à 77 h (10 s, 8 likes) — meilleure vidéo du jour.
+- **Bloquées** (toutes ≈0 vue, cause commune : **vidéo non distribuée**, pas le contenu) :
+  - crystal fx_rt_dHF00 « I Cut a Topaz Crystal 100,000 Times » (gem:Topaz, jeu. 17/12 09 h 31 Paris) — **1 vue** à 80 h, 3 s, 0 like. 1er Short crystal à ≈0 vue (les 8 précédents : 946–1 222).
+  - forge TJXzKgd1110 « I Cut a Molten Lava Log 100,000 Times » (cylinder:Molten, mer. 16/12 16 h 17) — **1 vue** à 97 h, 2 s. 4e Short forge consécutif à ≈0 vue.
+  - cake p0qXURWpjyQ « I Sliced a Yule Log 100,000 Times » (yule_log, mar. 15/12 17 h 18) — **2 vues** à 120 h, 2 s.
+  - cake VTWRXsetzPE « Slicing a Blueberry Cake Again and Again (50,000 Cuts) » (blueberry_cake, jeu. 17/12 15 h 23) — **3 vues** à 74 h, 1 s. Cake : 4 Shorts consécutifs à ≈0 vue depuis le 15/12 17 h, alors que le même format a fait 7 577 (Rainbow) le 14/12.
+- Fruit et frost restent distribués (fruit 9/9 ok après le 14/12, frost 5/5 ok).
+- Vidéos déjà jugées : aucune bloquée n'a franchi 1 000 vues aujourd'hui (football 220–232, debate 71–72, crystal iQHlUd3ul1U 946, PFkN7Fv8SkA 998, ofhUUTio7eE 963).
+
+**Remakes demandés (4).** forge-TJXzKgd1110-v2 (cylinder:Molten, `s4` [20000], « 1 Cut vs {n} Cuts on {ax} ») ; crystal-fx_rt_dHF00-v2 (gem:Topaz, `s4` [50000], « 1 Cut vs {n} Cuts on {ax} ») ; cake-p0qXURWpjyQ-v2 (yule_log, `s4` [20000], « Slicing {ax} Again and Again ({n} Cuts) ») ; cake-VTWRXsetzPE-v2 (blueberry_cake, `s4` [20000], « I Sliced {ax} {n} Times »).
+- debate-7717618782000188694-v2 (nuclear) : toujours ni publié ni programmé → reporté au **21/12 19 h 10**.
+- Aucun des 14 remakes précédents n'a été rendu ni programmé (aucune vidéo après le 17/12). Total dans strategy.json : 18 (aucun de plus de 7 jours).
+
+**Réglages changés (1 par chaîne).** `shorts_per_day` : fruit 2, frost 1, cake 1, forge 1, crystal 1 (6 envois/jour au total). Raison : la cause « non distribuée » revient sur 4 vidéos cake, 4 forge et 1 crystal, et les envois du 17/12 ont dépassé le quota d'envoi YouTube de l'API (projet commun aux 5 chaînes). On limite le volume et on garde 2 Shorts/jour pour la chaîne qui marche le mieux (fruit). TikTok : aucun changement (aucune donnée nouvelle).
+
+**Actions propriétaire.** (1) **La production est à l'arrêt depuis le 17/12** : rien n'est programmé ni publié. Vérifier le PC (cycle de 18 h) et la tâche « Shorts Lab - programmation Metricool ». (2) Dans YouTube Studio, vérifier le statut des chaînes cake, forge et désormais crystal (restriction, « contenu réutilisé », avertissement) : les nouvelles vidéos y font 1 à 8 vues. (3) YouTube a retiré des vues sur 3 anciennes vidéos (1 000–1 600 → 39–244) : vérifier les sources de trafic.
+
+**Effet des changements précédents.** Moyenne des `views_24h` (avant = publiées avant le 14/12 17 h ; après = publiées ensuite, majorants à 61–124 h) :
+- crystal (14/12 et 15/12) : 944 (23) → 938 (9), médiane 1 017. Effet nul ; non attribuable (vidéos créées dans Metricool le 14/12 vers 15 h, avant les changements).
+- frost (14/12 s4 sans 5 000) : 1 207 (7) → 1 461 (5). Non attribuable (la meilleure est à 5 000 coupes).
+- cake et forge (19/12 titres et prefer_objects) : **non mesurables**, aucune vidéo publiée depuis. Pour mémoire : cake 3 337 → 444 (médiane 6), forge 1 237 → 2, tirés par la non-distribution.
+- football (14/12 et 16/12) : 326 (3) → 225 (5) ; debate (16/12 et 19/12) : 22 (3) → 72 (4). Changements du 19/12 non mesurables (aucun TikTok depuis le 16/12).
+- Sans changement : fruit 2 172 (25) → 1 629 (9).

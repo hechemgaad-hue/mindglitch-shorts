@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -24,14 +24,16 @@
    ],
    "avoid_objects": [
     "sphere:Sapphire"
-   ]
+   ],
+   "shorts_per_day": 1
   },
   "frost": {
    "s4": [
     10000,
     20000,
     50000
-   ]
+   ],
+   "shorts_per_day": 1
   },
   "cake": {
    "prefer_objects": [
@@ -44,7 +46,8 @@
     "I Sliced {ax} {n} Times",
     "Slicing {ax} Again and Again ({n} Cuts)",
     "{x}: 1 Cut vs {n} Cuts"
-   ]
+   ],
+   "shorts_per_day": 1
   },
   "forge": {
    "prefer_objects": [
@@ -57,7 +60,11 @@
     "1 Cut vs {n} Cuts on {ax}",
     "I Cut {ax} {n} Times",
     "{n} Cuts Through {ax}"
-   ]
+   ],
+   "shorts_per_day": 1
+  },
+  "fruit": {
+   "shorts_per_day": 2
   }
  },
  "tiktok": {
@@ -88,10 +95,10 @@
    "kind": "debate",
    "topic": "nuclear",
    "blog_id": 8447348,
-   "publish_at_paris": "2026-12-20T19:10:00",
+   "publish_at_paris": "2026-12-21T19:10:00",
    "title": "Is nuclear power too dangerous? Pick a side in the comments. #debate #fyp #opinion #thoughts Sources: Our World in Data",
    "changes": {},
-   "reason": "0 vue et 0 like après 4 jours : vidéo non distribuée (aucune impression), à republier avec l'accroche « Pick a side before you watch » déjà utilisée pour les posts du 15/12. — 15/12 : créneau 15 h 47 passé sans post dans le planificateur Metricool, reporté au 16/12 19 h 10. Couvre aussi la republication du 14/12 15 h 04 (7719175777325010198, 65 vues à 26 h, 0 like) : même vidéo, même accroche, donc pas de 3e copie. — 16/12 : toujours absent du planificateur Metricool à 17 h 23 (créneau 19 h 10 trop serré après le rendu de 18 h), reporté au 17/12 19 h 10 (créneau libre). — 19/12 : toujours ni publié ni programmé (planificateur Metricool vide après le 17/12), reporté au 20/12 19 h 10."
+   "reason": "0 vue et 0 like après 4 jours : vidéo non distribuée (aucune impression), à republier avec l'accroche « Pick a side before you watch » déjà utilisée pour les posts du 15/12. — 15/12 : créneau 15 h 47 passé sans post dans le planificateur Metricool, reporté au 16/12 19 h 10. Couvre aussi la republication du 14/12 15 h 04 (7719175777325010198, 65 vues à 26 h, 0 like) : même vidéo, même accroche, donc pas de 3e copie. — 16/12 : toujours absent du planificateur Metricool à 17 h 23 (créneau 19 h 10 trop serré après le rendu de 18 h), reporté au 17/12 19 h 10 (créneau libre). — 19/12 : toujours ni publié ni programmé (planificateur Metricool vide après le 17/12), reporté au 20/12 19 h 10. — 20/12 : toujours absent du planificateur Metricool à 17 h 23 (aucun post programmé après le 17/12 sur les 5 marques), reporté au 21/12 19 h 10."
   },
   {
    "key": "crystal-HjfcAVjzBFM-v2",
@@ -288,6 +295,70 @@
     ]
    },
    "reason": "948 vues : titre en liste de nombres peu clair (6e vidéo crystal bloquée avec ce format) ; « 10,000 Cuts Through a Sapphire Crystal » avait fait 1 214."
+  },
+  {
+   "key": "forge-TJXzKgd1110-v2",
+   "network": "youtube",
+   "channel": "forge",
+   "title": "I Cut a Molten Lava Log 100,000 Times",
+   "object": "cylinder:Molten",
+   "changes": {
+    "s4": [
+     20000
+    ],
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ]
+   },
+   "reason": "1 vue à 97 h, 2 s de visionnage : vidéo non distribuée (4e Short forge d'affilée à ≈0 vue depuis le 15/12) ; refaite sur la recette de la meilleure forge « 1 Cut vs 10,000 Cuts on an Ember Lava Log » (1 430)."
+  },
+  {
+   "key": "crystal-fx_rt_dHF00-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "I Cut a Topaz Crystal 100,000 Times",
+   "object": "gem:Topaz",
+   "changes": {
+    "s4": [
+     50000
+    ],
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ]
+   },
+   "reason": "1 vue à 80 h, 3 s de visionnage : vidéo non distribuée (1er Short crystal à ≈0 vue, alors que les 8 précédents sont entre 946 et 1 222) ; refaite au format « 1 Cut vs » de « 1 Cut vs 100,000 Cuts on an Aqua Glass Block » (1 222)."
+  },
+  {
+   "key": "cake-p0qXURWpjyQ-v2",
+   "network": "youtube",
+   "channel": "cake",
+   "title": "I Sliced a Yule Log 100,000 Times",
+   "object": "yule_log",
+   "changes": {
+    "s4": [
+     20000
+    ],
+    "title_patterns": [
+     "Slicing {ax} Again and Again ({n} Cuts)"
+    ]
+   },
+   "reason": "2 vues à 120 h, 2 s de visionnage : vidéo non distribuée (série de Shorts cake à ≈0 vue depuis le 15/12) ; refaite au format « Slicing … Again and Again (20,000 Cuts) » (Rainbow 7 577)."
+  },
+  {
+   "key": "cake-VTWRXsetzPE-v2",
+   "network": "youtube",
+   "channel": "cake",
+   "title": "Slicing a Blueberry Cake Again and Again (50,000 Cuts)",
+   "object": "blueberry_cake",
+   "changes": {
+    "s4": [
+     20000
+    ],
+    "title_patterns": [
+     "I Sliced {ax} {n} Times"
+    ]
+   },
+   "reason": "3 vues à 74 h, 1 s de visionnage : vidéo non distribuée (4e Short cake d'affilée à ≈0 vue) ; refaite au format « I Sliced … Times » à 20 000 coupes (Red Velvet 6 664)."
   }
  ]
 }
