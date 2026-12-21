@@ -176,3 +176,22 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 - cake et forge (19/12 titres et prefer_objects) : **non mesurables**, aucune vidéo publiée depuis. Pour mémoire : cake 3 337 → 444 (médiane 6), forge 1 237 → 2, tirés par la non-distribution.
 - football (14/12 et 16/12) : 326 (3) → 225 (5) ; debate (16/12 et 19/12) : 22 (3) → 72 (4). Changements du 19/12 non mesurables (aucun TikTok depuis le 16/12).
 - Sans changement : fruit 2 172 (25) → 1 629 (9).
+
+## 2026-12-21 (passage de 17 h 23)
+
+**Mesure.** 72 relevés via Metricool (fenêtre 11/12 17 h 23 → 21/12 17 h 23) : 62 YouTube (fruit 20, cake 15, crystal 14, forge 8, frost 5) et 10 TikTok (football 5, debate 5, tier 0). Toutes ces vidéos étaient déjà dans perf.json : **aucune vidéo nouvelle**, donc aucun nouveau `views_24h`.
+- **Production à l'arrêt depuis 4 jours** : dernière vidéo publiée le 17/12 (cake Blueberry, 15 h 23 Paris) ; TikTok rien depuis le 16/12 ; tier (8447374) toujours sans ligne. Planificateur Metricool (lecture seule) : **aucun post programmé du 18 au 23/12 sur les 5 marques**.
+- **Nouvelles baisses de vues sur des vidéos anciennes** (YouTube retire des vues) : fruit 8chEBV9Pz-c « Kiwi: 1 Cut vs 50,000 Cuts » 1 350 → 237 ; cake xblWfPQ9tqM « Slicing a Strawberry Roll Again and Again (20,000 Cuts) » 1 326 → 318 ; cake kgkbaLbbxuQ « I Sliced a Red Velvet Cake 20,000 Times » 6 664 → 4 947. Verdicts « ok » conservés (pas de rejugement). Avec les 3 baisses d'hier, 6 vidéos ont perdu des vues en 2 jours.
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+
+**Verdicts.** 0 nouveau (aucune vidéo n'a atteint 22 h sans `views_24h`). Décollage tardif : aucun (bloquées toujours sous 1 000 : crystal PFkN7Fv8SkA 998, ofhUUTio7eE cake 963, iQHlUd3ul1U 946, 2FzwaSspaKo 953 ; cake/forge/crystal non distribuées 1–8 ; football 220–233 ; debate 65–77).
+
+**Remakes demandés.** Aucun nouveau (aucune nouvelle vidéo bloquée).
+- debate-7717618782000188694-v2 (nuclear) : toujours ni publié ni programmé → `publish_at_paris` reporté au **22/12 19 h 10**.
+- 18 remakes en attente, aucun rendu ni programmé. Les 6 entrées ajoutées le 14/12 (debate nuclear, crystal HjfcAVjzBFM, q3wnXaPy_U0, VFzypmfSBJU, c-XwHuKsaPw, kcwFkEypeX8) ont 7 jours aujourd'hui : elles seront retirées au passage du 22/12 si elles n'ont pas été produites.
+
+**Réglages changés.** Aucun : pas de donnée nouvelle depuis les changements des 19 et 20/12, qui restent à mesurer dès que la production reprend.
+
+**Actions propriétaire.** (1) **Relancer la production** : vérifier le PC (cycle de 18 h), le téléchargement de strategy.json et la tâche « Shorts Lab - programmation Metricool » ; rien n'est publié ni programmé depuis le 17/12. (2) Dans YouTube Studio, vérifier les sources de trafic et le statut des chaînes : YouTube retire des vues sur des vidéos anciennes (6 vidéos en 2 jours) et les nouvelles vidéos cake, forge et crystal font 1 à 8 vues.
+
+**Effet des changements précédents.** Aucune vidéo publiée depuis le 17/12 : les moyennes de `views_24h` sont identiques à celles du 20/12 (crystal 944 → 938, frost 1 207 → 1 461, non attribuables ; changements cake, forge, football, debate et `shorts_per_day` des 19 et 20/12 **non mesurables**).
