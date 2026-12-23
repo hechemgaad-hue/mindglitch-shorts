@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -72,38 +72,30 @@
    "avoid_topics": [
     "bellingham",
     "doue",
+    "doue-yamal",
     "haaland",
     "mbappe",
+    "mbappe-haaland",
     "messi",
+    "messi-ronaldo",
     "olise",
+    "olise-doue",
     "pedri",
-    "ronaldo"
+    "pedri-bellingham",
+    "ronaldo",
+    "yamal",
+    "yamal-doue"
    ]
   },
   "debate": {
    "avoid_topics": [
     "four_day_week",
     "schools_phones"
-   ]
+   ],
+   "per_day": 1
   }
  },
  "remakes": [
-  {
-   "key": "crystal-2FzwaSspaKo-v2",
-   "network": "youtube",
-   "channel": "crystal",
-   "title": "5,000 Cuts Through an Emerald Crystal",
-   "object": "gem:Emerald",
-   "changes": {
-    "s4": [
-     50000
-    ],
-    "title_patterns": [
-     "{n} Cuts Through {ax}"
-    ]
-   },
-   "reason": "952 vues : final à 5 000 coupes pas assez spectaculaire (5 000 = moyenne 769 vues sur 6 vidéos crystal contre ~1 080 pour 10 000–100 000) ; on garde le même objet et le même format de titre, seul le nombre de coupes change."
-  },
   {
    "key": "frost-aH8OeUfTgIA-v2",
    "network": "youtube",
@@ -289,6 +281,28 @@
     ]
    },
    "reason": "1 vue à 138 h, 1 s de visionnage : vidéo non distribuée (2e Short crystal à ≈0 vue après fx_rt_dHF00) ; refaite au format « 50,000 Cuts Through an Emerald Glass Orb » (1 068), titre « {x}: 1 Cut vs » abandonné."
+  },
+  {
+   "key": "debate-7722068181380009238-v2",
+   "network": "tiktok",
+   "kind": "debate",
+   "topic": "schools_phones",
+   "blog_id": 8447348,
+   "title": "Should schools ban phones? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: NBER / Stanford, 2026; NBER working paper, 2026; The Boston Globe, Nov 2026",
+   "publish_at_paris": "2026-12-24T11:10:00",
+   "changes": {},
+   "reason": "71 vues à 30 h : compte debate plafonné à ≈70 vues quel que soit le sujet (11 vidéos d'affilée entre 65 et 77) et sujet déjà publié 4 fois ; remake unique le 24/12, volume réduit à 1 debate/jour."
+  },
+  {
+   "key": "debate-7722142193296870679-v2",
+   "network": "tiktok",
+   "kind": "debate",
+   "topic": "four_day_week",
+   "blog_id": 8447348,
+   "title": "Should everyone work a 4-day week? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Autonomy / 4 Day Week UK pilot, 2023; Cambridge University / Autonomy, 2023",
+   "publish_at_paris": "2026-12-24T19:10:00",
+   "changes": {},
+   "reason": "71 vues à 25 h : compte debate plafonné à ≈70 vues (11 vidéos d'affilée entre 65 et 77), sujet publié 5 fois ; remake au créneau du soir (19 h 10) pour tester l'heure, volume réduit à 1 debate/jour."
   }
  ]
 }

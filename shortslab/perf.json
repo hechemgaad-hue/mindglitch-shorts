@@ -3286,6 +3286,14 @@
      "avg_view_duration_s": 8.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 239.2,
+     "views": 1147,
+     "avg_view_duration_s": 8.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 1064,
@@ -3345,6 +3353,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 223.7,
+     "views": 3785,
+     "avg_view_duration_s": 12.0,
+     "likes": 24,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 247.7,
      "views": 3785,
      "avg_view_duration_s": 12.0,
      "likes": 24,
@@ -3758,6 +3774,14 @@
      "avg_view_duration_s": 11.0,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 228.4,
+     "views": 1249,
+     "avg_view_duration_s": 11.0,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "views_24h": 1199,
@@ -3817,6 +3841,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 218.1,
+     "views": 3962,
+     "avg_view_duration_s": 10.0,
+     "likes": 8,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 242.1,
      "views": 3962,
      "avg_view_duration_s": 10.0,
      "likes": 8,
@@ -4073,6 +4105,14 @@
      "avg_view_duration_s": 6.0,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 253.6,
+     "views": 139,
+     "avg_view_duration_s": 8.0,
+     "likes": 2,
+     "shares": 0
     }
    ],
    "views_24h": 1053,
@@ -4135,6 +4175,14 @@
      "views": 1160,
      "avg_view_duration_s": 7.0,
      "likes": 2,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 257.2,
+     "views": 270,
+     "avg_view_duration_s": 6.0,
+     "likes": 1,
      "shares": 0
     }
    ],
@@ -4625,6 +4673,17 @@
      "for_you_share": null,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 212.9,
+     "views": 77,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 77,
@@ -4706,6 +4765,17 @@
      "for_you_share": null,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 217.3,
+     "views": 65,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 65,
@@ -4775,6 +4845,17 @@
      "for_you_share": null,
      "likes": 5,
      "shares": 1
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 190.1,
+     "views": 220,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 5,
+     "shares": 1,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 217,
@@ -4845,6 +4926,17 @@
      "for_you_share": null,
      "likes": 7,
      "shares": 1
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 195.2,
+     "views": 233,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 7,
+     "shares": 1,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 226,
@@ -4914,6 +5006,17 @@
      "for_you_share": null,
      "likes": 3,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 199.8,
+     "views": 233,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 3,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 231,
@@ -4984,6 +5087,17 @@
      "for_you_share": null,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 188.8,
+     "views": 71,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 67,
@@ -5053,6 +5167,17 @@
      "for_you_share": null,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 198.2,
+     "views": 71,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 4,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 71,
@@ -5098,6 +5223,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 133.2,
+     "views": 1244,
+     "avg_view_duration_s": 10.0,
+     "likes": 6,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 157.2,
      "views": 1244,
      "avg_view_duration_s": 10.0,
      "likes": 6,
@@ -5150,6 +5283,14 @@
      "avg_view_duration_s": 11.0,
      "likes": 5,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 167.6,
+     "views": 1741,
+     "avg_view_duration_s": 11.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 1309,
@@ -5194,6 +5335,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 156.6,
+     "views": 1185,
+     "avg_view_duration_s": 9.0,
+     "likes": 6,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 180.6,
      "views": 1185,
      "avg_view_duration_s": 9.0,
      "likes": 6,
@@ -5246,6 +5395,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 6,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 187.9,
+     "views": 1243,
+     "avg_view_duration_s": 9.0,
+     "likes": 6,
+     "shares": 0
     }
    ],
    "views_24h": 1237,
@@ -5290,6 +5447,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 172.5,
+     "views": 1361,
+     "avg_view_duration_s": 10.0,
+     "likes": 8,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 196.5,
      "views": 1361,
      "avg_view_duration_s": 10.0,
      "likes": 8,
@@ -5342,6 +5507,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 7,
      "shares": 1
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 210.5,
+     "views": 1846,
+     "avg_view_duration_s": 10.0,
+     "likes": 7,
+     "shares": 1
     }
    ],
    "views_24h": 1801,
@@ -5386,6 +5559,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 190.1,
+     "views": 1131,
+     "avg_view_duration_s": 10.0,
+     "likes": 6,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 214.1,
      "views": 1131,
      "avg_view_duration_s": 10.0,
      "likes": 6,
@@ -5438,6 +5619,14 @@
      "avg_view_duration_s": 12.0,
      "likes": 9,
      "shares": 1
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 215.2,
+     "views": 2995,
+     "avg_view_duration_s": 12.0,
+     "likes": 9,
+     "shares": 1
     }
    ],
    "views_24h": 2998,
@@ -5482,6 +5671,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 193.0,
+     "views": 1154,
+     "avg_view_duration_s": 8.0,
+     "likes": 5,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 217.0,
      "views": 1154,
      "avg_view_duration_s": 8.0,
      "likes": 5,
@@ -5534,6 +5731,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 219.7,
+     "views": 1100,
+     "avg_view_duration_s": 9.0,
+     "likes": 4,
+     "shares": 0
     }
    ],
    "views_24h": 1099,
@@ -5578,6 +5783,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 146.3,
+     "views": 8,
+     "avg_view_duration_s": 6.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 170.3,
      "views": 8,
      "avg_view_duration_s": 6.0,
      "likes": 0,
@@ -5630,6 +5843,14 @@
      "avg_view_duration_s": 2.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 191.2,
+     "views": 5,
+     "avg_view_duration_s": 2.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 6,
@@ -5674,6 +5895,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 173.3,
+     "views": 963,
+     "avg_view_duration_s": 11.0,
+     "likes": 1,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 197.3,
      "views": 963,
      "avg_view_duration_s": 11.0,
      "likes": 1,
@@ -5726,6 +5955,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 5,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 209.1,
+     "views": 1019,
+     "avg_view_duration_s": 10.0,
+     "likes": 5,
+     "shares": 0
     }
    ],
    "views_24h": 1023,
@@ -5770,6 +6007,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 189.1,
+     "views": 1102,
+     "avg_view_duration_s": 9.0,
+     "likes": 7,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 213.1,
      "views": 1102,
      "avg_view_duration_s": 9.0,
      "likes": 7,
@@ -5822,6 +6067,14 @@
      "avg_view_duration_s": 12.0,
      "likes": 26,
      "shares": 1
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 216.2,
+     "views": 7620,
+     "avg_view_duration_s": 12.0,
+     "likes": 26,
+     "shares": 1
     }
    ],
    "views_24h": 7395,
@@ -5866,6 +6119,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 166.2,
+     "views": 1007,
+     "avg_view_duration_s": 6.0,
+     "likes": 10,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 190.2,
      "views": 1007,
      "avg_view_duration_s": 6.0,
      "likes": 10,
@@ -5918,6 +6179,14 @@
      "avg_view_duration_s": 5.0,
      "likes": 3,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 193.9,
+     "views": 1222,
+     "avg_view_duration_s": 5.0,
+     "likes": 3,
+     "shares": 0
     }
    ],
    "views_24h": 1227,
@@ -5962,6 +6231,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 171.3,
+     "views": 1174,
+     "avg_view_duration_s": 7.0,
+     "likes": 8,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 195.3,
      "views": 1174,
      "avg_view_duration_s": 7.0,
      "likes": 8,
@@ -6014,6 +6291,14 @@
      "avg_view_duration_s": 6.0,
      "likes": 3,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 201.1,
+     "views": 1052,
+     "avg_view_duration_s": 6.0,
+     "likes": 3,
+     "shares": 0
     }
    ],
    "views_24h": 1053,
@@ -6058,6 +6343,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 177.9,
+     "views": 946,
+     "avg_view_duration_s": 7.0,
+     "likes": 7,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 202.0,
      "views": 946,
      "avg_view_duration_s": 7.0,
      "likes": 7,
@@ -6110,6 +6403,14 @@
      "avg_view_duration_s": 6.0,
      "likes": 3,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 204.9,
+     "views": 998,
+     "avg_view_duration_s": 6.0,
+     "likes": 3,
+     "shares": 0
     }
    ],
    "views_24h": 996,
@@ -6154,6 +6455,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 183.8,
+     "views": 1017,
+     "avg_view_duration_s": 8.0,
+     "likes": 4,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 207.8,
      "views": 1017,
      "avg_view_duration_s": 8.0,
      "likes": 4,
@@ -6206,6 +6515,14 @@
      "avg_view_duration_s": 6.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 212.3,
+     "views": 1001,
+     "avg_view_duration_s": 6.0,
+     "likes": 4,
+     "shares": 0
     }
    ],
    "views_24h": 1001,
@@ -6250,6 +6567,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 148.8,
+     "views": 1,
+     "avg_view_duration_s": 12.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 172.9,
      "views": 1,
      "avg_view_duration_s": 12.0,
      "likes": 0,
@@ -6302,6 +6627,14 @@
      "avg_view_duration_s": 1.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 186.7,
+     "views": 1,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 1,
@@ -6346,6 +6679,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 183.1,
+     "views": 4,
+     "avg_view_duration_s": 7.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 207.1,
      "views": 4,
      "avg_view_duration_s": 7.0,
      "likes": 0,
@@ -6398,6 +6739,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 8,
      "shares": 3
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 165.8,
+     "views": 1573,
+     "avg_view_duration_s": 7.0,
+     "likes": 8,
+     "shares": 3
     }
    ],
    "views_24h": 1300,
@@ -6442,6 +6791,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 160.9,
+     "views": 2372,
+     "avg_view_duration_s": 9.0,
+     "likes": 15,
+     "shares": 2
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 184.9,
      "views": 2372,
      "avg_view_duration_s": 9.0,
      "likes": 15,
@@ -6494,6 +6851,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 185.7,
+     "views": 1178,
+     "avg_view_duration_s": 9.0,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "views_24h": 1219,
@@ -6542,6 +6907,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 7,
      "shares": 1
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 204.1,
+     "views": 1277,
+     "avg_view_duration_s": 10.0,
+     "likes": 7,
+     "shares": 1
     }
    ],
    "views_24h": 1274,
@@ -6586,6 +6959,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 187.3,
+     "views": 1246,
+     "avg_view_duration_s": 9.0,
+     "likes": 6,
+     "shares": 1
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 211.3,
      "views": 1246,
      "avg_view_duration_s": 9.0,
      "likes": 6,
@@ -6648,6 +7029,17 @@
      "for_you_share": null,
      "likes": 3,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 171.3,
+     "views": 235,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 3,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 231,
@@ -6706,6 +7098,17 @@
      "for_you_share": null,
      "likes": 9,
      "shares": 1
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 175.6,
+     "views": 221,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 9,
+     "shares": 1,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 220,
@@ -6764,6 +7167,17 @@
      "for_you_share": null,
      "likes": 1,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 173.9,
+     "views": 72,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 1,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 72,
@@ -6800,6 +7214,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 125.1,
+     "views": 2544,
+     "avg_view_duration_s": 10.0,
+     "likes": 8,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 149.1,
      "views": 2544,
      "avg_view_duration_s": 10.0,
      "likes": 8,
@@ -6844,6 +7266,14 @@
      "avg_view_duration_s": 1.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 146.0,
+     "views": 3,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 3,
@@ -6880,6 +7310,14 @@
     {
      "at": "2026-12-22T17:23",
      "age_h": 168.1,
+     "views": 2,
+     "avg_view_duration_s": 2.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 192.1,
      "views": 2,
      "avg_view_duration_s": 2.0,
      "likes": 0,
@@ -6924,6 +7362,14 @@
      "avg_view_duration_s": 3.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 151.9,
+     "views": 1,
+     "avg_view_duration_s": 3.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 1,
@@ -6964,6 +7410,14 @@
      "avg_view_duration_s": 2.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 169.1,
+     "views": 1,
+     "avg_view_duration_s": 2.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 1,
@@ -6986,6 +7440,14 @@
      "avg_view_duration_s": 1.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 161.7,
+     "views": 1,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "object": "gem:Emerald",
@@ -6994,6 +7456,257 @@
    "views_24h_note": "valeur la plus proche disponible : relevé à 137.7 h (vidéo absente des statistiques Metricool lors des passages précédents) ; majorant des vues à 24 h",
    "verdict": "bloquée",
    "verdict_date": "2026-12-22"
+  },
+  "https://www.tiktok.com/@ragefc.duels/video/7722113400230251798": {
+   "channel": "football",
+   "network": "tiktok",
+   "blog_id": 8447333,
+   "title": "Pedri or Bellingham? Drop your pick in the comments. #football #soccer #pedri #bellingham #goat #fyp Stats: FotMob, UEFA.com - 2025/26",
+   "topic": "pedri-bellingham",
+   "published": "2026-12-22T13:03:46",
+   "duration_s": 22,
+   "readings": [
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 27.3,
+     "views": 236,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 8,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 236,
+   "views_24h_note": "relevé à 27.3 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-23"
+  },
+  "https://www.tiktok.com/@ragefc.duels/video/7722042393784110358": {
+   "channel": "football",
+   "network": "tiktok",
+   "blog_id": 8447333,
+   "title": "Olise or Doue? Drop your pick in the comments. #football #soccer #olise #doue #goat #fyp Stats: FotMob, Bundesliga.com - 2025/26",
+   "topic": "olise-doue",
+   "published": "2026-12-22T08:28:16",
+   "duration_s": 22,
+   "readings": [
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 31.9,
+     "views": 223,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 10,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 223,
+   "views_24h_note": "relevé à 31.9 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-23"
+  },
+  "https://www.tiktok.com/@user9084083669611/video/7722215631956872470": {
+   "channel": "debate",
+   "network": "tiktok",
+   "blog_id": 8447348,
+   "title": "Is nuclear power too dangerous? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Our World in Data",
+   "topic": "nuclear",
+   "published": "2026-12-22T19:40:27",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 20.7,
+     "views": 73,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ]
+  },
+  "https://www.tiktok.com/@user9084083669611/video/7722142193296870679": {
+   "channel": "debate",
+   "network": "tiktok",
+   "blog_id": 8447348,
+   "title": "Should everyone work a 4-day week? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Autonomy / 4 Day Week UK pilot, 2023; Cambridge University / Autonomy, 2023",
+   "topic": "four_day_week",
+   "published": "2026-12-22T14:55:27",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 25.5,
+     "views": 71,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 2,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 71,
+   "views_24h_note": "relevé à 25.5 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-23"
+  },
+  "https://www.tiktok.com/@user9084083669611/video/7722068181380009238": {
+   "channel": "debate",
+   "network": "tiktok",
+   "blog_id": 8447348,
+   "title": "Should schools ban phones? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: NBER / Stanford, 2026; NBER working paper, 2026; The Boston Globe, Nov 2026",
+   "topic": "schools_phones",
+   "published": "2026-12-22T10:08:17",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2026-12-23T17:24",
+     "age_h": 30.3,
+     "views": 71,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 3,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 71,
+   "views_24h_note": "relevé à 30.3 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-23"
+  },
+  "2TqTPiX8ZzM": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "10,000 Cuts On a Cucumber",
+   "published": "2026-12-22T13:01:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles"
+  },
+  "7MtI9txZUBE": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "How Many Pieces From a Blueberry Cake? 20,000 Cuts",
+   "published": "2026-12-22T14:46:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
+   "remake_of": "cake-VTWRXsetzPE-v2"
+  },
+  "9I822CoypTA": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Bread Loaf Cut 100,000 Times 🍰",
+   "published": "2026-12-22T17:52:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles"
+  },
+  "2hYAdLLuDH8": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Satisfying Pistachio Cake Slicing (100,000 Cuts)",
+   "published": "2026-12-22T21:40:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles"
+  },
+  "jTZgQkw9oP8": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "I Sliced a Strawberry Cake 20,000 Times",
+   "published": "2026-12-23T08:28:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
+   "remake_of": "cake-EqCRoXl1O9Y-v2"
+  },
+  "aPpFORJjNRQ": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "50,000 Cuts Through a Clear Glass Orb",
+   "published": "2026-12-22T20:43:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles"
+  },
+  "R5ECuPRl3c0": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "100,000 Cuts Through a Sapphire Crystal",
+   "published": "2026-12-23T15:16:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
+   "remake_of": "crystal-iQHlUd3ul1U-v2"
+  },
+  "xLWeMwLCf9s": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "1 Cut vs 10,000 Cuts on a Magma Rock",
+   "published": "2026-12-22T16:34:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
+   "remake_of": "forge-CQc_VqJWawU-v2"
+  },
+  "V5L6bLminQA": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "50,000 Cuts Through a Molten Magma Rock",
+   "published": "2026-12-23T11:45:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
+   "remake_of": "forge-g02l0q0V97s-v2"
+  },
+  "EtrIz0RU8Oc": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "I Cut a Clear Ice Ball 10,000 Times",
+   "published": "2026-12-22T23:49:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles"
+  },
+  "lU4lN2e_lj4": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "Glacier Blue Ice Block: 1 Cut vs 50,000 Cuts",
+   "published": "2026-12-23T02:59:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles"
+  },
+  "cfd5fh0SE-g": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "1 Cut vs 20,000 Cuts on a Pink Ice Crystal",
+   "published": "2026-12-23T14:19:00",
+   "published_tz": "UTC",
+   "duration_s": null,
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles"
   }
  }
 }

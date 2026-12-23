@@ -219,3 +219,37 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 - crystal (14/12, 15/12, 20/12) : 944 (23) → 844 (10), médiane 1 009 ; la baisse vient des 2 vidéos non distribuées. Non attribuable (vidéos créées avant les changements).
 - frost : 1 207 (7) → 1 461 (5), inchangé. Cake, forge, football, debate et `shorts_per_day` (19–20/12) : **toujours non mesurables** ; premières vidéos produites après ces changements publiées aujourd'hui, mesurables à partir du 23–24/12.
 - Sans changement : fruit 2 172 (25) → 1 629 (9).
+
+## 2026-12-23 (passage de 17 h 24)
+
+**Mesure.** 59 relevés via Metricool (fenêtre 13/12 17 h 24 → 23/12 17 h 24) : 44 YouTube (fruit 13, cake 10, crystal 12, forge 4, frost 5) et 15 TikTok (football 7, debate 8, tier 0). **5 TikTok nouveaux** (publiés le 22/12). **Aucune donnée YouTube après le 17/12** : les 12 Shorts publiés les 22 et 23/12 (statut PUBLISHED dans le planificateur, lecture seule) sont absents des statistiques Metricool, y compris sur la fenêtre 21–23/12 et via le connecteur « all videos » (YTVV, retard de données). Ils sont ajoutés à perf.json sans relevé (« vues non disponibles ») : fruit 2TqTPiX8ZzM Cucumber ; cake 7MtI9txZUBE Blueberry (remake), 9I822CoypTA Bread Loaf, 2hYAdLLuDH8 Pistachio, jTZgQkw9oP8 Strawberry (remake) ; crystal aPpFORJjNRQ Clear Glass Orb, R5ECuPRl3c0 Sapphire (remake) ; forge xLWeMwLCf9s Magma Rock (remake), V5L6bLminQA Molten Magma Rock (remake) ; frost EtrIz0RU8Oc, lU4lN2e_lj4, cfd5fh0SE-g. 4 d'entre eux ont déjà 22–27 h : leur `views_24h` sera la valeur la plus proche disponible dès que Metricool les renverra.
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+- **Nouvelles baisses de vues** (YouTube retire des vues) : crystal QDGXUlySDIQ « 50,000 Cuts Through an Emerald Glass Orb » 1 068 → 139 ; crystal i_I9hcC-61s « Aqua Glass Orb Under 10,000 Cuts » 1 160 → 270. Verdicts « ok » conservés. 10 vidéos ont perdu l'essentiel de leurs vues en 4 jours.
+- **Quota d'envoi YouTube** : sur la journée de quota 22/12 09 h → 23/12 09 h Paris, 10 envois programmés, 2 en erreur « Video Uploads per day » (forge « I Cut a Magma Lava Log 20,000 Times » 02 h 00 = remake forge-q3eTgqWyfu0-v2 ; crystal « Ruby Glass Block: 1 Cut vs 100,000 Cuts » 07 h 36), en plus des 2 erreurs du 22/12 matin (frost Violet, crystal Emerald). 4 vidéos rendues non publiées.
+
+**Verdicts (4 nouveaux, tous TikTok).** 0 ok / 4 bloquées / 0 décollage tardif.
+- football 7722113400230251798 « Pedri or Bellingham? » (22/12 14 h 03 Paris) — **236** à 27,3 h, 8 likes (3,4 %), 0 partage, 22 s.
+- football 7722042393784110358 « Olise or Doue? » (22/12 09 h 28) — **223** à 31,9 h, 10 likes (4,5 %), 0 partage, 22 s.
+- debate 7722142193296870679 « Should everyone work a 4-day week? » (22/12 15 h 55) — **71** à 25,5 h, 2 likes, 0 partage, 25 s.
+- debate 7722068181380009238 « Should schools ban phones? » (22/12 11 h 08) — **71** à 30,3 h, 3 likes, 0 partage, 25 s.
+- Pas encore jugée : debate 7722215631956872470 nuclear (remake, 22/12 20 h 40) — 73 vues à 20,7 h.
+- Décollage tardif : aucun (bloquées toujours sous 1 000 : PFkN7Fv8SkA 998, ofhUUTio7eE 963, iQHlUd3ul1U 946 ; cake/forge/crystal non distribuées 1–8 ; football 220–236 ; debate 65–77).
+
+**Causes.**
+- football ×2 : **duels déjà publiés** (Pedri/Bellingham 3e fois, Olise/Doue 2e fois) → audience déjà servie ; le compte plafonne à 220–236 sur 7 vidéos. Les `avoid_topics` (noms seuls : pedri, olise…) n'ont pas été appliqués : le PC identifie les duels par « pedri-bellingham ».
+- debate ×2 : **compte plafonné à ≈70 vues quel que soit le sujet** (11 vidéos d'affilée entre 65 et 77, nucléaire compris) et sujets recyclés (4-day week 5e publication, schools phones 4e). Likes faibles (0–4), 0 partage : sujet peu clivant pour ce public ou compte non poussé (pseudo par défaut « user9084083669611 »).
+
+**Remakes demandés (2).** debate-7722068181380009238-v2 (schools_phones, 24/12 11 h 10) ; debate-7722142193296870679-v2 (four_day_week, 24/12 19 h 10, test d'un créneau du soir). `changes` vide. Football : pas de remake (règle).
+- **Retiré (plus de 7 jours)** : crystal-2FzwaSspaKo-v2 (ajouté le 15/12 ; rendu mais en erreur de quota le 22/12, jamais publié). frost-aH8OeUfTgIA-v2 (16/12, aussi en erreur de quota) sera retiré demain. Total : 14 entrées.
+
+**Réglages changés (2).**
+- tiktok.football `avoid_topics` : ajout des identifiants de duel déjà publiés (messi-ronaldo, pedri-bellingham, olise-doue, mbappe-haaland, yamal-doue, doue-yamal, yamal) en plus des noms seuls.
+- tiktok.debate `per_day` = 1 (3 par jour jusqu'ici, tous à ≈70 vues, avec recyclage des 3 mêmes sujets).
+
+**Actions propriétaire.** (1) **Quota YouTube** : 4 envois en erreur en 2 jours ; les remakes s'ajoutent aux 6 Shorts/jour. Étaler les envois ou demander une hausse de quota sur le projet Google Cloud. (2) TikTok debate : changer le pseudo par défaut, compléter le profil et ajouter des sujets inédits (seuls nuclear, four_day_week, schools_phones existent). (3) YouTube Studio : vérifier les sources de trafic (vues retirées sur 10 vidéos) et le statut de cake, forge, crystal.
+
+**Effet des changements précédents.** Moyenne des `views_24h` :
+- football (19/12, `avoid_topics` noms seuls) : 225 (5, 15–16/12) → 230 (2, 22/12). **Non appliqué** (les 2 vidéos du 22/12 portent des duels évités) → inefficace, remplacé aujourd'hui.
+- debate (19/12, `avoid_topics` four_day_week, schools_phones) : 72 (4) → 71 (2). **Non appliqué** (les deux sujets ont été republiés).
+- cake, forge, crystal (19–22/12) et `shorts_per_day` (20/12) : **non mesurables**, les Shorts publiés depuis le 22/12 n'ont pas encore de statistiques dans Metricool.
+- Sans changement : fruit 2 172 (25) → 1 629 (9) ; frost 1 207 (7) → 1 461 (5).
