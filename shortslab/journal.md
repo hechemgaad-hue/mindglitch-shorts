@@ -253,3 +253,25 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 - debate (19/12, `avoid_topics` four_day_week, schools_phones) : 72 (4) → 71 (2). **Non appliqué** (les deux sujets ont été republiés).
 - cake, forge, crystal (19–22/12) et `shorts_per_day` (20/12) : **non mesurables**, les Shorts publiés depuis le 22/12 n'ont pas encore de statistiques dans Metricool.
 - Sans changement : fruit 2 172 (25) → 1 629 (9) ; frost 1 207 (7) → 1 461 (5).
+
+## 2026-12-24 (passage de 17 h 25)
+
+**Mesure.** 54 relevés via Metricool (fenêtre 14/12 17 h 24 → 24/12 17 h 24) : 39 YouTube (fruit 11, cake 9, crystal 10, forge 4, frost 5) et 15 TikTok (football 7, debate 8, tier 0). **Aucune donnée YouTube après le 17/12, pour le 3e jour** : fenêtre 21–24/12 vide aussi (vérifiée sur cake et frost). Les Shorts publiés depuis le 22/12 restent sans statistiques ; 5 nouveaux ajoutés à perf.json sans relevé (planificateur, statut PUBLISHED) : fruit YmTlIlroWps « 1 Cut vs 100,000 Cuts on a Dragon Fruit » (23/12 17 h 41), hP7RNhZhd0o « Slicing a Cucumber Until Nothing's Left » (23/12 19 h 28) ; forge M7I0NQ0z-XY « 1 Cut vs 20,000 Cuts on a Molten Lava Log » (remake forge-TJXzKgd1110-v2, 23/12 21 h 44) ; frost QkAaad2XPhQ « I Cut a Glacier Blue Ice Crystal 20,000 Times » (24/12 11 h 57) ; cake xtREqppuzak « 1 Cut vs 50,000 Cuts on a Caramel Cake » (remake cake-I8lggg_NcaY-v2, 24/12 12 h 49). Les 12 Shorts du 22–23/12 ont désormais plus de 24 h (dont 8 plus de 48 h) sans aucune donnée : leur `views_24h` sera la valeur la plus proche disponible.
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+- **Nouvelle baisse de vues** : cake XR7o94W1qGc « 1 Cut vs 50,000 Cuts on a Caramel Cake » 1 249 → 55 (verdict « ok » conservé). 11 vidéos ont perdu l'essentiel de leurs vues depuis le 19/12.
+- **Quota YouTube** : crystal « 1 Cut vs 50,000 Cuts on a Topaz Crystal » (24/12 07 h 05 = remake crystal-fx_rt_dHF00-v2) en erreur « Video Uploads per day ».
+- **Production à l'arrêt** : aucun post créé dans Metricool depuis le lot du 22/12 02 h 42. Après le 25/12 09 h 58, rien n'est programmé sur aucune chaîne (restent : fruit Grapefruit 24/12 23 h 10 et Blood Orange 25/12 01 h 40, cake Yule Log 24/12 23 h 46 et Blueberry 25/12 09 h 58). Les 2 remakes debate du 24/12 (11 h 10 et 19 h 10) n'ont pas été programmés ; aucun TikTok publié depuis le 22/12.
+
+**Verdicts (1 nouveau).** 0 ok / 1 bloquée / 0 décollage tardif.
+- **Bloquée** : debate 7722215631956872470 « Is nuclear power too dangerous? » (remake, 22/12 20 h 40 Paris) — **73** à 44,7 h, 0 like, 0 partage, 25 s. Cause : **compte debate plafonné à ≈70 vues quel que soit le sujet ou l'heure** (12 vidéos d'affilée entre 65 et 77 ; le créneau du soir n'a rien changé : 73 contre 71–72 le matin). Le sujet n'est pas la cause première.
+- Décollage tardif : aucun (bloquées encore sous 1 000 : PFkN7Fv8SkA 998, ofhUUTio7eE 963, iQHlUd3ul1U 946 ; cake/forge/crystal non distribuées 1–8 ; football 220–237 ; debate 65–77).
+
+**Remakes demandés (1).** debate-7722215631956872470-v2 (nuclear, 25/12 11 h 10, `changes` vide).
+- debate-7722068181380009238-v2 (schools_phones) **reprogrammé au 26/12 11 h 10** (créneau du 24/12 11 h 10 passé sans publication). debate-7722142193296870679-v2 garde le 24/12 19 h 10 (encore possible si le PC le rend ce soir).
+- **Retiré (plus de 7 jours)** : frost-aH8OeUfTgIA-v2 (ajouté le 16/12, rendu mais en erreur de quota le 22/12, jamais publié). Total : 14 entrées.
+
+**Réglages changés (0).** La cause « compte plafonné » revient sur 3 debate, mais `tiktok.debate.per_day` = 1 depuis hier et n'a pas encore pu être mesuré (aucun TikTok publié depuis) ; retirer nuclear laisserait le compte sans sujet (seuls 3 existent). Aucun nouveau changement YouTube : aucune donnée depuis le 17/12 pour mesurer les précédents.
+
+**Actions propriétaire.** (1) **Le PC ne produit plus** depuis le 22/12 (ou la tâche « programmation Metricool » ne programme plus) : vérifier le cycle de 18 h ; rien n'est prévu après le 25/12 au matin. (2) **Statistiques YouTube bloquées au 17/12** dans Metricool : reconnecter les chaînes YouTube dans Metricool. (3) Quota d'envoi YouTube (encore 1 erreur ce matin). (4) TikTok debate : pseudo par défaut et sujets à renouveler.
+
+**Effet des changements précédents.** Aucun mesurable : aucune vidéo YouTube avec statistiques depuis le 17/12 (changements cake, forge, crystal des 19–22/12 et `shorts_per_day` du 20/12) ; aucun TikTok publié depuis les changements football `avoid_topics` et debate `per_day` du 23/12. Moyennes de `views_24h` inchangées : fruit 2 172 (25) → 1 629 (9) ; frost 1 207 (7) → 1 461 (5) ; football 225 → 230 ; debate 72 → 72 (3).

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -96,22 +96,6 @@
   }
  },
  "remakes": [
-  {
-   "key": "frost-aH8OeUfTgIA-v2",
-   "network": "youtube",
-   "channel": "frost",
-   "title": "Violet Ice Ball Cut 5,000 Times ❄️",
-   "object": "sphere:Violet",
-   "changes": {
-    "s4": [
-     50000
-    ],
-    "title_patterns": [
-     "{n} Cuts Through {ax}"
-    ]
-   },
-   "reason": "991 vues : final à 5 000 coupes pas assez spectaculaire (les 2 vidéos frost les plus faibles sont à 5 000 ; 20 000–50 000 = 1 196–1 382) ; remake reporté du 14/12 (plafond de 6 atteint ce jour-là)."
-  },
   {
    "key": "forge-CQc_VqJWawU-v2",
    "network": "youtube",
@@ -289,9 +273,9 @@
    "topic": "schools_phones",
    "blog_id": 8447348,
    "title": "Should schools ban phones? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: NBER / Stanford, 2026; NBER working paper, 2026; The Boston Globe, Nov 2026",
-   "publish_at_paris": "2026-12-24T11:10:00",
+   "publish_at_paris": "2026-12-26T11:10:00",
    "changes": {},
-   "reason": "71 vues à 30 h : compte debate plafonné à ≈70 vues quel que soit le sujet (11 vidéos d'affilée entre 65 et 77) et sujet déjà publié 4 fois ; remake unique le 24/12, volume réduit à 1 debate/jour."
+   "reason": "71 vues à 30 h : compte debate plafonné à ≈70 vues quel que soit le sujet (11 vidéos d'affilée entre 65 et 77) et sujet déjà publié 4 fois ; remake unique le 24/12, volume réduit à 1 debate/jour. Reprogrammé le 24/12 : créneau du 24/12 11 h 10 passé sans publication (absent du planificateur Metricool)."
   },
   {
    "key": "debate-7722142193296870679-v2",
@@ -303,6 +287,17 @@
    "publish_at_paris": "2026-12-24T19:10:00",
    "changes": {},
    "reason": "71 vues à 25 h : compte debate plafonné à ≈70 vues (11 vidéos d'affilée entre 65 et 77), sujet publié 5 fois ; remake au créneau du soir (19 h 10) pour tester l'heure, volume réduit à 1 debate/jour."
+  },
+  {
+   "key": "debate-7722215631956872470-v2",
+   "network": "tiktok",
+   "kind": "debate",
+   "topic": "nuclear",
+   "blog_id": 8447348,
+   "title": "Is nuclear power too dangerous? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Our World in Data",
+   "publish_at_paris": "2026-12-25T11:10:00",
+   "changes": {},
+   "reason": "73 vues à 44,7 h, 0 like, 0 partage : compte debate plafonné à ≈70 vues quel que soit le sujet ou l'heure (12 vidéos d'affilée entre 65 et 77, dont ce remake du soir à 20 h 40) ; nouvelle version le matin du 25/12, seul debate du jour."
   }
  ]
 }
