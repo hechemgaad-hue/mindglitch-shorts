@@ -1,13 +1,5 @@
 {
- "proposed": {
-  "2132887616815059071": "2026-12-16",
-  "2132802688681468257": "2026-12-16",
-  "2132476272613679443": "2026-12-16",
-  "2132443352758964488": "2026-12-16",
-  "2132159652989395005": "2026-12-16",
-  "2131883778054209829": "2026-12-16",
-  "2131806619960791144": "2026-12-16"
- },
+ "proposed": {},
  "posts_done": [
   "l'IA fait pas les vues à ta place. elle fait les images. le hook, le rythme, l'histoire, ça reste toi. ceux qui disent l'inverse ont jamais posté une vidéo",
   "question pour ceux qui font des vidéos avec l'IA : tu bosses plus ton hook ou le reste de la vidéo ? sois honnête",
@@ -93,7 +85,9 @@
   "ensuite tu fais pareil avec tes 5 pires. si un truc revient à chaque fois, t'as trouvé ce que tu dois arrêter en 2027. c'est moins agréable à regarder mais ça t'apprend plus",
   "après tu choisis UN seul nouveau format à tester en janvier. un seul. si t'en lances trois en même temps, tu sauras jamais lequel a marché ni pourquoi",
   "et tu écris juste la première phrase de tes 3 premières vidéos de janvier. pas les vidéos entières. le jour où tu reprends, t'as plus l'excuse de la page blanche",
-  "toi tu fais un bilan de ton année de création, ou tu repars direct en janvier comme si de rien n'était ?"
+  "toi tu fais un bilan de ton année de création, ou tu repars direct en janvier comme si de rien n'était ?",
+  "ce soir au réveillon quelqu'un va forcément te demander « et toi tu fais quoi en ce moment ? ». tu dis que tu fais des vidéos avec l'IA, ou tu changes vite de sujet ? 😭",
+  "astuce pour les dialogues de tes vidéos IA : lis chaque réplique à voix haute avant de générer quoi que ce soit. si elle sonne faux dans ta bouche, elle sonnera encore plus faux avec une voix générée"
  ],
  "last_thread": "2026-12-23"
 }
