@@ -275,3 +275,24 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 **Actions propriétaire.** (1) **Le PC ne produit plus** depuis le 22/12 (ou la tâche « programmation Metricool » ne programme plus) : vérifier le cycle de 18 h ; rien n'est prévu après le 25/12 au matin. (2) **Statistiques YouTube bloquées au 17/12** dans Metricool : reconnecter les chaînes YouTube dans Metricool. (3) Quota d'envoi YouTube (encore 1 erreur ce matin). (4) TikTok debate : pseudo par défaut et sujets à renouveler.
 
 **Effet des changements précédents.** Aucun mesurable : aucune vidéo YouTube avec statistiques depuis le 17/12 (changements cake, forge, crystal des 19–22/12 et `shorts_per_day` du 20/12) ; aucun TikTok publié depuis les changements football `avoid_topics` et debate `per_day` du 23/12. Moyennes de `views_24h` inchangées : fruit 2 172 (25) → 1 629 (9) ; frost 1 207 (7) → 1 461 (5) ; football 225 → 230 ; debate 72 → 72 (3).
+
+## 2026-12-25 (passage de 17 h 23)
+
+**Mesure.** 50 relevés via Metricool (fenêtre 15/12 17 h 23 → 25/12 17 h 23) : 29 YouTube (fruit 6, cake 6, crystal 9, forge 4, frost 4) et 13 TikTok (football 7, debate 6, tier 0). **Aucune donnée YouTube après le 17/12, pour le 4e jour.** **Aucun TikTok publié depuis le 22/12.** 4 nouveaux Shorts ajoutés à perf.json sans relevé (planificateur, statut PUBLISHED) : fruit FVcoi_4VQO4 « Slicing a Grapefruit Until Nothing's Left » (24/12 23 h 10), l-WFUlARQVk « What Happens When You Cut a Blood Orange 100,000 Times? » (25/12 01 h 40) ; cake HOy8b2RgDkA « Slicing a Yule Log Again and Again (20,000 Cuts) » (remake cake-p0qXURWpjyQ-v2, 24/12 23 h 46), e9Zduu70TXA « I Sliced a Blueberry Cake 20,000 Times » (remake cake-VTWRXsetzPE-v2, 25/12 09 h 58). Au total 21 Shorts publiés depuis le 22/12 sont sans statistiques, dont 13 de plus de 48 h : aucune valeur, même approchée, n'existe pour leur `views_24h` (noté dans perf.json).
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+- **Nouvelles baisses de vues** (YouTube retire des vues) : cake mLA-W9Mqszo « Satisfying Chocolate Cake Slicing (100,000 Cuts) » 1 020 → 52 ; crystal ovBC1qUDgMM « Satisfying Amethyst Glass Orb Cuts » 1 017 → 112 ; crystal PFkN7Fv8SkA « Satisfying Sapphire Glass Orb Cuts » 998 → 90 ; frost vabFBjbiKFk « Glacier Blue Ice Block Under 100,000 Cuts » 1 277 → 340 ; crystal iQHlUd3ul1U 946 → 593. Verdicts conservés. 15 vidéos ont perdu l'essentiel de leurs vues depuis le 19/12.
+- **Production toujours à l'arrêt** : aucun post créé dans Metricool depuis le lot du 22/12 02 h 42 ; plus rien de programmé sur aucune marque après le 25/12 09 h 58 (vérifié jusqu'au 28/12).
+
+**Verdicts (0 nouveau).** Aucune vidéo avec statistiques n'a atteint 24 h depuis le dernier passage. Décollage tardif : aucun (bloquées encore sous 1 000 : ofhUUTio7eE 963, iQHlUd3ul1U 593, PFkN7Fv8SkA 90 ; cake/forge/crystal non distribuées 1–8 ; football 220–239 ; debate 71–73).
+- Meilleure vidéo mesurée de la fenêtre : fruit t_y3WvX0DMY « What Happens When You Cut a Lime 20,000 Times? » 2 533 vues (publiée le 17/12).
+
+**Causes / remakes demandés (0).** Aucune nouvelle vidéo bloquée.
+- debate-7722215631956872470-v2 (nuclear) **reprogrammé au 27/12 11 h 10** (créneau du 25/12 11 h 10 passé sans publication) ; debate-7722142193296870679-v2 (four_day_week) **reprogrammé au 28/12 11 h 10** (créneau du 24/12 19 h 10 passé) ; debate-7722068181380009238-v2 garde le 26/12 11 h 10.
+- Remakes déjà publiés : cake-p0qXURWpjyQ-v2 (HOy8b2RgDkA) et cake-VTWRXsetzPE-v2 (e9Zduu70TXA), avec cake-I8lggg_NcaY-v2 (xtREqppuzak, 24/12) : statistiques non disponibles.
+- Retrait > 7 jours : aucun aujourd'hui (les 6 entrées du 19/12 seront retirées le 27/12). Total : 14 entrées.
+
+**Réglages changés (0).** Aucune donnée nouvelle pour justifier ou mesurer un changement.
+
+**Actions propriétaire.** (1) **Le PC ne produit plus depuis le 22/12** (ou la tâche « programmation Metricool » ne programme plus) : vérifier le cycle de 18 h ; aucune publication prévue après ce matin. (2) **Statistiques YouTube bloquées au 17/12** dans Metricool : reconnecter les chaînes YouTube. (3) YouTube Studio : vues retirées sur 15 vidéos. (4) TikTok debate : pseudo par défaut et sujets à renouveler.
+
+**Effet des changements précédents.** Aucun mesurable (aucun nouveau `views_24h`) : changements cake, forge, crystal (19–22/12), `shorts_per_day` (20/12), football `avoid_topics` et debate `per_day` (23/12) toujours non mesurés. Moyennes inchangées : fruit 2 172 (25) → 1 629 (9) ; frost 1 207 (7) → 1 461 (5) ; football 225 → 230 ; debate 72 → 72 (3).

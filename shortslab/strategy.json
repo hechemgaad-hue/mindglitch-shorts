@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -284,9 +284,9 @@
    "topic": "four_day_week",
    "blog_id": 8447348,
    "title": "Should everyone work a 4-day week? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Autonomy / 4 Day Week UK pilot, 2023; Cambridge University / Autonomy, 2023",
-   "publish_at_paris": "2026-12-24T19:10:00",
+   "publish_at_paris": "2026-12-28T11:10:00",
    "changes": {},
-   "reason": "71 vues à 25 h : compte debate plafonné à ≈70 vues (11 vidéos d'affilée entre 65 et 77), sujet publié 5 fois ; remake au créneau du soir (19 h 10) pour tester l'heure, volume réduit à 1 debate/jour."
+   "reason": "71 vues à 25 h : compte debate plafonné à ≈70 vues (11 vidéos d'affilée entre 65 et 77), sujet publié 5 fois ; remake au créneau du soir (19 h 10) pour tester l'heure, volume réduit à 1 debate/jour. Reprogrammé le 25/12 : créneau du 24/12 19 h 10 passé sans publication (absent du planificateur Metricool) ; 1 debate/jour, d'où le 28/12."
   },
   {
    "key": "debate-7722215631956872470-v2",
@@ -295,9 +295,9 @@
    "topic": "nuclear",
    "blog_id": 8447348,
    "title": "Is nuclear power too dangerous? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Our World in Data",
-   "publish_at_paris": "2026-12-25T11:10:00",
+   "publish_at_paris": "2026-12-27T11:10:00",
    "changes": {},
-   "reason": "73 vues à 44,7 h, 0 like, 0 partage : compte debate plafonné à ≈70 vues quel que soit le sujet ou l'heure (12 vidéos d'affilée entre 65 et 77, dont ce remake du soir à 20 h 40) ; nouvelle version le matin du 25/12, seul debate du jour."
+   "reason": "73 vues à 44,7 h, 0 like, 0 partage : compte debate plafonné à ≈70 vues quel que soit le sujet ou l'heure (12 vidéos d'affilée entre 65 et 77, dont ce remake du soir à 20 h 40) ; nouvelle version le matin du 25/12, seul debate du jour. Reprogrammé le 25/12 : créneau du 25/12 11 h 10 passé sans publication (absent du planificateur Metricool)."
   }
  ]
 }
