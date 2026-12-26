@@ -5391,6 +5391,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 6,
      "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 229.2,
+     "views": 1245,
+     "avg_view_duration_s": 10.0,
+     "likes": 6,
+     "shares": 0
     }
    ],
    "views_24h": 1170,
@@ -5460,6 +5468,14 @@
      "at": "2026-12-25T17:23",
      "age_h": 215.6,
      "views": 1742,
+     "avg_view_duration_s": 11.0,
+     "likes": 5,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 239.6,
+     "views": 1739,
      "avg_view_duration_s": 11.0,
      "likes": 5,
      "shares": 0
@@ -5534,6 +5550,14 @@
      "views": 1185,
      "avg_view_duration_s": 9.0,
      "likes": 6,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 252.6,
+     "views": 105,
+     "avg_view_duration_s": 9.0,
+     "likes": 0,
      "shares": 0
     }
    ],
@@ -6069,6 +6093,14 @@
      "age_h": 218.3,
      "views": 8,
      "avg_view_duration_s": 6.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 242.3,
+     "views": 10,
+     "avg_view_duration_s": 8.0,
      "likes": 0,
      "shares": 0
     }
@@ -7055,6 +7087,14 @@
      "avg_view_duration_s": 12.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 244.8,
+     "views": 1,
+     "avg_view_duration_s": 12.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 1,
@@ -7271,6 +7311,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 8,
      "shares": 3
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 237.8,
+     "views": 1571,
+     "avg_view_duration_s": 7.0,
+     "likes": 8,
+     "shares": 3
     }
    ],
    "views_24h": 1300,
@@ -7342,6 +7390,14 @@
      "views": 2375,
      "avg_view_duration_s": 9.0,
      "likes": 15,
+     "shares": 2
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 256.9,
+     "views": 550,
+     "avg_view_duration_s": 9.0,
+     "likes": 5,
      "shares": 2
     }
    ],
@@ -7642,6 +7698,17 @@
      "likes": 3,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 243.3,
+     "views": 235,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 3,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 231,
@@ -7726,6 +7793,17 @@
     {
      "at": "2026-12-25T17:23",
      "age_h": 223.6,
+     "views": 221,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 9,
+     "shares": 1,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 247.6,
      "views": 221,
      "completion_rate": null,
      "avg_watch_time_s": null,
@@ -7824,6 +7902,17 @@
      "likes": 1,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 245.9,
+     "views": 72,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 1,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 72,
@@ -7888,6 +7977,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 221.1,
+     "views": 2522,
+     "avg_view_duration_s": 10.0,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "views_24h": 2544,
@@ -7949,6 +8046,14 @@
      "at": "2026-12-25T17:23",
      "age_h": 194.0,
      "views": 3,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 218.0,
+     "views": 2,
      "avg_view_duration_s": 1.0,
      "likes": 0,
      "shares": 0
@@ -8080,6 +8185,14 @@
      "avg_view_duration_s": 3.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 223.9,
+     "views": 2,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 1,
@@ -8144,6 +8257,14 @@
      "avg_view_duration_s": 2.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 241.1,
+     "views": 1,
+     "avg_view_duration_s": 2.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 1,
@@ -8156,7 +8277,7 @@
    "network": "youtube",
    "title": "Emerald Crystal: 1 Cut vs 20,000 Cuts",
    "published": "2026-12-16T22:41:36",
-   "published_tz": "UTC",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
    "readings": [
     {
@@ -8186,6 +8307,14 @@
     {
      "at": "2026-12-25T17:23",
      "age_h": 209.7,
+     "views": 1,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 233.7,
      "views": 1,
      "avg_view_duration_s": 1.0,
      "likes": 0,
@@ -8233,6 +8362,17 @@
     {
      "at": "2026-12-25T17:23",
      "age_h": 75.3,
+     "views": 239,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 8,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 99.3,
      "views": 239,
      "completion_rate": null,
      "avg_watch_time_s": null,
@@ -8288,6 +8428,17 @@
      "likes": 10,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 103.9,
+     "views": 226,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 10,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 223,
@@ -8329,6 +8480,17 @@
     {
      "at": "2026-12-25T17:23",
      "age_h": 68.7,
+     "views": 73,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 92.7,
      "views": 73,
      "completion_rate": null,
      "avg_watch_time_s": null,
@@ -8384,6 +8546,17 @@
      "likes": 2,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 97.5,
+     "views": 71,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 2,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 71,
@@ -8432,6 +8605,17 @@
      "likes": 3,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 102.2,
+     "views": 72,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 3,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 71,
@@ -8443,13 +8627,28 @@
    "channel": "fruit",
    "network": "youtube",
    "title": "10,000 Cuts On a Cucumber",
-   "published": "2026-12-22T13:01:00",
-   "published_tz": "UTC",
+   "published": "2026-12-22T13:07:24",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 99.3,
+     "views": 2,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 51.4 h : views_24h non disponible (plus de 48 h : sera la valeur la plus proche disponible dès que Metricool la renverra)",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 75.4 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 75.4 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "cucumber",
+   "cuts": 10000,
+   "views_24h": 2,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 99.3 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "7MtI9txZUBE": {
    "channel": "cake",
@@ -8462,19 +8661,35 @@
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "remake_of": "cake-VTWRXsetzPE-v2",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 49.6 h : views_24h non disponible (plus de 48 h : sera la valeur la plus proche disponible dès que Metricool la renverra)",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 73.6 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 73.6 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
   },
   "9I822CoypTA": {
    "channel": "cake",
    "network": "youtube",
    "title": "Bread Loaf Cut 100,000 Times 🍰",
-   "published": "2026-12-22T17:52:00",
-   "published_tz": "UTC",
+   "published": "2026-12-22T17:52:50",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 94.5,
+     "views": 24,
+     "avg_view_duration_s": 4.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 46.5 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 70.5 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 70.5 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "bread",
+   "cuts": 100000,
+   "views_24h": 24,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 94.5 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "2hYAdLLuDH8": {
    "channel": "cake",
@@ -8486,58 +8701,119 @@
    "readings": [],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 42.8 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 66.7 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 66.7 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
   },
   "jTZgQkw9oP8": {
    "channel": "cake",
    "network": "youtube",
    "title": "I Sliced a Strawberry Cake 20,000 Times",
-   "published": "2026-12-23T08:28:00",
-   "published_tz": "UTC",
+   "published": "2026-12-23T08:28:45",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 79.9,
+     "views": 2,
+     "avg_view_duration_s": 14.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "remake_of": "cake-EqCRoXl1O9Y-v2",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 31.9 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 55.9 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 55.9 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "strawberry_cake",
+   "cuts": 20000,
+   "views_24h": 2,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 79.9 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "aPpFORJjNRQ": {
    "channel": "crystal",
    "network": "youtube",
    "title": "50,000 Cuts Through a Clear Glass Orb",
-   "published": "2026-12-22T20:43:00",
-   "published_tz": "UTC",
+   "published": "2026-12-22T20:43:49",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 91.7,
+     "views": 3,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 43.7 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 67.7 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 67.7 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "sphere:Clear",
+   "cuts": 50000,
+   "views_24h": 3,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 91.7 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "R5ECuPRl3c0": {
    "channel": "crystal",
    "network": "youtube",
    "title": "100,000 Cuts Through a Sapphire Crystal",
-   "published": "2026-12-23T15:16:00",
-   "published_tz": "UTC",
+   "published": "2026-12-23T15:16:42",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 73.1,
+     "views": 1,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "remake_of": "crystal-iQHlUd3ul1U-v2",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 25.1 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 49.1 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 49.1 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "gem:Sapphire",
+   "cuts": 100000,
+   "views_24h": 1,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 73.1 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "xLWeMwLCf9s": {
    "channel": "forge",
    "network": "youtube",
    "title": "1 Cut vs 10,000 Cuts on a Magma Rock",
-   "published": "2026-12-22T16:34:00",
-   "published_tz": "UTC",
+   "published": "2026-12-22T16:34:37",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 95.8,
+     "views": 6,
+     "avg_view_duration_s": 6.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "remake_of": "forge-CQc_VqJWawU-v2",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 47.9 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 71.8 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 71.8 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "box:Magma",
+   "cuts": 10000,
+   "views_24h": 6,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 95.8 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "V5L6bLminQA": {
    "channel": "forge",
@@ -8550,57 +8826,116 @@
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "remake_of": "forge-g02l0q0V97s-v2",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 28.7 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 52.6 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 52.6 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
   },
   "EtrIz0RU8Oc": {
    "channel": "frost",
    "network": "youtube",
    "title": "I Cut a Clear Ice Ball 10,000 Times",
-   "published": "2026-12-22T23:49:00",
-   "published_tz": "UTC",
+   "published": "2026-12-22T23:49:46",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 88.6,
+     "views": 1155,
+     "avg_view_duration_s": 9.0,
+     "likes": 4,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 40.6 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 64.6 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 64.6 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "sphere:Clear",
+   "cuts": 10000,
+   "views_24h": 1155,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 88.6 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-26"
   },
   "lU4lN2e_lj4": {
    "channel": "frost",
    "network": "youtube",
    "title": "Glacier Blue Ice Block: 1 Cut vs 50,000 Cuts",
-   "published": "2026-12-23T02:59:00",
-   "published_tz": "UTC",
+   "published": "2026-12-23T02:59:49",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 85.4,
+     "views": 1282,
+     "avg_view_duration_s": 9.0,
+     "likes": 6,
+     "shares": 1
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 37.4 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 61.4 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 61.4 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "box:Glacier Blue",
+   "cuts": 50000,
+   "views_24h": 1282,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 85.4 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-26"
   },
   "cfd5fh0SE-g": {
    "channel": "frost",
    "network": "youtube",
    "title": "1 Cut vs 20,000 Cuts on a Pink Ice Crystal",
-   "published": "2026-12-23T14:19:00",
-   "published_tz": "UTC",
+   "published": "2026-12-23T14:19:55",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 74.1,
+     "views": 801,
+     "avg_view_duration_s": 8.0,
+     "likes": 2,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 26.1 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 50.1 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 50.1 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
+   "object": "gem:Pink",
+   "cuts": 20000,
+   "views_24h": 801,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 74.1 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "YmTlIlroWps": {
    "channel": "fruit",
    "network": "youtube",
    "title": "1 Cut vs 100,000 Cuts on a Dragon Fruit",
-   "published": "2026-12-23T16:41:00",
-   "published_tz": "UTC",
+   "published": "2026-12-23T16:42:01",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
    "cuts": 100000,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 71.7,
+     "views": 5,
+     "avg_view_duration_s": 10.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
    "object": "dragon_fruit",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 23.7 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 47.7 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 47.7 h : views_24h non disponible",
+   "views_24h": 5,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 71.7 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "hP7RNhZhd0o": {
    "channel": "fruit",
@@ -8614,48 +8949,89 @@
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
    "object": "cucumber",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 21.9 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 45.9 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 45.9 h : views_24h non disponible",
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
   },
   "M7I0NQ0z-XY": {
    "channel": "forge",
    "network": "youtube",
    "title": "1 Cut vs 20,000 Cuts on a Molten Lava Log",
-   "published": "2026-12-23T20:44:00",
-   "published_tz": "UTC",
+   "published": "2026-12-23T20:44:50",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
    "cuts": 20000,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 67.6,
+     "views": 1,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
    "object": "cylinder:Molten",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 19.7 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 43.6 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 43.6 h : views_24h non disponible",
+   "views_24h": 1,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 67.6 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "QkAaad2XPhQ": {
    "channel": "frost",
    "network": "youtube",
    "title": "I Cut a Glacier Blue Ice Crystal 20,000 Times",
-   "published": "2026-12-24T10:57:00",
-   "published_tz": "UTC",
+   "published": "2026-12-24T10:57:49",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
    "cuts": 20000,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 53.4,
+     "views": 1181,
+     "avg_view_duration_s": 9.0,
+     "likes": 8,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 5.5 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 29.4 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 29.4 h : views_24h non disponible",
+   "object": "gem:Glacier Blue",
+   "views_24h": 1181,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 53.4 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "ok",
+   "verdict_date": "2026-12-26"
   },
   "xtREqppuzak": {
    "channel": "cake",
    "network": "youtube",
    "title": "1 Cut vs 50,000 Cuts on a Caramel Cake",
-   "published": "2026-12-24T11:49:00",
-   "published_tz": "UTC",
+   "published": "2026-12-24T11:49:40",
+   "published_tz": "UTC (Metricool)",
    "duration_s": null,
    "cuts": 50000,
-   "readings": [],
+   "readings": [
+    {
+     "at": "2026-12-26T17:23",
+     "age_h": 52.6,
+     "views": 19,
+     "avg_view_duration_s": 6.0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
    "object": "caramel_cake",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 4.6 h : views_24h non disponible",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 28.6 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 28.6 h : views_24h non disponible",
+   "views_24h": 19,
+   "views_24h_note": "valeur la plus proche disponible : premier relevé à 52.6 h (statistiques YouTube absentes de Metricool du 22/12 au 25/12) ; majorant des vues à 24 h",
+   "verdict": "bloquée",
+   "verdict_date": "2026-12-26"
   },
   "FVcoi_4VQO4": {
    "channel": "fruit",
@@ -8668,7 +9044,8 @@
    "readings": [],
    "object": "grapefruit",
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-25 17:23 : vues non disponibles",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 18.2 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 18.2 h : views_24h non disponible",
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
   },
   "l-WFUlARQVk": {
    "channel": "fruit",
@@ -8681,7 +9058,8 @@
    "readings": [],
    "object": "blood_orange",
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-25 17:23 : vues non disponibles",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 15.7 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 15.7 h : views_24h non disponible",
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
   },
   "HOy8b2RgDkA": {
    "channel": "cake",
@@ -8695,7 +9073,8 @@
    "object": "yule_log",
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-25 17:23 : vues non disponibles",
    "remake_of": "cake-p0qXURWpjyQ-v2",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 17.6 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 17.6 h : views_24h non disponible",
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
   },
   "e9Zduu70TXA": {
    "channel": "cake",
@@ -8709,7 +9088,8 @@
    "object": "blueberry_cake",
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-25 17:23 : vues non disponibles",
    "remake_of": "cake-VTWRXsetzPE-v2",
-   "note_2026-12-25": "toujours absente des statistiques Metricool à 7.4 h : views_24h non disponible"
+   "note_2026-12-25": "toujours absente des statistiques Metricool à 7.4 h : views_24h non disponible",
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
   }
  }
 }

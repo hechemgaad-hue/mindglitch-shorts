@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -22,7 +22,9 @@
     100000
    ],
    "avoid_objects": [
-    "sphere:Sapphire"
+    "sphere:Sapphire",
+    "gem:Sapphire",
+    "gem:Emerald"
    ],
    "shorts_per_day": 1
   },
@@ -46,7 +48,11 @@
     "Slicing {ax} Again and Again ({n} Cuts)",
     "{x}: 1 Cut vs {n} Cuts"
    ],
-   "shorts_per_day": 1
+   "shorts_per_day": 1,
+   "avoid_objects": [
+    "strawberry_cake",
+    "caramel_cake"
+   ]
   },
   "forge": {
    "prefer_objects": [
@@ -60,10 +66,19 @@
     "I Cut {ax} {n} Times",
     "{n} Cuts Through {ax}"
    ],
-   "shorts_per_day": 1
+   "shorts_per_day": 1,
+   "avoid_objects": [
+    "box:Magma",
+    "cylinder:Molten"
+   ]
   },
   "fruit": {
-   "shorts_per_day": 2
+   "shorts_per_day": 2,
+   "title_patterns": [
+    "What Happens When You Cut {ax} {n} Times?",
+    "1 Cut vs {n} Cuts on {ax}",
+    "I Cut {ax} {n} Times"
+   ]
   }
  },
  "tiktok": {
@@ -273,9 +288,9 @@
    "topic": "schools_phones",
    "blog_id": 8447348,
    "title": "Should schools ban phones? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: NBER / Stanford, 2026; NBER working paper, 2026; The Boston Globe, Nov 2026",
-   "publish_at_paris": "2026-12-26T11:10:00",
+   "publish_at_paris": "2026-12-29T11:10:00",
    "changes": {},
-   "reason": "71 vues à 30 h : compte debate plafonné à ≈70 vues quel que soit le sujet (11 vidéos d'affilée entre 65 et 77) et sujet déjà publié 4 fois ; remake unique le 24/12, volume réduit à 1 debate/jour. Reprogrammé le 24/12 : créneau du 24/12 11 h 10 passé sans publication (absent du planificateur Metricool)."
+   "reason": "71 vues à 30 h : compte debate plafonné à ≈70 vues quel que soit le sujet (11 vidéos d'affilée entre 65 et 77) et sujet déjà publié 4 fois ; remake unique le 24/12, volume réduit à 1 debate/jour. Reprogrammé le 24/12 : créneau du 24/12 11 h 10 passé sans publication (absent du planificateur Metricool). Reprogrammé le 26/12 : créneau du 26/12 11 h 10 passé sans publication (absent du planificateur Metricool) ; 1 debate/jour, d'où le 29/12."
   },
   {
    "key": "debate-7722142193296870679-v2",
@@ -298,6 +313,83 @@
    "publish_at_paris": "2026-12-27T11:10:00",
    "changes": {},
    "reason": "73 vues à 44,7 h, 0 like, 0 partage : compte debate plafonné à ≈70 vues quel que soit le sujet ou l'heure (12 vidéos d'affilée entre 65 et 77, dont ce remake du soir à 20 h 40) ; nouvelle version le matin du 25/12, seul debate du jour. Reprogrammé le 25/12 : créneau du 25/12 11 h 10 passé sans publication (absent du planificateur Metricool)."
+  },
+  {
+   "key": "fruit-2TqTPiX8ZzM-v2",
+   "network": "youtube",
+   "channel": "fruit",
+   "title": "10,000 Cuts On a Cucumber",
+   "object": "cucumber",
+   "changes": {
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ],
+    "s4": [
+     10000
+    ]
+   },
+   "reason": "2 vues à 99 h, 0 s de visionnage : vidéo non distribuée, titre au format « {n} Cuts On » le plus faible de fruit (2 vidéos, moyenne 1 097) ; refaite comme « 1 Cut vs 10,000 Cuts on a Cucumber » (2 232)."
+  },
+  {
+   "key": "crystal-aPpFORJjNRQ-v2",
+   "network": "youtube",
+   "channel": "crystal",
+   "title": "50,000 Cuts Through a Clear Glass Orb",
+   "object": "sphere:Clear",
+   "changes": {
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ],
+    "s4": [
+     50000
+    ]
+   },
+   "reason": "3 vues à 92 h, 1 s de visionnage : vidéo non distribuée (5e Short crystal d'affilée à ≈0 vue) ; refaite comme « 1 Cut vs 50,000 Cuts on a Clear Glass Orb » (1 183)."
+  },
+  {
+   "key": "fruit-YmTlIlroWps-v2",
+   "network": "youtube",
+   "channel": "fruit",
+   "title": "1 Cut vs 100,000 Cuts on a Dragon Fruit",
+   "object": "dragon_fruit",
+   "changes": {
+    "title_patterns": [
+     "What Happens When You Cut {ax} {n} Times?"
+    ],
+    "s4": [
+     20000
+    ]
+   },
+   "reason": "5 vues à 72 h, 0 like : vidéo non distribuée (2e Short fruit d'affilée à ≈0 vue, alors que fruit faisait 1 000–2 500) ; refaite au format « What Happens… » (moyenne fruit 3 315) à 20 000 coupes (Lime 4 837 et 2 544)."
+  },
+  {
+   "key": "cake-9I822CoypTA-v2",
+   "network": "youtube",
+   "channel": "cake",
+   "title": "Bread Loaf Cut 100,000 Times 🍰",
+   "object": "bread",
+   "changes": {
+    "title_patterns": [
+     "{x}: 1 Cut vs {n} Cuts"
+    ],
+    "s4": [
+     50000
+    ]
+   },
+   "reason": "24 vues à 95 h, 4 s de visionnage : vidéo non distribuée, titre « {x} Cut {n} Times 🍰 » (Caramel 6 vues avec ce format) ; refaite comme « Bread Loaf: 1 Cut vs 50,000 Cuts » (1 498)."
+  },
+  {
+   "key": "frost-cfd5fh0SE-g-v2",
+   "network": "youtube",
+   "channel": "frost",
+   "title": "1 Cut vs 20,000 Cuts on a Pink Ice Crystal",
+   "object": "gem:Pink",
+   "changes": {
+    "title_patterns": [
+     "I Cut {ax} {n} Times"
+    ]
+   },
+   "reason": "801 vues à 74 h, 8 s de visionnage, 2 likes (0,25 % contre 0,35–0,7 % pour les frost ok) : accroche du titre plus faible ; refaite au format « I Cut … Times » (Glacier Blue Crystal 1 181, Clear Ice Ball 1 155, Violet Ice Ball 1 300)."
   }
  ]
 }

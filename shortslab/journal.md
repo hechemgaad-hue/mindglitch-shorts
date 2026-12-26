@@ -296,3 +296,48 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 **Actions propriétaire.** (1) **Le PC ne produit plus depuis le 22/12** (ou la tâche « programmation Metricool » ne programme plus) : vérifier le cycle de 18 h ; aucune publication prévue après ce matin. (2) **Statistiques YouTube bloquées au 17/12** dans Metricool : reconnecter les chaînes YouTube. (3) YouTube Studio : vues retirées sur 15 vidéos. (4) TikTok debate : pseudo par défaut et sujets à renouveler.
 
 **Effet des changements précédents.** Aucun mesurable (aucun nouveau `views_24h`) : changements cake, forge, crystal (19–22/12), `shorts_per_day` (20/12), football `avoid_topics` et debate `per_day` (23/12) toujours non mesurés. Moyennes inchangées : fruit 2 172 (25) → 1 629 (9) ; frost 1 207 (7) → 1 461 (5) ; football 225 → 230 ; debate 72 → 72 (3).
+
+## 2026-12-26 (passage de 17 h 23)
+
+**Mesure.** 33 relevés via Metricool (fenêtre 16/12 17 h 23 → 26/12 17 h 23) : 25 YouTube (fruit 6, cake 5, crystal 4, forge 4, frost 6) et 8 TikTok (football 4, debate 4, tier 0). **Les statistiques YouTube sont revenues** pour 13 Shorts publiés du 22 au 24/12. 8 Shorts publiés restent sans statistiques (cake 7MtI9txZUBE, 2hYAdLLuDH8, HOy8b2RgDkA, e9Zduu70TXA ; forge V5L6bLminQA ; fruit hP7RNhZhd0o, FVcoi_4VQO4, l-WFUlARQVk) : `views_24h` non disponible.
+- Ces 13 Shorts avaient tous plus de 48 h au premier relevé (53 à 99 h) : `views_24h` = valeur la plus proche disponible, **majorant** des vues à 24 h (noté dans perf.json).
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie (rétention lue en secondes de visionnage moyen).
+- **Production toujours à l'arrêt** : aucun post programmé sur les 5 marques du 25/12 10 h au 29/12 ; aucun TikTok publié depuis le 22/12. Le remake debate du 26/12 11 h 10 n'a pas été publié.
+- Nouvelles baisses de vues sur des anciennes vidéos : fruit Icgqcp2lagU 1 166 → 105 ; frost TrR6iSfHx5E 2 276 → 550 (verdicts conservés).
+
+**Verdicts (13 nouveaux).** 3 ok / 10 bloquées / 0 décollage tardif.
+- **ok** (frost) : lU4lN2e_lj4 « Glacier Blue Ice Block: 1 Cut vs 50,000 Cuts » **1 282** (85 h) ; QkAaad2XPhQ « I Cut a Glacier Blue Ice Crystal 20,000 Times » **1 181** (53 h) ; EtrIz0RU8Oc « I Cut a Clear Ice Ball 10,000 Times » **1 155** (89 h). Majorants : le verdict à 24 h exactes n'est pas vérifiable.
+- **Bloquées** :
+  - fruit 2TqTPiX8ZzM « 10,000 Cuts On a Cucumber » — 2 (99 h), 0 s, 0 like. Cause : **vidéo non distribuée** ; titre au format « {n} Cuts On », le plus faible de fruit (1 064–1 130).
+  - fruit YmTlIlroWps « 1 Cut vs 100,000 Cuts on a Dragon Fruit » — 5 (72 h), 10 s, 0 like. Cause : **vidéo non distribuée** (fruit faisait 1 000–2 500 jusqu'au 17/12 : 1re rupture sur fruit).
+  - cake 9I822CoypTA « Bread Loaf Cut 100,000 Times 🍰 » — 24 (95 h), 4 s. Cause : **non distribuée** (série cake à ≈0 depuis le 15/12), titre « Cut … Times 🍰 ».
+  - cake xtREqppuzak « 1 Cut vs 50,000 Cuts on a Caramel Cake » (remake cake-I8lggg_NcaY-v2) — 19 (53 h), 6 s. Cause : **chaîne cake non distribuée** : le titre exact qui avait fait 1 199 le 14/12 fait 19.
+  - cake jTZgQkw9oP8 « I Sliced a Strawberry Cake 20,000 Times » (remake cake-EqCRoXl1O9Y-v2) — 2 (80 h), 14 s. Cause : **chaîne cake non distribuée** ; Strawberry Cake bloqué 2 fois.
+  - crystal R5ECuPRl3c0 « 100,000 Cuts Through a Sapphire Crystal » (remake crystal-iQHlUd3ul1U-v2) — 1 (73 h), 0 s. Cause : **chaîne crystal non distribuée** ; gem:Sapphire bloqué 2 fois.
+  - crystal aPpFORJjNRQ « 50,000 Cuts Through a Clear Glass Orb » — 3 (92 h), 1 s. Cause : **non distribuée** (5e crystal d'affilée à ≈0).
+  - forge M7I0NQ0z-XY « 1 Cut vs 20,000 Cuts on a Molten Lava Log » (remake forge-TJXzKgd1110-v2) — 1 (68 h), 0 s. Cause : **chaîne forge non distribuée** ; cylinder:Molten bloqué 2 fois.
+  - forge xLWeMwLCf9s « 1 Cut vs 10,000 Cuts on a Magma Rock » (remake forge-CQc_VqJWawU-v2) — 6 (96 h), 6 s. Cause : **chaîne forge non distribuée** ; box:Magma bloqué 2 fois.
+  - frost cfd5fh0SE-g « 1 Cut vs 20,000 Cuts on a Pink Ice Crystal » — 801 (74 h), 8 s (9 s pour les frost ok), 2 likes (0,25 % contre 0,35–0,7 %). Cause : **titre / accroche plus faible** que « I Cut … Times » (3 frost ok sur 4 récentes).
+- Décollage tardif : aucun.
+- **Constat principal** : les 5 remakes YouTube publiés (cake ×2, crystal, forge ×2) font 1 à 19 vues, quel que soit le titre ou l'objet. Cake, crystal et forge (et désormais fruit) ne sont plus distribués : la cause est au niveau des chaînes (restriction, « contenu réutilisé », ou effet des envois en double/quota), pas des vidéos. Seule frost reste distribuée.
+
+**Remakes demandés (5).** fruit-2TqTPiX8ZzM-v2 (« 1 Cut vs », s4 10 000) ; crystal-aPpFORJjNRQ-v2 (« 1 Cut vs », s4 50 000) ; fruit-YmTlIlroWps-v2 (« What Happens… », s4 20 000) ; cake-9I822CoypTA-v2 (« {x}: 1 Cut vs », s4 50 000) ; frost-cfd5fh0SE-g-v2 (« I Cut … Times »).
+- **Pas de remake** pour les 5 vidéos bloquées qui sont elles-mêmes des remakes (xtREqppuzak, jTZgQkw9oP8, R5ECuPRl3c0, M7I0NQ0z-XY, xLWeMwLCf9s) : ce serait refaire une 3e fois la même vidéo. Leur correction est le passage de leur objet en `avoid_objects` (ci-dessous).
+- debate-7722068181380009238-v2 (schools_phones) **reprogrammé au 29/12 11 h 10** (créneau du 26/12 passé sans publication). nuclear garde le 27/12, four_day_week le 28/12.
+- Retrait > 7 jours : aucun (les 6 entrées ajoutées le 19/12 auront plus de 7 jours demain). Total : 19 entrées.
+
+**Réglages changés (4, 1 par chaîne).**
+- forge `avoid_objects` = [box:Magma, cylinder:Molten] (chacun bloqué 2 fois : 1/6 et 1/1).
+- cake `avoid_objects` = [strawberry_cake, caramel_cake] (strawberry 6 et 2 ; caramel 6 et 19).
+- crystal `avoid_objects` + gem:Sapphire (948, 1), gem:Emerald (952, 1).
+- fruit `title_patterns` = [« What Happens When You Cut {ax} {n} Times? » (moyenne 3 315, 5 vidéos), « 1 Cut vs {n} Cuts on {ax} » (2 124, 6), « I Cut {ax} {n} Times » (2 048, 5)] ; les formats « {n} Cuts On » (1 097) et « {x}: 1 Cut vs » (1 275) sont abandonnés.
+
+**Actions propriétaire.** (1) **Relancer la production** : rien n'est programmé depuis le 25/12 matin ; vérifier le cycle de 18 h du PC et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : vérifier le statut de cake, crystal, forge et désormais fruit (Shorts et remakes à 0–24 vues, 0–14 s de visionnage, vues retirées sur les anciennes vidéos) ; tant que ce n'est pas réglé, les remakes sur ces chaînes ont peu de chances de fonctionner. (3) TikTok debate : pseudo par défaut, sujets à renouveler.
+
+**Effet des changements précédents.** Moyenne des `views_24h` (avant = publiées avant le 19/12 ; après = publiées à partir du 22/12, majorants à 53–99 h) :
+- cake (19/12 `prefer_objects`, `title_patterns`) : 2 614 (28) → 15 (3). Effondrement **non attribuable** au changement : la chaîne était déjà à ≈0 depuis le 15/12 (5 vidéos à 2–6).
+- forge (19/12 `prefer_objects`, `title_patterns`) : 1 022 (23) → 4 (2). Même constat (≈0 depuis le 15/12).
+- crystal (14–20/12 `avoid_objects`, `prefer_objects`, `title_patterns`) : 914 (33) → 2 (2). Même constat (≈0 depuis le 16/12).
+- fruit (20/12 `shorts_per_day` = 2) : 2 028 (34) → 4 (2). Rupture nouvelle, peut-être liée au volume d'envois (quota) ; 3 autres fruit encore sans statistiques.
+- frost (14/12 `s4` sans 5 000) : 1 313 (12) → 1 105 (4) ; 3 ok sur 4.
+- football 225 → 230, debate 72 → 72 : aucun TikTok publié depuis les changements du 23/12, non mesurable.
