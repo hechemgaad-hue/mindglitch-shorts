@@ -341,3 +341,23 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 - fruit (20/12 `shorts_per_day` = 2) : 2 028 (34) → 4 (2). Rupture nouvelle, peut-être liée au volume d'envois (quota) ; 3 autres fruit encore sans statistiques.
 - frost (14/12 `s4` sans 5 000) : 1 313 (12) → 1 105 (4) ; 3 ok sur 4.
 - football 225 → 230, debate 72 → 72 : aucun TikTok publié depuis les changements du 23/12, non mesurable.
+
+## 2026-12-27 (passage de 17 h 23)
+
+**Mesure.** 22 relevés via Metricool (fenêtre 17/12 17 h 23 → 27/12 17 h 23) : 17 YouTube (fruit 4, cake 4, crystal 3, forge 2, frost 4) et 5 TikTok (football 2, debate 3, tier 0). **Aucune vidéo nouvelle dans les statistiques** : toutes ont déjà leur `views_24h`. Les 8 Shorts publiés sans statistiques restent absents (cake 7MtI9txZUBE, 2hYAdLLuDH8, HOy8b2RgDkA, e9Zduu70TXA ; forge V5L6bLminQA ; fruit hP7RNhZhd0o, FVcoi_4VQO4, l-WFUlARQVk) : `views_24h` non disponible (noté dans perf.json).
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+- **Production toujours à l'arrêt** : planificateur Metricool vide du 25/12 au 30/12 pour forge et frost ; pour fruit, seul l-WFUlARQVk (25/12 01 h 40, publié). Aucun TikTok publié depuis le 22/12 ; le remake debate nuclear du 27/12 11 h 10 n'a pas été publié.
+- Chiffres stables depuis hier (seul changement : football Pedri/Bellingham 236 → 239, debate schools_phones 71 → 72, fruit t_y3WvX0DMY 2 533 → 2 522).
+
+**Verdicts (0 nouveau).** Décollage tardif : aucun (aucune vidéo bloquée n'a atteint 1 000 ; la plus proche, frost cfd5fh0SE-g, reste à 801).
+- Meilleure vidéo mesurée de la fenêtre : fruit t_y3WvX0DMY « What Happens When You Cut a Lime 20,000 Times? » 2 522 vues (publiée le 17/12) ; parmi les plus récentes, frost lU4lN2e_lj4 1 282.
+
+**Causes / remakes demandés (0).** Aucune nouvelle vidéo bloquée.
+- debate-7722215631956872470-v2 (nuclear) **reprogrammé au 30/12 11 h 10** (créneau du 27/12 passé sans publication ; 28/12 four_day_week, 29/12 schools_phones).
+- **Retirés (plus de 7 jours, ajoutés le 19/12)** : forge-CQc_VqJWawU-v2 (publié : xLWeMwLCf9s, 6), forge-q3eTgqWyfu0-v2 (non retrouvé publié), forge-g02l0q0V97s-v2 (V5L6bLminQA, sans statistiques), cake-EqCRoXl1O9Y-v2 (jTZgQkw9oP8, 2), cake-I8lggg_NcaY-v2 (xtREqppuzak, 19), crystal-iQHlUd3ul1U-v2 (R5ECuPRl3c0, 1). Total : 13 entrées.
+
+**Réglages changés (0).** Aucune donnée nouvelle pour justifier ou mesurer un changement ; les 4 changements d'hier (avoid_objects forge/cake/crystal, title_patterns fruit) ne sont pas encore mesurables.
+
+**Actions propriétaire.** (1) **Relancer la production** : rien de programmé depuis le 25/12 ; vérifier le cycle de 18 h du PC et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : statut de cake, crystal, forge et fruit (Shorts à 1–24 vues). (3) Statistiques Metricool absentes pour 8 Shorts publiés du 22 au 25/12. (4) TikTok debate : pseudo par défaut, sujets à renouveler.
+
+**Effet des changements précédents.** Aucun nouveau `views_24h` : moyennes inchangées depuis hier — cake 2 614 (28) → 15 (3) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (2) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Effondrements cake/forge/crystal/fruit antérieurs aux changements, non attribuables.

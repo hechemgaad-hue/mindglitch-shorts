@@ -5399,6 +5399,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 6,
      "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 253.2,
+     "views": 76,
+     "avg_view_duration_s": 11.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "views_24h": 1170,
@@ -7985,6 +7993,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 245.1,
+     "views": 2522,
+     "avg_view_duration_s": 10.0,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "views_24h": 2544,
@@ -8053,6 +8069,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 218.0,
+     "views": 2,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 242.0,
      "views": 2,
      "avg_view_duration_s": 1.0,
      "likes": 0,
@@ -8189,6 +8213,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 223.9,
+     "views": 2,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 247.9,
      "views": 2,
      "avg_view_duration_s": 1.0,
      "likes": 0,
@@ -8380,6 +8412,17 @@
      "likes": 8,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 123.3,
+     "views": 239,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "likes": 8,
+     "shares": 0,
+     "for_you_share": null,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 236,
@@ -8438,6 +8481,17 @@
      "for_you_share": null,
      "likes": 10,
      "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 127.9,
+     "views": 226,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "likes": 10,
+     "shares": 0,
+     "for_you_share": null,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
@@ -8498,6 +8552,17 @@
      "likes": 0,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 116.7,
+     "views": 73,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "likes": 0,
+     "shares": 0,
+     "for_you_share": null,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 73,
@@ -8556,6 +8621,17 @@
      "for_you_share": null,
      "likes": 2,
      "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 121.5,
+     "views": 71,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "likes": 2,
+     "shares": 0,
+     "for_you_share": null,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
@@ -8616,6 +8692,17 @@
      "likes": 3,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 126.2,
+     "views": 72,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "likes": 3,
+     "shares": 0,
+     "for_you_share": null,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 71,
@@ -8634,6 +8721,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 99.3,
+     "views": 2,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 123.3,
      "views": 2,
      "avg_view_duration_s": 0.0,
      "likes": 0,
@@ -8662,7 +8757,8 @@
    "remake_of": "cake-VTWRXsetzPE-v2",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 49.6 h : views_24h non disponible (plus de 48 h : sera la valeur la plus proche disponible dès que Metricool la renverra)",
    "note_2026-12-25": "toujours absente des statistiques Metricool à 73.6 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
-   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible",
+   "note_2026-12-27": "toujours absente des statistiques Metricool au relevé du 2026-12-27 17:23 : views_24h non disponible"
   },
   "9I822CoypTA": {
    "channel": "cake",
@@ -8675,6 +8771,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 94.5,
+     "views": 24,
+     "avg_view_duration_s": 4.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 118.5,
      "views": 24,
      "avg_view_duration_s": 4.0,
      "likes": 0,
@@ -8702,7 +8806,8 @@
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 42.8 h : views_24h non disponible",
    "note_2026-12-25": "toujours absente des statistiques Metricool à 66.7 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
-   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible",
+   "note_2026-12-27": "toujours absente des statistiques Metricool au relevé du 2026-12-27 17:23 : views_24h non disponible"
   },
   "jTZgQkw9oP8": {
    "channel": "cake",
@@ -8715,6 +8820,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 79.9,
+     "views": 2,
+     "avg_view_duration_s": 14.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 103.9,
      "views": 2,
      "avg_view_duration_s": 14.0,
      "likes": 0,
@@ -8747,6 +8860,14 @@
      "avg_view_duration_s": 1.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 115.7,
+     "views": 3,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
@@ -8770,6 +8891,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 73.1,
+     "views": 1,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 97.1,
      "views": 1,
      "avg_view_duration_s": 0.0,
      "likes": 0,
@@ -8802,6 +8931,14 @@
      "avg_view_duration_s": 6.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 119.8,
+     "views": 6,
+     "avg_view_duration_s": 6.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
@@ -8827,7 +8964,8 @@
    "remake_of": "forge-g02l0q0V97s-v2",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 28.7 h : views_24h non disponible",
    "note_2026-12-25": "toujours absente des statistiques Metricool à 52.6 h : views_24h non disponible (plus de 48 h : aucune valeur, même approchée, n'existe dans Metricool)",
-   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible",
+   "note_2026-12-27": "toujours absente des statistiques Metricool au relevé du 2026-12-27 17:23 : views_24h non disponible"
   },
   "EtrIz0RU8Oc": {
    "channel": "frost",
@@ -8840,6 +8978,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 88.6,
+     "views": 1155,
+     "avg_view_duration_s": 9.0,
+     "likes": 4,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 112.6,
      "views": 1155,
      "avg_view_duration_s": 9.0,
      "likes": 4,
@@ -8871,6 +9017,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 6,
      "shares": 1
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 109.4,
+     "views": 1282,
+     "avg_view_duration_s": 9.0,
+     "likes": 6,
+     "shares": 1
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
@@ -8894,6 +9048,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 74.1,
+     "views": 801,
+     "avg_view_duration_s": 8.0,
+     "likes": 2,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 98.1,
      "views": 801,
      "avg_view_duration_s": 8.0,
      "likes": 2,
@@ -8926,6 +9088,14 @@
      "avg_view_duration_s": 10.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 95.7,
+     "views": 5,
+     "avg_view_duration_s": 10.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
@@ -8950,7 +9120,8 @@
    "object": "cucumber",
    "note_2026-12-24": "toujours absente des statistiques Metricool à 21.9 h : views_24h non disponible",
    "note_2026-12-25": "toujours absente des statistiques Metricool à 45.9 h : views_24h non disponible",
-   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible",
+   "note_2026-12-27": "toujours absente des statistiques Metricool au relevé du 2026-12-27 17:23 : views_24h non disponible"
   },
   "M7I0NQ0z-XY": {
    "channel": "forge",
@@ -8964,6 +9135,14 @@
     {
      "at": "2026-12-26T17:23",
      "age_h": 67.6,
+     "views": 1,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 91.6,
      "views": 1,
      "avg_view_duration_s": 0.0,
      "likes": 0,
@@ -8995,6 +9174,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 8,
      "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 77.4,
+     "views": 1181,
+     "avg_view_duration_s": 9.0,
+     "likes": 8,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
@@ -9022,6 +9209,14 @@
      "avg_view_duration_s": 6.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "age_h": 76.6,
+     "views": 19,
+     "avg_view_duration_s": 6.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
@@ -9045,7 +9240,8 @@
    "object": "grapefruit",
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-25 17:23 : vues non disponibles",
    "note_2026-12-25": "toujours absente des statistiques Metricool à 18.2 h : views_24h non disponible",
-   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible",
+   "note_2026-12-27": "toujours absente des statistiques Metricool au relevé du 2026-12-27 17:23 : views_24h non disponible"
   },
   "l-WFUlARQVk": {
    "channel": "fruit",
@@ -9059,7 +9255,8 @@
    "object": "blood_orange",
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-25 17:23 : vues non disponibles",
    "note_2026-12-25": "toujours absente des statistiques Metricool à 15.7 h : views_24h non disponible",
-   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible",
+   "note_2026-12-27": "toujours absente des statistiques Metricool au relevé du 2026-12-27 17:23 : views_24h non disponible"
   },
   "HOy8b2RgDkA": {
    "channel": "cake",
@@ -9074,7 +9271,8 @@
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-25 17:23 : vues non disponibles",
    "remake_of": "cake-p0qXURWpjyQ-v2",
    "note_2026-12-25": "toujours absente des statistiques Metricool à 17.6 h : views_24h non disponible",
-   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible",
+   "note_2026-12-27": "toujours absente des statistiques Metricool au relevé du 2026-12-27 17:23 : views_24h non disponible"
   },
   "e9Zduu70TXA": {
    "channel": "cake",
@@ -9089,7 +9287,8 @@
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-25 17:23 : vues non disponibles",
    "remake_of": "cake-VTWRXsetzPE-v2",
    "note_2026-12-25": "toujours absente des statistiques Metricool à 7.4 h : views_24h non disponible",
-   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible"
+   "note_2026-12-26": "toujours absente des statistiques Metricool au relevé du 2026-12-26 17:23 : views_24h non disponible",
+   "note_2026-12-27": "toujours absente des statistiques Metricool au relevé du 2026-12-27 17:23 : views_24h non disponible"
   }
  }
 }
