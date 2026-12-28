@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -112,70 +112,6 @@
  },
  "remakes": [
   {
-   "key": "forge-TJXzKgd1110-v2",
-   "network": "youtube",
-   "channel": "forge",
-   "title": "I Cut a Molten Lava Log 100,000 Times",
-   "object": "cylinder:Molten",
-   "changes": {
-    "s4": [
-     20000
-    ],
-    "title_patterns": [
-     "1 Cut vs {n} Cuts on {ax}"
-    ]
-   },
-   "reason": "1 vue à 97 h, 2 s de visionnage : vidéo non distribuée (4e Short forge d'affilée à ≈0 vue depuis le 15/12) ; refaite sur la recette de la meilleure forge « 1 Cut vs 10,000 Cuts on an Ember Lava Log » (1 430)."
-  },
-  {
-   "key": "crystal-fx_rt_dHF00-v2",
-   "network": "youtube",
-   "channel": "crystal",
-   "title": "I Cut a Topaz Crystal 100,000 Times",
-   "object": "gem:Topaz",
-   "changes": {
-    "s4": [
-     50000
-    ],
-    "title_patterns": [
-     "1 Cut vs {n} Cuts on {ax}"
-    ]
-   },
-   "reason": "1 vue à 80 h, 3 s de visionnage : vidéo non distribuée (1er Short crystal à ≈0 vue, alors que les 8 précédents sont entre 946 et 1 222) ; refaite au format « 1 Cut vs » de « 1 Cut vs 100,000 Cuts on an Aqua Glass Block » (1 222)."
-  },
-  {
-   "key": "cake-p0qXURWpjyQ-v2",
-   "network": "youtube",
-   "channel": "cake",
-   "title": "I Sliced a Yule Log 100,000 Times",
-   "object": "yule_log",
-   "changes": {
-    "s4": [
-     20000
-    ],
-    "title_patterns": [
-     "Slicing {ax} Again and Again ({n} Cuts)"
-    ]
-   },
-   "reason": "2 vues à 120 h, 2 s de visionnage : vidéo non distribuée (série de Shorts cake à ≈0 vue depuis le 15/12) ; refaite au format « Slicing … Again and Again (20,000 Cuts) » (Rainbow 7 577)."
-  },
-  {
-   "key": "cake-VTWRXsetzPE-v2",
-   "network": "youtube",
-   "channel": "cake",
-   "title": "Slicing a Blueberry Cake Again and Again (50,000 Cuts)",
-   "object": "blueberry_cake",
-   "changes": {
-    "s4": [
-     20000
-    ],
-    "title_patterns": [
-     "I Sliced {ax} {n} Times"
-    ]
-   },
-   "reason": "3 vues à 74 h, 1 s de visionnage : vidéo non distribuée (4e Short cake d'affilée à ≈0 vue) ; refaite au format « I Sliced … Times » à 20 000 coupes (Red Velvet 6 664)."
-  },
-  {
    "key": "crystal-xcUSIGzH4hQ-v2",
    "network": "youtube",
    "channel": "crystal",
@@ -209,9 +145,9 @@
    "topic": "four_day_week",
    "blog_id": 8447348,
    "title": "Should everyone work a 4-day week? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Autonomy / 4 Day Week UK pilot, 2023; Cambridge University / Autonomy, 2023",
-   "publish_at_paris": "2026-12-28T11:10:00",
+   "publish_at_paris": "2026-12-31T11:10:00",
    "changes": {},
-   "reason": "71 vues à 25 h : compte debate plafonné à ≈70 vues (11 vidéos d'affilée entre 65 et 77), sujet publié 5 fois ; remake au créneau du soir (19 h 10) pour tester l'heure, volume réduit à 1 debate/jour. Reprogrammé le 25/12 : créneau du 24/12 19 h 10 passé sans publication (absent du planificateur Metricool) ; 1 debate/jour, d'où le 28/12."
+   "reason": "71 vues à 25 h : compte debate plafonné à ≈70 vues (11 vidéos d'affilée entre 65 et 77), sujet publié 5 fois ; remake au créneau du soir (19 h 10) pour tester l'heure, volume réduit à 1 debate/jour. Reprogrammé le 25/12 : créneau du 24/12 19 h 10 passé sans publication (absent du planificateur Metricool) ; 1 debate/jour, d'où le 28/12. Reprogrammé le 28/12 : créneau du 28/12 11 h 10 passé sans publication (planificateur Metricool vide) ; 1 debate/jour (29/12 schools_phones, 30/12 nuclear), d'où le 31/12."
   },
   {
    "key": "debate-7722215631956872470-v2",

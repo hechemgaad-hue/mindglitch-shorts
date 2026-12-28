@@ -361,3 +361,23 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 **Actions propriétaire.** (1) **Relancer la production** : rien de programmé depuis le 25/12 ; vérifier le cycle de 18 h du PC et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : statut de cake, crystal, forge et fruit (Shorts à 1–24 vues). (3) Statistiques Metricool absentes pour 8 Shorts publiés du 22 au 25/12. (4) TikTok debate : pseudo par défaut, sujets à renouveler.
 
 **Effet des changements précédents.** Aucun nouveau `views_24h` : moyennes inchangées depuis hier — cake 2 614 (28) → 15 (3) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (2) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Effondrements cake/forge/crystal/fruit antérieurs aux changements, non attribuables.
+
+## 2026-12-28 (passage de 17 h 23)
+
+**Mesure.** 18 relevés via Metricool (fenêtre 18/12 17 h 23 → 28/12 17 h 23) : 13 YouTube (fruit 2, cake 3, crystal 2, forge 2, frost 4) et 5 TikTok (football 2, debate 3, tier 0). **Aucune vidéo nouvelle dans les statistiques** : toutes ont déjà leur `views_24h`. Les 8 Shorts publiés sans statistiques restent absents (cake 7MtI9txZUBE, 2hYAdLLuDH8, HOy8b2RgDkA, e9Zduu70TXA ; forge V5L6bLminQA ; fruit hP7RNhZhd0o, FVcoi_4VQO4, l-WFUlARQVk) : `views_24h` non disponible (noté dans perf.json).
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+- **Production toujours à l'arrêt** : planificateur Metricool vide du 25/12 au 31/12 sur les 5 marques (seuls l-WFUlARQVk fruit et e9Zduu70TXA cake, publiés le 25/12). Aucun TikTok publié depuis le 22/12 ; le remake debate four_day_week du 28/12 11 h 10 n'a pas été publié. Les 5 remakes YouTube demandés le 26/12 n'ont pas été rendus/programmés.
+- Chiffres identiques à hier sur les 18 vidéos.
+
+**Verdicts (0 nouveau).** Décollage tardif : aucun (la plus proche, frost cfd5fh0SE-g, reste à 801).
+- Meilleure vidéo de la fenêtre : frost lU4lN2e_lj4 « Glacier Blue Ice Block: 1 Cut vs 50,000 Cuts » 1 282 vues.
+
+**Causes / remakes demandés (0).** Aucune nouvelle vidéo bloquée.
+- debate-7722142193296870679-v2 (four_day_week) **reprogrammé au 31/12 11 h 10** (29/12 schools_phones, 30/12 nuclear).
+- **Retirés (plus de 7 jours, ajoutés le 20/12)** : forge-TJXzKgd1110-v2 (publié : M7I0NQ0z-XY, 1), crystal-fx_rt_dHF00-v2 (non retrouvé publié), cake-p0qXURWpjyQ-v2 (HOy8b2RgDkA, sans statistiques), cake-VTWRXsetzPE-v2 (7MtI9txZUBE et e9Zduu70TXA, sans statistiques). Total : 9 entrées.
+
+**Réglages changés (0).** Aucune donnée nouvelle ; les changements du 26/12 (avoid_objects forge/cake/crystal, title_patterns fruit) restent non mesurables tant que rien n'est publié.
+
+**Actions propriétaire.** (1) **Relancer la production** : rien de programmé depuis le 25/12 ; vérifier le cycle de 18 h du PC et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : statut de cake, crystal, forge et fruit (Shorts à 1–24 vues). (3) Statistiques Metricool absentes pour 8 Shorts publiés du 22 au 25/12. (4) TikTok debate : pseudo par défaut, sujets à renouveler.
+
+**Effet des changements précédents.** Aucun nouveau `views_24h` : moyennes inchangées — cake 2 614 (28) → 15 (3) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (2) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Effondrements antérieurs aux changements, non attribuables.
