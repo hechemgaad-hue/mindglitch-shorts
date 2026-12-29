@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-29",
- "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
+ "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h. | 29/12 : moteur de variation (look) actif ; look_avoid/look_prefer/min_look_diff par chaîne.",
  "channels": {
   "crystal": {
    "title_patterns": [
@@ -26,7 +26,19 @@
     "gem:Sapphire",
     "gem:Emerald"
    ],
-   "shorts_per_day": 1
+   "shorts_per_day": 1,
+   "min_look_diff": 5,
+   "look_avoid": {
+    "stage": [
+     "decor"
+    ],
+    "tool": [
+     "cleaver"
+    ],
+    "cam": [
+     "orbit"
+    ]
+   }
   },
   "frost": {
    "s4": [
@@ -34,7 +46,8 @@
     20000,
     50000
    ],
-   "shorts_per_day": 1
+   "shorts_per_day": 1,
+   "min_look_diff": 4
   },
   "cake": {
    "prefer_objects": [
@@ -53,7 +66,19 @@
     "strawberry_cake",
     "caramel_cake",
     "blueberry_cake"
-   ]
+   ],
+   "min_look_diff": 5,
+   "look_avoid": {
+    "stage": [
+     "decor"
+    ],
+    "tool": [
+     "cleaver"
+    ],
+    "cam": [
+     "orbit"
+    ]
+   }
   },
   "forge": {
    "prefer_objects": [
@@ -71,7 +96,19 @@
    "avoid_objects": [
     "box:Magma",
     "cylinder:Molten"
-   ]
+   ],
+   "min_look_diff": 5,
+   "look_avoid": {
+    "stage": [
+     "decor"
+    ],
+    "tool": [
+     "cleaver"
+    ],
+    "cam": [
+     "orbit"
+    ]
+   }
   },
   "fruit": {
    "shorts_per_day": 1,
@@ -84,7 +121,19 @@
     10000,
     20000,
     50000
-   ]
+   ],
+   "min_look_diff": 5,
+   "look_avoid": {
+    "stage": [
+     "decor"
+    ],
+    "tool": [
+     "cleaver"
+    ],
+    "cam": [
+     "orbit"
+    ]
+   }
   }
  },
  "tiktok": {
