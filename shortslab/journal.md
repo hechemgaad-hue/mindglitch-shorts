@@ -381,3 +381,31 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 **Actions propriétaire.** (1) **Relancer la production** : rien de programmé depuis le 25/12 ; vérifier le cycle de 18 h du PC et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : statut de cake, crystal, forge et fruit (Shorts à 1–24 vues). (3) Statistiques Metricool absentes pour 8 Shorts publiés du 22 au 25/12. (4) TikTok debate : pseudo par défaut, sujets à renouveler.
 
 **Effet des changements précédents.** Aucun nouveau `views_24h` : moyennes inchangées — cake 2 614 (28) → 15 (3) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (2) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Effondrements antérieurs aux changements, non attribuables.
+
+## 2026-12-29 (passage de 17 h 23)
+
+**Mesure.** 20 relevés via Metricool (fenêtre 19/12 17 h 23 → 29/12 17 h 23) : 15 YouTube (fruit 3, cake 4, crystal 2, forge 2, frost 4) et 5 TikTok (football 2, debate 3, tier 0). **2 vidéos nouvelles dans les statistiques**, absentes depuis leur publication le 25/12 : fruit l-WFUlARQVk (111,7 h) et cake e9Zduu70TXA (103,4 h) → `views_24h` = valeur la plus proche disponible (majorant).
+- Restent sans statistiques (`views_24h` non disponible) : cake 7MtI9txZUBE, 2hYAdLLuDH8, HOy8b2RgDkA ; forge V5L6bLminQA ; fruit hP7RNhZhd0o, FVcoi_4VQO4.
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+- **Production toujours à l'arrêt** : aucun nouveau Short ni TikTok depuis le 25/12 ; planificateur Metricool vide (fruit, forge/debate) du 26/12 au 01/01. Le remake debate schools_phones du 29/12 11 h 10 n'a pas été publié.
+- Chiffres quasi identiques à hier (cake xtREqppuzak 19 → 25, 9I822CoypTA 24 → 25 ; frost QkAaad2XPhQ 1 261, lU4lN2e_lj4 1 279).
+
+**Verdicts (2 nouveaux, 0 ok).**
+- **Bloquée** : fruit l-WFUlARQVk « What Happens When You Cut a Blood Orange 100,000 Times? » (blood_orange, 100 000 coupes, ven. 25/12 01 h 40 Paris) — **5 vues** à 112 h, 1 s de visionnage, 0 like, 0 partage. Cause : **vidéo non distribuée** (3e Short fruit d'affilée à ≈0 vue, après 2TqTPiX8ZzM 2 et YmTlIlroWps 5 ; la même orange sanguine a fait 2 697 en « 1 Cut vs 20,000 Cuts »). Facteur aggravant : 100 000 coupes est le palier le plus faible de fruit (moyenne 1 222, 2 des 5 vidéos à ≈0).
+- **Bloquée** : cake e9Zduu70TXA « I Sliced a Blueberry Cake 20,000 Times » (blueberry_cake, 20 000, ven. 25/12 09 h 58, remake de VTWRXsetzPE) — **3 vues** à 103 h, 8 s, 0 like. Cause : **vidéo non distribuée** (cake à ≈0 depuis le 15/12, 9 Shorts d'affilée) ; objet blueberry_cake bloqué 2 fois (3 et 3).
+- Décollage tardif : aucun (frost cfd5fh0SE-g 798, la plus proche).
+- Meilleure vidéo de la fenêtre : frost lU4lN2e_lj4 « Glacier Blue Ice Block: 1 Cut vs 50,000 Cuts » 1 279 vues.
+
+**Remakes demandés (1).** fruit-l-WFUlARQVk-v2 (blood_orange, `s4` [20000], « 1 Cut vs {n} Cuts on {ax} »).
+- **Pas de remake** pour cake e9Zduu70TXA : c'est déjà le remake de VTWRXsetzPE (ce serait une 3e version) ; sa correction est blueberry_cake en `avoid_objects`.
+- debate-7722068181380009238-v2 (schools_phones) **reprogrammé au 01/01 11 h 10** (30/12 nuclear, 31/12 four_day_week).
+- Retrait > 7 jours : aucun (crystal-xcUSIGzH4hQ-v2, ajouté le 22/12, sera retiré demain). Total : 10 entrées.
+
+**Réglages changés (3).**
+- fruit `s4` = [10000, 20000, 50000] (100 000 : 2 vidéos à 5 vues, moyenne 1 222 contre 1 697–2 165 pour les autres paliers).
+- fruit `shorts_per_day` 2 → 1 : la chute à ≈0 de fruit a commencé juste après le passage à 2/jour le 20/12 (hypothèse quota/spam YouTube à tester).
+- cake `avoid_objects` + blueberry_cake (VTWRXsetzPE 3, e9Zduu70TXA 3).
+
+**Actions propriétaire.** (1) **Relancer la production** : rien de publié ni programmé depuis le 25/12 ; vérifier le cycle de 18 h du PC et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : statut de cake, crystal, forge et fruit (Shorts à 1–25 vues, 0–14 s). (3) TikTok debate : pseudo par défaut, sujets à renouveler.
+
+**Effet des changements précédents.** Moyenne des `views_24h` (avant = publiées avant le 19/12 ; après = à partir du 22/12, majorants) : cake 2 614 (28) → 12 (4) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (3) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Aucune vidéo publiée après les changements des 23/12 et 26/12 : non mesurables. Effondrements cake/forge/crystal/fruit antérieurs aux changements, non attribuables.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h.",
  "channels": {
   "crystal": {
@@ -51,7 +51,8 @@
    "shorts_per_day": 1,
    "avoid_objects": [
     "strawberry_cake",
-    "caramel_cake"
+    "caramel_cake",
+    "blueberry_cake"
    ]
   },
   "forge": {
@@ -73,11 +74,16 @@
    ]
   },
   "fruit": {
-   "shorts_per_day": 2,
+   "shorts_per_day": 1,
    "title_patterns": [
     "What Happens When You Cut {ax} {n} Times?",
     "1 Cut vs {n} Cuts on {ax}",
     "I Cut {ax} {n} Times"
+   ],
+   "s4": [
+    10000,
+    20000,
+    50000
    ]
   }
  },
@@ -134,9 +140,9 @@
    "topic": "schools_phones",
    "blog_id": 8447348,
    "title": "Should schools ban phones? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: NBER / Stanford, 2026; NBER working paper, 2026; The Boston Globe, Nov 2026",
-   "publish_at_paris": "2026-12-29T11:10:00",
+   "publish_at_paris": "2027-01-01T11:10:00",
    "changes": {},
-   "reason": "71 vues à 30 h : compte debate plafonné à ≈70 vues quel que soit le sujet (11 vidéos d'affilée entre 65 et 77) et sujet déjà publié 4 fois ; remake unique le 24/12, volume réduit à 1 debate/jour. Reprogrammé le 24/12 : créneau du 24/12 11 h 10 passé sans publication (absent du planificateur Metricool). Reprogrammé le 26/12 : créneau du 26/12 11 h 10 passé sans publication (absent du planificateur Metricool) ; 1 debate/jour, d'où le 29/12."
+   "reason": "71 vues à 30 h : compte debate plafonné à ≈70 vues quel que soit le sujet (11 vidéos d'affilée entre 65 et 77) et sujet déjà publié 4 fois ; remake unique le 24/12, volume réduit à 1 debate/jour. Reprogrammé le 24/12 : créneau du 24/12 11 h 10 passé sans publication (absent du planificateur Metricool). Reprogrammé le 26/12 : créneau du 26/12 11 h 10 passé sans publication (absent du planificateur Metricool) ; 1 debate/jour, d'où le 29/12. Reprogrammé le 29/12 : créneau du 29/12 11 h 10 passé sans publication (planificateur Metricool vide) ; 1 debate/jour (30/12 nuclear, 31/12 four_day_week), d'où le 01/01."
   },
   {
    "key": "debate-7722142193296870679-v2",
@@ -236,6 +242,22 @@
     ]
    },
    "reason": "801 vues à 74 h, 8 s de visionnage, 2 likes (0,25 % contre 0,35–0,7 % pour les frost ok) : accroche du titre plus faible ; refaite au format « I Cut … Times » (Glacier Blue Crystal 1 181, Clear Ice Ball 1 155, Violet Ice Ball 1 300)."
+  },
+  {
+   "key": "fruit-l-WFUlARQVk-v2",
+   "network": "youtube",
+   "channel": "fruit",
+   "title": "What Happens When You Cut a Blood Orange 100,000 Times?",
+   "object": "blood_orange",
+   "changes": {
+    "s4": [
+     20000
+    ],
+    "title_patterns": [
+     "1 Cut vs {n} Cuts on {ax}"
+    ]
+   },
+   "reason": "5 vues à 112 h, 1 s de visionnage, 0 like : vidéo non distribuée (3e Short fruit d'affilée à ≈0 vue, comme Dragon Fruit à 100 000 coupes) ; refaite selon la recette « 1 Cut vs 20,000 Cuts on a Blood Orange » (2 697)."
   }
  ]
 }
