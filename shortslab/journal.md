@@ -409,3 +409,27 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 **Actions propriétaire.** (1) **Relancer la production** : rien de publié ni programmé depuis le 25/12 ; vérifier le cycle de 18 h du PC et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : statut de cake, crystal, forge et fruit (Shorts à 1–25 vues, 0–14 s). (3) TikTok debate : pseudo par défaut, sujets à renouveler.
 
 **Effet des changements précédents.** Moyenne des `views_24h` (avant = publiées avant le 19/12 ; après = à partir du 22/12, majorants) : cake 2 614 (28) → 12 (4) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (3) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Aucune vidéo publiée après les changements des 23/12 et 26/12 : non mesurables. Effondrements cake/forge/crystal/fruit antérieurs aux changements, non attribuables.
+
+## 2026-12-30 (passage de 09 h 12)
+
+**Mesure.** 20 relevés via Metricool (fenêtre 20/12 09 h 12 → 30/12 09 h 12) : 15 YouTube (fruit 3, cake 4, crystal 2, forge 2, frost 4) et 5 TikTok (football 2, debate 3, tier 0). **Aucune vidéo nouvelle** : toutes ont déjà leur `views_24h`. Restent sans statistiques (`views_24h` non disponible) : cake 7MtI9txZUBE, 2hYAdLLuDH8, HOy8b2RgDkA ; forge V5L6bLminQA ; fruit hP7RNhZhd0o, FVcoi_4VQO4.
+- Outil : toutes les vidéos mesurées sont d'avant le 30/12 → cleaver (+ orbit, decor) ; champ `tool` ajouté dans perf.json.
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+- **Production toujours à l'arrêt** : dernier Short publié le 25/12 08 h 58 UTC (cake e9Zduu70TXA), dernier TikTok le 22/12. Planificateur Metricool vide du 28/12 au 01/01 (fruit, forge/debate, frost/tier). Le cycle de 18 h du 29/12 n'a rien programmé : le moteur de variation (look) n'a encore produit aucune vidéo.
+- Chiffres quasi identiques à hier (fruit YmTlIlroWps 5 → 6, forge M7I0NQ0z-XY 1 → 2, football 240 → 241 et 227).
+
+**Verdicts (0 nouveau).** Décollage tardif : aucun (frost cfd5fh0SE-g 798, la plus proche). Meilleure vidéo de la fenêtre : frost lU4lN2e_lj4 « Glacier Blue Ice Block: 1 Cut vs 50,000 Cuts » 1 279 vues (cleaver).
+
+**Causes / remakes demandés (0).** Aucune nouvelle vidéo bloquée.
+- debate-7722215631956872470-v2 (nuclear) **reprogrammé au 02/01 11 h 10** (créneau du 30/12 11 h 10 non programmé ; 31/12 four_day_week, 01/01 schools_phones).
+- **Retiré (plus de 7 jours, ajouté le 22/12)** : crystal-xcUSIGzH4hQ-v2 (non retrouvé publié). Total : 9 entrées. Les deux remakes debate ajoutés le 23/12 seront retirés demain.
+
+**Réglages changés (3, variation).** Séries de vidéos non distribuées (< 100 vues) d'affilée : cake 8 (depuis p0qXURWpjyQ), forge 6 (depuis g02l0q0V97s), crystal 4 (depuis xcUSIGzH4hQ), fruit 3 (depuis 2TqTPiX8ZzM).
+- cake, forge, crystal `min_look_diff` 5 → **6** (4 non distribuées d'affilée ou plus).
+- fruit : `min_look_diff` reste 5 (3 d'affilée).
+- `look_avoid` inchangé pour les 4 chaînes (tool cleaver, cam orbit, stage decor, ajoutés le 29/12) : 3 valeurs permises ou plus par dimension. `shorts_per_day` = 1 déjà en place.
+- `look_prefer` : aucun (aucune variation d'outil/caméra/plateau encore publiée, comparaison impossible). frost : aucun réglage de variation (chaîne distribuée).
+
+**Actions propriétaire.** (1) **Relancer la production** : rien de publié depuis le 25/12 ; vérifier le PC (cycle de 18 h) et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : statut de cake, crystal, forge et fruit. (3) TikTok debate : pseudo par défaut, sujets à renouveler.
+
+**Effet des changements précédents.** Aucun nouveau `views_24h` : moyennes inchangées — cake 2 614 (28) → 12 (4) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (3) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Par outil depuis le 30/12 : aucune vidéo publiée (laser, saw, wire : 0 mesure). Changements des 23/12, 26/12, 29/12 (dont look_avoid / min_look_diff) non mesurables.
