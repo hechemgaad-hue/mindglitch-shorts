@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h. | 29/12 : moteur de variation (look) actif ; look_avoid/look_prefer/min_look_diff par chaîne.",
  "channels": {
   "crystal": {
@@ -166,28 +166,6 @@
   }
  },
  "remakes": [
-  {
-   "key": "debate-7722068181380009238-v2",
-   "network": "tiktok",
-   "kind": "debate",
-   "topic": "schools_phones",
-   "blog_id": 8447348,
-   "title": "Should schools ban phones? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: NBER / Stanford, 2026; NBER working paper, 2026; The Boston Globe, Nov 2026",
-   "publish_at_paris": "2027-01-01T11:10:00",
-   "changes": {},
-   "reason": "71 vues à 30 h : compte debate plafonné à ≈70 vues quel que soit le sujet (11 vidéos d'affilée entre 65 et 77) et sujet déjà publié 4 fois ; remake unique le 24/12, volume réduit à 1 debate/jour. Reprogrammé le 24/12 : créneau du 24/12 11 h 10 passé sans publication (absent du planificateur Metricool). Reprogrammé le 26/12 : créneau du 26/12 11 h 10 passé sans publication (absent du planificateur Metricool) ; 1 debate/jour, d'où le 29/12. Reprogrammé le 29/12 : créneau du 29/12 11 h 10 passé sans publication (planificateur Metricool vide) ; 1 debate/jour (30/12 nuclear, 31/12 four_day_week), d'où le 01/01."
-  },
-  {
-   "key": "debate-7722142193296870679-v2",
-   "network": "tiktok",
-   "kind": "debate",
-   "topic": "four_day_week",
-   "blog_id": 8447348,
-   "title": "Should everyone work a 4-day week? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Autonomy / 4 Day Week UK pilot, 2023; Cambridge University / Autonomy, 2023",
-   "publish_at_paris": "2026-12-31T11:10:00",
-   "changes": {},
-   "reason": "71 vues à 25 h : compte debate plafonné à ≈70 vues (11 vidéos d'affilée entre 65 et 77), sujet publié 5 fois ; remake au créneau du soir (19 h 10) pour tester l'heure, volume réduit à 1 debate/jour. Reprogrammé le 25/12 : créneau du 24/12 19 h 10 passé sans publication (absent du planificateur Metricool) ; 1 debate/jour, d'où le 28/12. Reprogrammé le 28/12 : créneau du 28/12 11 h 10 passé sans publication (planificateur Metricool vide) ; 1 debate/jour (29/12 schools_phones, 30/12 nuclear), d'où le 31/12."
-  },
   {
    "key": "debate-7722215631956872470-v2",
    "network": "tiktok",

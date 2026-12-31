@@ -433,3 +433,26 @@ Une entrée par jour : vidéos mesurées à 24 h, vidéos bloquées sous 1 000 v
 **Actions propriétaire.** (1) **Relancer la production** : rien de publié depuis le 25/12 ; vérifier le PC (cycle de 18 h) et la tâche « Shorts Lab - programmation Metricool ». (2) **YouTube Studio** : statut de cake, crystal, forge et fruit. (3) TikTok debate : pseudo par défaut, sujets à renouveler.
 
 **Effet des changements précédents.** Aucun nouveau `views_24h` : moyennes inchangées — cake 2 614 (28) → 12 (4) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (3) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Par outil depuis le 30/12 : aucune vidéo publiée (laser, saw, wire : 0 mesure). Changements des 23/12, 26/12, 29/12 (dont look_avoid / min_look_diff) non mesurables.
+
+## 2026-12-31 (passage de 09 h 11)
+
+**Mesure.** 21 relevés via Metricool (fenêtre 21/12 09 h 11 → 31/12 09 h 11) : 15 YouTube (fruit 3, cake 4, crystal 2, forge 2, frost 4) et 6 TikTok (football 3, debate 3, tier 0). **1 vidéo nouvelle** : football 7725163423763533058 « Yamal or Doue? » (publiée 30/12 19 h 19 Paris, 25 s) — **247 vues à 13,9 h**, 16 likes, 0 partage : trop jeune pour `views_24h` (verdict demain). Restent sans statistiques : cake 7MtI9txZUBE, 2hYAdLLuDH8, HOy8b2RgDkA ; forge V5L6bLminQA ; fruit hP7RNhZhd0o, FVcoi_4VQO4.
+- Outil : toutes les vidéos YouTube mesurées sont d'avant le 30/12 → cleaver (+ orbit, decor).
+- Complétion, temps moyen et part « Pour toi » TikTok = null ; durée des vidéos YouTube non fournie.
+- Chiffres quasi identiques à hier (cake xtREqppuzak 28, frost QkAaad2XPhQ 1 262, lU4lN2e_lj4 1 280, EtrIz0RU8Oc 1 160, cfd5fh0SE-g 798 ; debate 71–73).
+
+**Production relancée.** Le cycle PC du 30/12 17 h 15 a programmé 3 TikTok football + 1 debate (schools_phones, 01/01 11 h 24) ; celui du 31/12 02 h 29 a programmé les **premiers Shorts du moteur de variation** (11 YouTube + 2 TikTok) :
+- 31/12 : frost « Golden Ice Crystal: 1 Cut vs 20,000 Cuts » 13 h 39 (cleaver, « same knife ») ; cake « Circular Saw vs a Rainbow Cake (5,000 Cuts) » 14 h 24 (saw) ; fruit « Wire Cutter vs a Pear: 20,000 Cuts » 17 h 32 (wire) ; crystal « Emerald Glass Block vs Steel Wire: 100,000 Cuts » 19 h 10 (wire) ; forge « 100,000 Cuts Through an Ember Lava Ball » 20 h 05 (wire d'après la description, titre sans outil) ; frost « I Cut a Pink Ice Block 10,000 Times » 21 h 29 (wire d'après la description, titre sans outil) ; TikTok debate four_day_week 11 h 31, football olise-doue 14 h 02.
+- 01/01 : fruit « I Cut a Red Apple 10,000 Times With a Saw » 18 h 05 ; cake « Laser vs a Pistachio Cake: 10,000 Cuts » 14 h 31 ; crystal « I Cut a Rose Glass Block 20,000 Times With a Saw » 19 h 05 ; forge « I Cut a Golden Lava Log 50,000 Times With a Saw » 20 h 10 ; frost « Golden Ice Crystal: 1 Cut vs 10,000 Cuts » 15 h 30 (laser) ; football messi-ronaldo 09 h 44, mbappe-haaland 14 h 21.
+- **Anomalies à vérifier côté PC** : (1) frost a 2 Shorts le 31/12 (shorts_per_day = 1 dans strategy.json ; frost n'en avait pas, défaut appliqué ?) et le **même objet Golden Ice Crystal deux fois en 26 h avec le même format de titre** ; (2) les 4 TikTok football programmés (yamal-doue, olise-doue, messi-ronaldo, mbappe-haaland) sont tous dans `avoid_topics` : la liste couvre tous les sujets connus, le PC l'ignore donc ; (3) 2 vidéos wire (forge, frost) ont un titre sans l'outil, contrairement au README.
+
+**Verdicts (0 nouveau).** Aucune vidéo âgée de 22 à 48 h. Décollage tardif : aucun (frost cfd5fh0SE-g 798, la plus proche). Meilleure vidéo de la fenêtre : frost lU4lN2e_lj4 « Glacier Blue Ice Block: 1 Cut vs 50,000 Cuts » 1 280 vues (cleaver) ; meilleure récente : football Yamal or Doue 247 à 13,9 h (record du compte en < 24 h).
+
+**Causes / remakes demandés (0).** Aucune nouvelle vidéo bloquée.
+- **Retirés (plus de 7 jours, ajoutés le 23/12)** : debate-7722068181380009238-v2 (schools_phones, désormais programmé au 01/01 11 h 24) et debate-7722142193296870679-v2 (four_day_week, programmé au 31/12 11 h 31). Total : 7 entrées. debate-7722215631956872470-v2 (nuclear, ajouté le 24/12) sera retiré demain.
+
+**Réglages changés (0).** Séries non distribuées inchangées (cake 8, forge 6, crystal 4, fruit 3) : min_look_diff 6/6/6/5 et look_avoid (tool cleaver, cam orbit, stage decor, ajoutés le 29/12) maintenus, ≥ 3 valeurs permises par dimension. Pas de look_prefer : aucune vidéo variée encore mesurée. frost : aucun réglage de variation (chaîne distribuée).
+
+**Actions propriétaire.** (1) Vérifier sur le PC : 2 frost le même jour et Golden Ice Crystal répété ; titres wire sans outil (forge, frost). (2) YouTube Studio : statut de cake, crystal, forge et fruit. (3) TikTok debate : pseudo par défaut ; football : renouveler les sujets (tous déjà en avoid_topics).
+
+**Effet des changements précédents.** Aucun nouveau `views_24h` : moyennes inchangées — cake 2 614 (28) → 12 (4) ; forge 1 022 (23) → 4 (2) ; crystal 914 (33) → 2 (2) ; fruit 2 028 (34) → 4 (3) ; frost 1 313 (12) → 1 105 (4) ; football 225 → 230 ; debate 72 → 72. Par outil depuis le 30/12 : aucune vidéo encore publiée (première : frost cleaver 31/12 13 h 39 ; wire, saw, laser à partir de 14 h 24) — mesure des looks à partir du passage du 01/01 (âge < 22 h) et surtout du 02/01.
