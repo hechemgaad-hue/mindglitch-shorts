@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Fichier écrit chaque jour par la tâche « Shorts Lab - analyse des vues ». Lu par le PC (lab/strategy.py) au cycle de 18 h. | 29/12 : moteur de variation (look) actif ; look_avoid/look_prefer/min_look_diff par chaîne.",
  "channels": {
   "crystal": {
@@ -138,22 +138,12 @@
  },
  "tiktok": {
   "football": {
-   "prefer_topics": [],
+   "prefer_topics": [
+    "messi-ronaldo"
+   ],
    "avoid_topics": [
-    "bellingham",
-    "doue",
-    "doue-yamal",
-    "haaland",
-    "mbappe",
-    "mbappe-haaland",
-    "messi",
-    "messi-ronaldo",
-    "olise",
     "olise-doue",
-    "pedri",
     "pedri-bellingham",
-    "ronaldo",
-    "yamal",
     "yamal-doue"
    ]
   },
@@ -166,17 +156,6 @@
   }
  },
  "remakes": [
-  {
-   "key": "debate-7722215631956872470-v2",
-   "network": "tiktok",
-   "kind": "debate",
-   "topic": "nuclear",
-   "blog_id": 8447348,
-   "title": "Is nuclear power too dangerous? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: Our World in Data",
-   "publish_at_paris": "2027-01-02T11:10:00",
-   "changes": {},
-   "reason": "73 vues à 44,7 h, 0 like, 0 partage : compte debate plafonné à ≈70 vues quel que soit le sujet ou l'heure (12 vidéos d'affilée entre 65 et 77, dont ce remake du soir à 20 h 40) ; nouvelle version le matin du 25/12, seul debate du jour. Reprogrammé le 25/12 : créneau du 25/12 11 h 10 passé sans publication (absent du planificateur Metricool). Reprogrammé le 27/12 : créneau du 27/12 11 h 10 passé sans publication (planificateur Metricool vide) ; 1 debate/jour (28/12 four_day_week, 29/12 schools_phones), d'où le 30/12. Reprogrammé le 30/12 : créneau du 30/12 11 h 10 non programmé (planificateur Metricool vide, cycle PC du 29/12 non exécuté) ; 1 debate/jour (31/12 four_day_week, 01/01 schools_phones), d'où le 02/01."
-  },
   {
    "key": "fruit-2TqTPiX8ZzM-v2",
    "network": "youtube",
