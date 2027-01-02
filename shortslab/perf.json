@@ -9237,6 +9237,14 @@
      "avg_view_duration_s": 14.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 239.7,
+     "views": 2,
+     "avg_view_duration_s": 14.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
@@ -9386,6 +9394,14 @@
     {
      "at": "2027-01-01T09:11",
      "age_h": 208.9,
+     "views": 1,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 232.9,
      "views": 1,
      "avg_view_duration_s": 0.0,
      "likes": 0,
@@ -9563,6 +9579,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 4,
      "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 248.4,
+     "views": 218,
+     "avg_view_duration_s": 8.0,
+     "likes": 2,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
@@ -9639,6 +9663,14 @@
      "avg_view_duration_s": 9.0,
      "likes": 6,
      "shares": 1
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 245.2,
+     "views": 288,
+     "avg_view_duration_s": 10.0,
+     "likes": 1,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-23 17:24 : vues non disponibles",
@@ -9711,6 +9743,14 @@
     {
      "at": "2027-01-01T09:11",
      "age_h": 209.9,
+     "views": 798,
+     "avg_view_duration_s": 8.0,
+     "likes": 2,
+     "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 233.9,
      "views": 798,
      "avg_view_duration_s": 8.0,
      "likes": 2,
@@ -9788,6 +9828,14 @@
     {
      "at": "2027-01-01T09:11",
      "age_h": 207.5,
+     "views": 6,
+     "avg_view_duration_s": 10.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 231.5,
      "views": 6,
      "avg_view_duration_s": 10.0,
      "likes": 0,
@@ -9888,6 +9936,14 @@
      "avg_view_duration_s": 0.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 227.4,
+     "views": 2,
+     "avg_view_duration_s": 0.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
@@ -9960,6 +10016,14 @@
     {
      "at": "2027-01-01T09:11",
      "age_h": 189.2,
+     "views": 1262,
+     "avg_view_duration_s": 8.0,
+     "likes": 8,
+     "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 213.2,
      "views": 1262,
      "avg_view_duration_s": 8.0,
      "likes": 8,
@@ -10040,6 +10104,14 @@
      "avg_view_duration_s": 7.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 212.4,
+     "views": 29,
+     "avg_view_duration_s": 7.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2026-12-24 17:25 : vues non disponibles",
@@ -10107,6 +10179,14 @@
     {
      "at": "2027-01-01T09:11",
      "age_h": 175.5,
+     "views": 5,
+     "avg_view_duration_s": 1.0,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 199.5,
      "views": 5,
      "avg_view_duration_s": 1.0,
      "likes": 0,
@@ -10185,6 +10265,14 @@
      "avg_view_duration_s": 8.0,
      "likes": 0,
      "shares": 0
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 191.2,
+     "views": 3,
+     "avg_view_duration_s": 8.0,
+     "likes": 0,
+     "shares": 0
     }
    ],
    "object": "blueberry_cake",
@@ -10232,6 +10320,17 @@
      "likes": 16,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 61.9,
+     "views": 255,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 16,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
    "views_24h": 252,
@@ -10260,8 +10359,24 @@
      "likes": 3,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 43.1,
+     "views": 245,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 3,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
-   ]
+   ],
+   "views_24h": 245,
+   "views_24h_note": "relevé à 43.1 h (relevé précédent 245 à 19.1 h)",
+   "verdict": "bloquée",
+   "verdict_date": "2027-01-02",
+   "cause": "plafond du compte Rage FC : 11e vidéo football d'affilée entre 217 et 255 vues depuis le 15/12 (format « X or Y? » identique, toutes heures confondues) ; 3 likes (1,2 %) ; sujet olise-doue déjà bloqué 2 fois (159, 223)"
   },
   "https://www.tiktok.com/@user9084083669611/video/7725413908122504470": {
    "channel": "debate",
@@ -10283,9 +10398,25 @@
      "likes": 0,
      "shares": 0,
      "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    },
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 45.7,
+     "views": 73,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 0,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
     }
    ],
-   "note": "sujet four_day_week publié alors qu'il figure dans tiktok.debate.avoid_topics (cycle PC du 30/12) ; 2e version de 7722142193296870679"
+   "note": "sujet four_day_week publié alors qu'il figure dans tiktok.debate.avoid_topics (cycle PC du 30/12) ; 2e version de 7722142193296870679",
+   "views_24h": 73,
+   "views_24h_note": "relevé à 45.7 h (relevé précédent 73 à 21.7 h)",
+   "verdict": "bloquée",
+   "verdict_date": "2027-01-02",
+   "cause": "plafond du compte debate : 73 vues, identique à l'original du 22/12 (71) dont c'est le remake ; 0 like ; le sujet four_day_week est bloqué pour la 4e fois (0, 77, 67, 71)"
   },
   "k1g5rUzQdao": {
    "channel": "frost",
@@ -10300,7 +10431,8 @@
    "tool_source": "titre sans outil ; description « Same knife, brand new angle »",
    "look_era": "moteur de variation (après le 30/12)",
    "readings": [],
-   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (19.5 h) : vues non disponibles"
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (19.5 h) : vues non disponibles",
+   "note_2027-01-02": "toujours absente des statistiques Metricool à 43.5 h (fenêtre 23/12 → 02/01) : views_24h non disponible ; sera mesurée à son apparition (valeur la plus proche, âge précisé)"
   },
   "oS3ZP_JZN0Q": {
    "channel": "cake",
@@ -10315,7 +10447,8 @@
    "tool_source": "titre",
    "look_era": "moteur de variation (après le 30/12)",
    "readings": [],
-   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (18.8 h) : vues non disponibles"
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (18.8 h) : vues non disponibles",
+   "note_2027-01-02": "toujours absente des statistiques Metricool à 42.8 h (fenêtre 23/12 → 02/01) : views_24h non disponible ; sera mesurée à son apparition (valeur la plus proche, âge précisé)"
   },
   "ggDVWPD2jjY": {
    "channel": "fruit",
@@ -10330,7 +10463,8 @@
    "tool_source": "titre",
    "look_era": "moteur de variation (après le 30/12)",
    "readings": [],
-   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (15.7 h) : vues non disponibles"
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (15.7 h) : vues non disponibles",
+   "note_2027-01-02": "toujours absente des statistiques Metricool à 39.6 h (fenêtre 23/12 → 02/01) : views_24h non disponible ; sera mesurée à son apparition (valeur la plus proche, âge précisé)"
   },
   "zc609dtSdUo": {
    "channel": "crystal",
@@ -10345,7 +10479,8 @@
    "tool_source": "titre",
    "look_era": "moteur de variation (après le 30/12)",
    "readings": [],
-   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (14.0 h) : vues non disponibles"
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (14.0 h) : vues non disponibles",
+   "note_2027-01-02": "toujours absente des statistiques Metricool à 38.0 h (fenêtre 23/12 → 02/01) : views_24h non disponible ; sera mesurée à son apparition (valeur la plus proche, âge précisé)"
   },
   "tFvVVzGkR4I": {
    "channel": "forge",
@@ -10360,7 +10495,8 @@
    "tool_source": "titre sans outil (cleaver selon la règle du titre) ; description « This time: a steel wire »",
    "look_era": "moteur de variation (après le 30/12)",
    "readings": [],
-   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (13.1 h) : vues non disponibles"
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (13.1 h) : vues non disponibles",
+   "note_2027-01-02": "toujours absente des statistiques Metricool à 37.1 h (fenêtre 23/12 → 02/01) : views_24h non disponible ; sera mesurée à son apparition (valeur la plus proche, âge précisé)"
   },
   "Ey2VDa-x8tg": {
    "channel": "frost",
@@ -10375,7 +10511,158 @@
    "tool_source": "titre sans outil (cleaver selon la règle du titre) ; description « This time: a steel wire »",
    "look_era": "moteur de variation (après le 30/12)",
    "readings": [],
-   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (11.7 h) : vues non disponibles"
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-01T09:11 (11.7 h) : vues non disponibles",
+   "note_2027-01-02": "toujours absente des statistiques Metricool à 35.7 h (fenêtre 23/12 → 02/01) : views_24h non disponible ; sera mesurée à son apparition (valeur la plus proche, âge précisé)"
+  },
+  "https://www.tiktok.com/@ragefc.duels/video/7725828776659012886": {
+   "channel": "football",
+   "network": "tiktok",
+   "blog_id": 8447333,
+   "title": "Mbappe or Haaland? Drop your pick in the comments. #football #soccer #mbappe #haaland #goat #fyp Stats: UEFA.com - Sep 2026",
+   "topic": "mbappe-haaland",
+   "published": "2027-01-01T13:21:17",
+   "published_tz": "UTC (Metricool)",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 18.8,
+     "views": 243,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 5,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ]
+  },
+  "https://www.tiktok.com/@ragefc.duels/video/7725757259258629398": {
+   "channel": "football",
+   "network": "tiktok",
+   "blog_id": 8447333,
+   "title": "Messi or Ronaldo? Drop your pick in the comments. #football #soccer #messi #ronaldo #goat #fyp Stats: beIN SPORTS, Sports Mole, UEFA, messivsronaldo.app - Sep 2026",
+   "topic": "messi-ronaldo",
+   "published": "2027-01-01T08:44:16",
+   "published_tz": "UTC (Metricool)",
+   "duration_s": 31,
+   "readings": [
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 23.4,
+     "views": 232,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 1,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ],
+   "views_24h": 232,
+   "views_24h_note": "relevé à 23.4 h",
+   "verdict": "bloquée",
+   "verdict_date": "2027-01-02",
+   "cause": "plafond du compte Rage FC : même le sujet préféré (prefer_topics depuis le 01/01, 647 le 06/12) plafonne à 232 ; 1 like (0,4 %, le plus faible du compte) : le duel est usé (4e publication)"
+  },
+  "https://www.tiktok.com/@user9084083669611/video/7725783118820494614": {
+   "channel": "debate",
+   "network": "tiktok",
+   "blog_id": 8447348,
+   "title": "Should schools ban phones? Pick a side before you watch 👀 Tell me in the comments. #debate #fyp #opinion #thoughts Sources: NBER / Stanford, 2026; NBER working paper, 2026; The Boston Globe, Nov 2026",
+   "topic": "schools_phones",
+   "published": "2027-01-01T10:24:17",
+   "published_tz": "UTC (Metricool)",
+   "duration_s": 25,
+   "readings": [
+    {
+     "at": "2027-01-02T09:11",
+     "age_h": 21.8,
+     "views": 61,
+     "completion_rate": null,
+     "avg_watch_time_s": null,
+     "for_you_share": null,
+     "likes": 2,
+     "shares": 0,
+     "note": "complétion, temps moyen et part Pour toi non fournis par Metricool (null)"
+    }
+   ]
+  },
+  "5UTxRrYf8wM": {
+   "channel": "fruit",
+   "network": "youtube",
+   "title": "I Cut a Red Apple 10,000 Times With a Saw",
+   "published": "2027-01-01T17:05:00",
+   "published_tz": "UTC (planificateur Metricool, heure Paris - 1 h)",
+   "duration_s": null,
+   "object": "red_apple",
+   "cuts": 10000,
+   "tool": "saw",
+   "tool_source": "titre (« With a Saw ») ; description « This time: a spinning saw »",
+   "look_era": "moteur de variation (après le 30/12)",
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-02T09:11 (15.1 h) : vues non disponibles"
+  },
+  "anuFREsHgQ0": {
+   "channel": "cake",
+   "network": "youtube",
+   "title": "Laser vs a Pistachio Cake: 10,000 Cuts",
+   "published": "2027-01-01T13:31:00",
+   "published_tz": "UTC (planificateur Metricool, heure Paris - 1 h)",
+   "duration_s": null,
+   "object": "pistachio_cake",
+   "cuts": 10000,
+   "tool": "laser",
+   "tool_source": "titre",
+   "look_era": "moteur de variation (après le 30/12)",
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-02T09:11 (18.7 h) : vues non disponibles"
+  },
+  "zkAM4S-UVpI": {
+   "channel": "crystal",
+   "network": "youtube",
+   "title": "I Cut a Rose Glass Block 20,000 Times With a Saw",
+   "published": "2027-01-01T18:05:00",
+   "published_tz": "UTC (planificateur Metricool, heure Paris - 1 h)",
+   "duration_s": null,
+   "object": "box:Rose",
+   "cuts": 20000,
+   "tool": "saw",
+   "tool_source": "titre",
+   "look_era": "moteur de variation (après le 30/12)",
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-02T09:11 (14.1 h) : vues non disponibles"
+  },
+  "KT1IS8O31J0": {
+   "channel": "forge",
+   "network": "youtube",
+   "title": "I Cut a Golden Lava Log 50,000 Times With a Saw",
+   "published": "2027-01-01T19:10:00",
+   "published_tz": "UTC (planificateur Metricool, heure Paris - 1 h)",
+   "duration_s": null,
+   "object": "cylinder:Golden",
+   "cuts": 50000,
+   "tool": "saw",
+   "tool_source": "titre",
+   "look_era": "moteur de variation (après le 30/12)",
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-02T09:11 (13.0 h) : vues non disponibles"
+  },
+  "iycY_hH2Usc": {
+   "channel": "frost",
+   "network": "youtube",
+   "title": "Golden Ice Crystal: 1 Cut vs 10,000 Cuts",
+   "published": "2027-01-01T14:30:00",
+   "published_tz": "UTC (planificateur Metricool, heure Paris - 1 h)",
+   "duration_s": null,
+   "object": "gem:Golden",
+   "cuts": 10000,
+   "tool": "laser",
+   "tool_source": "titre sans outil (cleaver selon la règle du titre) ; description « This time it's a laser »",
+   "look_era": "moteur de variation (après le 30/12)",
+   "readings": [],
+   "note": "publiée (planificateur Metricool, statut PUBLISHED) mais absente des statistiques Metricool au relevé du 2027-01-02T09:11 (17.7 h) : vues non disponibles",
+   "note_repeat": "même objet gem:Golden que k1g5rUzQdao (31/12 13 h 39), 25,9 h plus tôt, même format de titre « Golden Ice Crystal: 1 Cut vs {n} Cuts »"
   }
  }
 }
